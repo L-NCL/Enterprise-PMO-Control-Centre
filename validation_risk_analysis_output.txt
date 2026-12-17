@@ -1,0 +1,315 @@
+﻿Pager usage is off.
+============================================================
+PHASE 5 VALIDATION: RISK ANALYSIS
+============================================================
+
+=== 1. ROW COUNTS ===
+ layer | rows  
+-------+-------
+ raw   | 25626
+ clean | 25626
+(2 rows)
+
+ raw_rows | clean_rows | difference 
+----------+------------+------------
+    25626 |      25626 |          0
+(1 row)
+
+--- Row-hash checksum (raw vs clean) ---
+           raw_checksum           |          clean_checksum          | checksum_match 
+----------------------------------+----------------------------------+----------------
+ 5e3b02b7d903468ab94801f6034903d6 | 5e3b02b7d903468ab94801f6034903d6 | t
+(1 row)
+
+
+=== 2. PROJECT COVERAGE ===
+ distinct_projects | master_projects | rows_with_master | rows_without_master 
+-------------------+-----------------+------------------+---------------------
+               229 |             231 |            25626 |                   0
+(1 row)
+
+--- Master projects with no risk rows ---
+ project_code |               project_name                
+--------------+-------------------------------------------
+ C2024-03     | Learning management system implementation
+ C2024-04     | New product development
+(2 rows)
+
+--- Malformed project codes ---
+ malformed_extracted_codes | bad_raw_format 
+---------------------------+----------------
+                         0 |              0
+(1 row)
+
+
+=== 3. ACTIVITY COUNTS ===
+ distinct_numeric_ids | distinct_raw_ids | missing_ids | project_summary_rows | distinct_project_activity | non_summary_rows 
+----------------------+------------------+-------------+----------------------+---------------------------+------------------
+                 2155 |             2156 |           1 |                  224 |                     25624 |            25402
+(1 row)
+
+--- Duplicate (project_code, activity_id) pairs ---
+ project_code | activity_id | rows 
+--------------+-------------+------
+ C2023-12     |          89 |    2
+ C2023-13     |         244 |    2
+(2 rows)
+
+
+=== 4. MISSING VALUES ===
+      field       | missing |  pct  
+------------------+---------+-------
+ project_code     |       0 |  0.00
+ activity_id      |       1 |  0.00
+ activity_name    |       1 |  0.00
+ duration         |    5245 | 20.47
+ description      |    4721 | 18.42
+ optimistic       |    4704 | 18.36
+ most_probable    |    4700 | 18.34
+ pessimistic      |    4699 | 18.34
+ percentage block |    9552 | 37.27
+(9 rows)
+
+
+=== 5. INVALID CONVERSIONS / QUALITY FLAGS ===
+ invalid_duration | invalid_named_values | non_monotonic_named | incomplete_records | unidentified_rows 
+------------------+----------------------+---------------------+--------------------+-------------------
+                0 |                    0 |                   5 |               4700 |                 2
+(1 row)
+
+--- Non-monotonic named estimates (O > MP or MP > P) ---
+ project_code | id  |    description_raw     |    optimistic     | most_probable |    pessimistic     
+--------------+-----+------------------------+-------------------+---------------+--------------------
+ C2025-02     | 34  | standard - no risk     | 100               | 100           | 1.5
+ C2025-07     | 19  | standard - no risk     | 33.33333333333333 | 100           | 10
+ C2025-20     | 40  | standard - skewed left | 13                | 1             | 150
+ C2025-24     | 105 | standard - no risk     | 80                | 100           | 20
+ C2025-26     | 9   | standard - no risk     | 33.33333333333333 | 3             | 166.66666666666669
+(5 rows)
+
+--- Invalid named values (should be empty) ---
+ project_code | id | optimistic | most_probable | pessimistic 
+--------------+----+------------+---------------+-------------
+(0 rows)
+
+
+=== 6. PERCENTAGE / MULTIPLIER RANGES ===
+Interpretation: 80/100/120 means 0.8x / 1.0x / 1.2x activity duration, not probabilities.
+ named_value_unit | rows  | min_optimistic | max_optimistic | min_most_probable | max_most_probable | min_pessimistic | max_pessimistic 
+------------------+-------+----------------+----------------+-------------------+-------------------+-----------------+-----------------
+ absolute_hours   |   171 |              1 |           2261 |                 2 |              2340 |               3 |            2419
+ percentage       | 20734 |           0.25 |            400 |                 1 |               600 |             1.5 |            1100
+(2 rows)
+
+--- Text-duration estimates parsed to hours ---
+ rows | min_optimistic_hours | max_optimistic_hours | min_most_probable_hours | max_most_probable_hours | min_pessimistic_hours | max_pessimistic_hours 
+------+----------------------+----------------------+-------------------------+-------------------------+-----------------------+-----------------------
+   13 |                    4 |                  112 |                       5 |                     144 |                     6 |                   176
+(1 row)
+
+--- Percentage-block ranges ---
+ rows  | min_o | max_o | min_mp | max_mp | min_p | max_p 
+-------+-------+-------+--------+--------+-------+-------
+ 16074 |     6 |  1821 |      7 |   1840 |     8 |  1858
+(1 row)
+
+--- Most common block triplets ---
+ optimistic | most_probable | pessimistic | rows  
+------------+---------------+-------------+-------
+         80 |           100 |         120 | 12045
+         99 |           100 |         101 |  2447
+         80 |            90 |         120 |   455
+         80 |           110 |         120 |   400
+         80 |           100 |         200 |   118
+         50 |           100 |         120 |    43
+          7 |             8 |           8 |    42
+        118 |           120 |         121 |    41
+         64 |            80 |          96 |    31
+         40 |           100 |         120 |    30
+(10 rows)
+
+--- Monotonicity check (percentage rows) ---
+ percentage_rows | non_monotonic_rows 
+-----------------+--------------------
+           20734 |                  5
+(1 row)
+
+
+=== 7. DUPLICATE ANALYSIS ===
+ total_rows | distinct_hashes | rows_in_duplicate_groups | extra_copies | duplicate_groups 
+------------+-----------------+--------------------------+--------------+------------------
+      25626 |           25624 |                        4 |            2 |                2
+(1 row)
+
+--- Exact duplicate rows (retained and flagged) ---
+ project_code | id  |         name         |             row_hash             | duplicate_group_size | duplicate_rank 
+--------------+-----+----------------------+----------------------------------+----------------------+----------------
+ C2023-12     | 89  | Transport & Delivery | 025cc8c7e0a6da7c1cb322329a2984eb |                    2 |              1
+ C2023-12     | 89  | Transport & Delivery | 025cc8c7e0a6da7c1cb322329a2984eb |                    2 |              2
+ C2023-13     | 244 | Einde project        | ab0b650ecab5762771f4375bf797a061 |                    2 |              1
+ C2023-13     | 244 | Einde project        | ab0b650ecab5762771f4375bf797a061 |                    2 |              2
+(4 rows)
+
+--- Activity ID 0: legitimate project-level summaries, not duplicates ---
+ project_summary_rows 
+----------------------
+                  224
+(1 row)
+
+
+=== 8. UNMATCHED REFERENCES ===
+ project_fk_misses | activity_fk_misses | missing_activity_ids 
+-------------------+--------------------+----------------------
+                 0 |                  2 |                    1
+(1 row)
+
+--- Activity IDs not found in baseline schedule ---
+ project_code | id  |                    name                     
+--------------+-----+---------------------------------------------
+ C2023-01     | 100 | oplevering
+ C2025-04     | 1   | OBRAS PROVICIONALES Y TRABAJOS PRELIMINARES
+(2 rows)
+
+--- Rows with no activity ID ---
+ project_code | id |  name   
+--------------+----+---------
+ C2023-11     |    | Siemens
+(1 row)
+
+--- Baseline rows with no risk row ---
+ baseline_rows_without_risk | blank_id_rows | numeric_id_rows 
+----------------------------+---------------+-----------------
+                         25 |            24 |               1
+(1 row)
+
+--- Duration comparison (risk hours vs baseline days * 8) ---
+ duration_matches_baseline | rows  
+---------------------------+-------
+ f                         |   717
+ t                         | 18655
+                           |  6251
+(3 rows)
+
+--- Projects with the most duration differences ---
+ project_code | differing_activities | min_ratio | max_ratio 
+--------------+----------------------+-----------+-----------
+ C2012-08     |                  455 |    2.0000 |    2.0000
+ C2012-04     |                   95 |    1.1250 |    1.1250
+ C2019-21     |                   38 |    1.1250 |    1.1250
+ C2018-05     |                   31 |    1.1250 |    1.1250
+ C2016-10     |                   24 |    1.1250 |    1.1250
+ C2019-11     |                   21 |    0.8750 |    0.8750
+ C2012-05     |                   20 |    1.2500 |    1.2500
+ C2018-03     |                   20 |    0.8750 |    0.8750
+ C2017-04     |                    9 |    0.6250 |    0.6250
+ C2015-25     |                    3 |    1.6250 |    1.6250
+ C2012-15     |                    1 |    1.3750 |    1.3750
+(11 rows)
+
+
+=== 9. OVERFLOW / UNIDENTIFIED COLUMNS ===
+ field_count | row_count |                                 note                                  
+-------------+-----------+-----------------------------------------------------------------------
+           8 |      6340 | Minimal rows: project_code, ID, Name only, plus padding.
+          22 |        31 | Intermediate width; loader padded trailing fields with empty strings.
+          23 |        42 | Intermediate width; loader padded trailing fields with empty strings.
+          24 |        98 | Intermediate width; loader padded trailing fields with empty strings.
+          25 |      1732 | Intermediate width; loader padded trailing fields with empty strings.
+          26 |     15737 | Full 26-field CSV header width.
+          27 |       319 | Overflow field column_27 populated.
+          28 |      1222 | Overflow fields column_27..column_28 populated.
+          30 |       105 | Maximum width; overflow fields column_27..column_30 populated.
+(9 rows)
+
+ db_columns | column_26_exists 
+------------+------------------
+         30 |                0
+(1 row)
+
+--- Empty spacer columns and overflow usage ---
+ spacer_nonempty | column_27_nonempty | column_28_nonempty | column_29_nonempty | column_30_nonempty 
+-----------------+--------------------+--------------------+--------------------+--------------------
+               0 |                332 |                144 |                105 |                105
+(1 row)
+
+--- Tail non-empty value count distribution ---
+ tail_n | rows  
+--------+-------
+      0 |  9552
+      3 | 16074
+(2 rows)
+
+--- Percentage-block source positions (top 10) ---
+      pct_block_positions      | rows  
+-------------------------------+-------
+ column_23,column_24,column_25 | 13735
+ column_22,column_23,column_24 |  1731
+ column_24,column_25,column_27 |   293
+ column_28,column_29,column_30 |   105
+ column_21,column_22,column_23 |    98
+ column_20,column_21,column_22 |    42
+ column_25,column_27,column_28 |    39
+ column_19,column_20,column_21 |    31
+(8 rows)
+
+--- Unidentified rows ---
+ project_code |  id  |  name   | is_project_summary 
+--------------+------+---------+--------------------
+ C2019-24     | 1255 |         | f
+ C2023-11     |      | Siemens | f
+(2 rows)
+
+
+=== 10. PERCENTAGE-BLOCK RECONCILIATION ===
+      pct_block_status       | rows  
+-----------------------------+-------
+ absolute_hours_anomaly      |   190
+ absolute_hours_default      |    75
+ absolute_hours_unreconciled |    57
+ block_only                  |    27
+ default_99_100_101          |  2141
+ description_mismatch        |     1
+ manual_absolute_conversion  |   170
+ matches_named               | 13413
+ missing                     |  9552
+(9 rows)
+
+--- Block anomalies by project ---
+ project_code |      pct_block_status       | rows 
+--------------+-----------------------------+------
+ C2016-39     | block_only                  |    1
+ C2019-19     | description_mismatch        |    1
+ C2023-03     | absolute_hours_anomaly      |   76
+ C2023-03     | absolute_hours_default      |   24
+ C2025-10     | absolute_hours_anomaly      |  114
+ C2025-10     | absolute_hours_default      |   51
+ C2025-16     | absolute_hours_unreconciled |   30
+ C2025-16     | block_only                  |   12
+ C2025-26     | absolute_hours_unreconciled |   27
+ C2025-26     | block_only                  |   14
+(10 rows)
+
+--- manual - absolute conversion rows ---
+ manual_absolute_conversion_rows 
+---------------------------------
+                             170
+(1 row)
+
+--- C2019-19 id 6: description mismatch detail ---
+ project_code | id |     description_raw     | optimistic | most_probable | pessimistic | duration_raw | pct_block_optimistic | pct_block_most_probable | pct_block_pessimistic |   pct_block_status   
+--------------+----+-------------------------+------------+---------------+-------------+--------------+----------------------+-------------------------+-----------------------+----------------------
+ C2019-19     | 6  | standard - skewed right | 80         | 90            | 120         | 112h         |    71.42857142857143 |       80.35714285714286 |    107.14285714285714 | description_mismatch
+(1 row)
+
+
+=== 11. FINAL PRESERVATION CHECK AND VERDICT ===
+    verdict     | raw_rows | clean_rows | checksum_match | project_misses | invalid_named | invalid_duration 
+----------------+----------+------------+----------------+----------------+---------------+------------------
+ PHASE 5 PASSED |    25626 |      25626 | t              |              0 |             0 |                0
+(1 row)
+
+
+Note: 2 exact duplicate groups, 2 unmatched activity IDs, 1 missing activity ID,
+5 non-monotonic estimate rows, 323 absolute-hours/description block flags and 27 block-only rows
+are documented exceptions, not validation failures. They are retained and flagged, never deleted or corrected by force.
+============================================================

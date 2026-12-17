@@ -1,0 +1,1084 @@
+﻿Pager usage is off.
+============================================================
+PHASE 7 VALIDATE INTEGRATED DATABASE
+============================================================
+
+=== 1. RECORD COUNTS AND CHECKSUMS ===
+            source             | raw_rows 
+-------------------------------+----------
+ clean.clean_baseline_schedule |    25647
+ clean.clean_projects_master   |      231
+ clean.clean_resources         |      808
+ clean.clean_risk_analysis     |    25626
+ clean.clean_tracking_evm      |     1564
+ public.baseline_schedule      |    25647
+ public.projects_master        |      243
+ public.resources              |      808
+ public.risk_analysis          |    25626
+ public.tracking_evm           |     1564
+(10 rows)
+
+--- Row-hash checksums ---
+    table_name     |             raw_hash             |            clean_hash            | match 
+-------------------+----------------------------------+----------------------------------+-------
+ projects_master   | 4ce838efe11d059a125cea7d0c59973a | 0be0710f9ca0b18cf9d89ce103b1497f | f
+ baseline_schedule | 4dc7c71f453189a53482bfb1bc3a0e41 | f337070e5ba65323462e1274cd9c5ec1 | f
+ risk_analysis     | 5e3b02b7d903468ab94801f6034903d6 | 5e3b02b7d903468ab94801f6034903d6 | t
+ resources         | c0983aa5c76c0d8c85715021f21ae00a | c0983aa5c76c0d8c85715021f21ae00a | t
+ tracking_evm      | 834a019c64352a4ee688a368a924018a | 834a019c64352a4ee688a368a924018a | t
+(5 rows)
+
+
+=== 2. PROJECT COVERAGE ===
+ master_projects | baseline_projects | risk_projects | resource_projects | assignment_projects | evm_projects 
+-----------------+-------------------+---------------+-------------------+---------------------+--------------
+             231 |               229 |           229 |               106 |                  72 |          117
+(1 row)
+
+--- Missing from each child (master projects not represented) ---
+       dataset        | project_code 
+----------------------+--------------
+ baseline_schedule    | C2024-03
+ baseline_schedule    | C2024-04
+ resource_assignments | C2011-13
+ resource_assignments | C2011-14
+ resource_assignments | C2012-03
+ resource_assignments | C2012-07
+ resource_assignments | C2012-12
+ resource_assignments | C2013-01
+ resource_assignments | C2013-02
+ resource_assignments | C2013-03
+ resource_assignments | C2013-04
+ resource_assignments | C2013-05
+ resource_assignments | C2013-06
+ resource_assignments | C2013-07
+ resource_assignments | C2013-08
+ resource_assignments | C2013-09
+ resource_assignments | C2013-10
+ resource_assignments | C2013-11
+ resource_assignments | C2013-12
+ resource_assignments | C2013-13
+ resource_assignments | C2013-14
+ resource_assignments | C2013-15
+ resource_assignments | C2013-16
+ resource_assignments | C2013-17
+ resource_assignments | C2014-01
+ resource_assignments | C2014-02
+ resource_assignments | C2014-04
+ resource_assignments | C2014-05
+ resource_assignments | C2014-06
+ resource_assignments | C2014-07
+ resource_assignments | C2014-08
+ resource_assignments | C2015-01
+ resource_assignments | C2015-02
+ resource_assignments | C2015-03
+ resource_assignments | C2015-04
+ resource_assignments | C2015-05
+ resource_assignments | C2015-06
+ resource_assignments | C2015-07
+ resource_assignments | C2015-08
+ resource_assignments | C2015-09
+ resource_assignments | C2015-29
+ resource_assignments | C2015-30
+ resource_assignments | C2015-31
+ resource_assignments | C2015-32
+ resource_assignments | C2015-33
+ resource_assignments | C2015-34
+ resource_assignments | C2015-35
+ resource_assignments | C2016-01
+ resource_assignments | C2016-02
+ resource_assignments | C2016-03
+ resource_assignments | C2016-04
+ resource_assignments | C2016-05
+ resource_assignments | C2016-06
+ resource_assignments | C2016-07
+ resource_assignments | C2016-08
+ resource_assignments | C2016-09
+ resource_assignments | C2016-10
+ resource_assignments | C2016-11
+ resource_assignments | C2016-12
+ resource_assignments | C2016-13
+ resource_assignments | C2016-14
+ resource_assignments | C2016-15
+ resource_assignments | C2016-16
+ resource_assignments | C2016-17
+ resource_assignments | C2016-18
+ resource_assignments | C2016-19
+ resource_assignments | C2016-20
+ resource_assignments | C2016-21
+ resource_assignments | C2016-22
+ resource_assignments | C2016-23
+ resource_assignments | C2016-24
+ resource_assignments | C2016-25
+ resource_assignments | C2016-26
+ resource_assignments | C2016-27
+ resource_assignments | C2016-28
+ resource_assignments | C2016-29
+ resource_assignments | C2016-30
+ resource_assignments | C2016-31
+ resource_assignments | C2016-32
+ resource_assignments | C2016-33
+ resource_assignments | C2016-34
+ resource_assignments | C2016-35
+ resource_assignments | C2016-36
+ resource_assignments | C2016-37
+ resource_assignments | C2016-39
+ resource_assignments | C2016-43
+ resource_assignments | C2017-01
+ resource_assignments | C2017-02
+ resource_assignments | C2017-03
+ resource_assignments | C2018-01
+ resource_assignments | C2018-04
+ resource_assignments | C2018-05
+ resource_assignments | C2018-07
+ resource_assignments | C2018-11
+ resource_assignments | C2019-01
+ resource_assignments | C2019-02
+ resource_assignments | C2019-03
+ resource_assignments | C2019-04
+ resource_assignments | C2019-05
+ resource_assignments | C2019-06
+ resource_assignments | C2019-07
+ resource_assignments | C2019-08
+ resource_assignments | C2019-09
+ resource_assignments | C2019-10
+ resource_assignments | C2019-17
+ resource_assignments | C2019-20
+ resource_assignments | C2019-22
+ resource_assignments | C2019-23
+ resource_assignments | C2019-24
+ resource_assignments | C2019-25
+ resource_assignments | C2019-26
+ resource_assignments | C2019-27
+ resource_assignments | C2019-28
+ resource_assignments | C2020-01
+ resource_assignments | C2022-01
+ resource_assignments | C2022-02
+ resource_assignments | C2023-01
+ resource_assignments | C2023-03
+ resource_assignments | C2023-04
+ resource_assignments | C2023-05
+ resource_assignments | C2023-06
+ resource_assignments | C2023-07
+ resource_assignments | C2023-08
+ resource_assignments | C2023-09
+ resource_assignments | C2023-10
+ resource_assignments | C2023-11
+ resource_assignments | C2023-12
+ resource_assignments | C2023-13
+ resource_assignments | C2023-14
+ resource_assignments | C2024-01
+ resource_assignments | C2024-02
+ resource_assignments | C2024-03
+ resource_assignments | C2024-04
+ resource_assignments | C2025-01
+ resource_assignments | C2025-02
+ resource_assignments | C2025-03
+ resource_assignments | C2025-04
+ resource_assignments | C2025-05
+ resource_assignments | C2025-06
+ resource_assignments | C2025-07
+ resource_assignments | C2025-08
+ resource_assignments | C2025-09
+ resource_assignments | C2025-10
+ resource_assignments | C2025-11
+ resource_assignments | C2025-12
+ resource_assignments | C2025-13
+ resource_assignments | C2025-14
+ resource_assignments | C2025-15
+ resource_assignments | C2025-16
+ resource_assignments | C2025-17
+ resource_assignments | C2025-18
+ resource_assignments | C2025-19
+ resource_assignments | C2025-20
+ resource_assignments | C2025-21
+ resource_assignments | C2025-22
+ resource_assignments | C2025-23
+ resource_assignments | C2025-24
+ resource_assignments | C2025-25
+ resource_assignments | C2025-26
+ resource_assignments | C2025-27
+ resource_assignments | C2025-28
+ resources            | C2011-13
+ resources            | C2011-14
+ resources            | C2012-03
+ resources            | C2012-07
+ resources            | C2012-12
+ resources            | C2013-01
+ resources            | C2013-02
+ resources            | C2013-03
+ resources            | C2013-04
+ resources            | C2013-05
+ resources            | C2013-06
+ resources            | C2013-07
+ resources            | C2013-08
+ resources            | C2013-09
+ resources            | C2013-10
+ resources            | C2013-11
+ resources            | C2013-12
+ resources            | C2013-13
+ resources            | C2013-14
+ resources            | C2013-15
+ resources            | C2013-16
+ resources            | C2013-17
+ resources            | C2014-01
+ resources            | C2014-02
+ resources            | C2014-04
+ resources            | C2014-05
+ resources            | C2014-06
+ resources            | C2014-07
+ resources            | C2014-08
+ resources            | C2015-01
+ resources            | C2015-02
+ resources            | C2015-03
+ resources            | C2015-04
+ resources            | C2015-05
+ resources            | C2015-06
+ resources            | C2015-07
+ resources            | C2015-08
+ resources            | C2015-09
+ resources            | C2015-29
+ resources            | C2015-30
+ resources            | C2015-31
+ resources            | C2015-32
+ resources            | C2015-33
+ resources            | C2015-34
+ resources            | C2015-35
+ resources            | C2016-01
+ resources            | C2016-02
+ resources            | C2016-03
+ resources            | C2016-04
+ resources            | C2016-05
+ resources            | C2016-06
+ resources            | C2016-07
+ resources            | C2016-08
+ resources            | C2016-09
+ resources            | C2016-10
+ resources            | C2016-11
+ resources            | C2016-12
+ resources            | C2016-13
+ resources            | C2016-14
+ resources            | C2016-15
+ resources            | C2016-16
+ resources            | C2016-17
+ resources            | C2016-18
+ resources            | C2016-19
+ resources            | C2016-20
+ resources            | C2016-21
+ resources            | C2016-22
+ resources            | C2016-23
+ resources            | C2016-24
+ resources            | C2016-25
+ resources            | C2016-26
+ resources            | C2016-27
+ resources            | C2016-28
+ resources            | C2016-29
+ resources            | C2016-30
+ resources            | C2016-31
+ resources            | C2016-32
+ resources            | C2016-33
+ resources            | C2016-34
+ resources            | C2016-35
+ resources            | C2016-36
+ resources            | C2016-37
+ resources            | C2016-39
+ resources            | C2016-43
+ resources            | C2017-01
+ resources            | C2017-02
+ resources            | C2017-03
+ resources            | C2018-01
+ resources            | C2018-04
+ resources            | C2018-05
+ resources            | C2018-11
+ resources            | C2019-01
+ resources            | C2019-02
+ resources            | C2019-03
+ resources            | C2019-04
+ resources            | C2019-05
+ resources            | C2019-06
+ resources            | C2019-07
+ resources            | C2019-08
+ resources            | C2019-09
+ resources            | C2019-10
+ resources            | C2019-17
+ resources            | C2019-20
+ resources            | C2019-22
+ resources            | C2019-23
+ resources            | C2019-24
+ resources            | C2019-25
+ resources            | C2019-26
+ resources            | C2019-27
+ resources            | C2019-28
+ resources            | C2020-01
+ resources            | C2022-01
+ resources            | C2022-02
+ resources            | C2023-04
+ resources            | C2023-06
+ resources            | C2023-07
+ resources            | C2023-08
+ resources            | C2023-09
+ resources            | C2023-10
+ resources            | C2023-11
+ resources            | C2023-12
+ resources            | C2023-13
+ resources            | C2023-14
+ resources            | C2024-03
+ resources            | C2024-04
+ risk_analysis        | C2024-03
+ risk_analysis        | C2024-04
+ tracking_evm         | C2011-01
+ tracking_evm         | C2011-02
+ tracking_evm         | C2011-03
+ tracking_evm         | C2011-04
+ tracking_evm         | C2011-06
+ tracking_evm         | C2011-08
+ tracking_evm         | C2011-09
+ tracking_evm         | C2011-11
+ tracking_evm         | C2011-14
+ tracking_evm         | C2012-01
+ tracking_evm         | C2012-02
+ tracking_evm         | C2012-03
+ tracking_evm         | C2012-04
+ tracking_evm         | C2012-05
+ tracking_evm         | C2012-06
+ tracking_evm         | C2012-07
+ tracking_evm         | C2012-08
+ tracking_evm         | C2012-09
+ tracking_evm         | C2012-10
+ tracking_evm         | C2012-11
+ tracking_evm         | C2012-12
+ tracking_evm         | C2012-14
+ tracking_evm         | C2012-16
+ tracking_evm         | C2016-35
+ tracking_evm         | C2016-36
+ tracking_evm         | C2016-37
+ tracking_evm         | C2016-38
+ tracking_evm         | C2016-39
+ tracking_evm         | C2016-40
+ tracking_evm         | C2016-41
+ tracking_evm         | C2016-43
+ tracking_evm         | C2017-01
+ tracking_evm         | C2017-02
+ tracking_evm         | C2017-03
+ tracking_evm         | C2017-04
+ tracking_evm         | C2017-05
+ tracking_evm         | C2018-01
+ tracking_evm         | C2018-02
+ tracking_evm         | C2018-03
+ tracking_evm         | C2018-04
+ tracking_evm         | C2018-05
+ tracking_evm         | C2018-06
+ tracking_evm         | C2018-07
+ tracking_evm         | C2018-09
+ tracking_evm         | C2018-11
+ tracking_evm         | C2018-12
+ tracking_evm         | C2019-10
+ tracking_evm         | C2019-12
+ tracking_evm         | C2019-13
+ tracking_evm         | C2019-14
+ tracking_evm         | C2019-15
+ tracking_evm         | C2019-16
+ tracking_evm         | C2019-17
+ tracking_evm         | C2019-18
+ tracking_evm         | C2019-19
+ tracking_evm         | C2019-20
+ tracking_evm         | C2019-21
+ tracking_evm         | C2019-22
+ tracking_evm         | C2019-23
+ tracking_evm         | C2019-24
+ tracking_evm         | C2019-25
+ tracking_evm         | C2019-26
+ tracking_evm         | C2019-27
+ tracking_evm         | C2019-28
+ tracking_evm         | C2020-01
+ tracking_evm         | C2022-01
+ tracking_evm         | C2022-02
+ tracking_evm         | C2023-01
+ tracking_evm         | C2023-02
+ tracking_evm         | C2023-03
+ tracking_evm         | C2023-04
+ tracking_evm         | C2023-05
+ tracking_evm         | C2023-06
+ tracking_evm         | C2023-07
+ tracking_evm         | C2023-08
+ tracking_evm         | C2023-09
+ tracking_evm         | C2023-10
+ tracking_evm         | C2023-11
+ tracking_evm         | C2023-12
+ tracking_evm         | C2023-13
+ tracking_evm         | C2023-14
+ tracking_evm         | C2024-01
+ tracking_evm         | C2024-02
+ tracking_evm         | C2024-03
+ tracking_evm         | C2024-04
+ tracking_evm         | C2024-05
+ tracking_evm         | C2025-01
+ tracking_evm         | C2025-02
+ tracking_evm         | C2025-03
+ tracking_evm         | C2025-04
+ tracking_evm         | C2025-05
+ tracking_evm         | C2025-06
+ tracking_evm         | C2025-07
+ tracking_evm         | C2025-08
+ tracking_evm         | C2025-09
+ tracking_evm         | C2025-10
+ tracking_evm         | C2025-11
+ tracking_evm         | C2025-12
+ tracking_evm         | C2025-13
+ tracking_evm         | C2025-14
+ tracking_evm         | C2025-15
+ tracking_evm         | C2025-16
+ tracking_evm         | C2025-17
+ tracking_evm         | C2025-18
+ tracking_evm         | C2025-19
+ tracking_evm         | C2025-20
+ tracking_evm         | C2025-21
+ tracking_evm         | C2025-22
+ tracking_evm         | C2025-23
+ tracking_evm         | C2025-24
+ tracking_evm         | C2025-25
+ tracking_evm         | C2025-26
+ tracking_evm         | C2025-27
+ tracking_evm         | C2025-28
+(402 rows)
+
+--- Unmatched project codes (should be 0) ---
+       dataset        | count 
+----------------------+-------
+ baseline_schedule    |     0
+ risk_analysis        |     0
+ resources            |     0
+ resource_assignments |     0
+ tracking_evm         |     0
+(5 rows)
+
+--- Duplicate project codes in master (should be 0) ---
+ project_code | count 
+--------------+-------
+(0 rows)
+
+
+=== 3. ACTIVITY AND RESOURCE RELATIONSHIPS ===
+--- Baseline activity grain ---
+ total_rows | project_summaries_zero | null_activity_id | distinct_regular_activities 
+------------+------------------------+------------------+-----------------------------
+      25647 |                    225 |               24 |                       25397
+(1 row)
+
+--- Baseline duplicate (project_code, activity_id) pairs ---
+ project_code | activity_id | rows 
+--------------+-------------+------
+ C2023-12     |          89 |    2
+(1 row)
+
+--- Risk activity grain ---
+ total_rows | project_summaries | distinct_regular_activities | unmatched_activities | duplicate_copies 
+------------+-------------------+-----------------------------+----------------------+------------------
+      25626 |               224 |                       25399 |                    2 |                4
+(1 row)
+
+--- Risk unmatched activities ---
+ project_code | activity_id |                activity_name                | activity_exists_in_baseline 
+--------------+-------------+---------------------------------------------+-----------------------------
+ C2023-01     |         100 | oplevering                                  | f
+ C2025-04     |           1 | OBRAS PROVICIONALES Y TRABAJOS PRELIMINARES | f
+(2 rows)
+
+--- Risk duplicate activities ---
+ project_code | activity_id |    activity_name     | is_duplicate 
+--------------+-------------+----------------------+--------------
+ C2023-12     |          89 | Transport & Delivery | t
+ C2023-12     |          89 | Transport & Delivery | t
+ C2023-13     |         244 | Einde project        | t
+ C2023-13     |         244 | Einde project        | t
+(4 rows)
+
+--- Assignment grain ---
+ total_segments | distinct_keys | distinct_project_activity | missing_activity_id | matched_baseline | unmatched_baseline 
+----------------+---------------+---------------------------+---------------------+------------------+--------------------
+           5326 |          5326 |                      3288 |                   0 |             5326 |                  0
+(1 row)
+
+--- Assignment parse status ---
+ assignment_parse_status | count 
+-------------------------+-------
+ bare_id                 |  2893
+ id_quantity_name        |  2395
+ id_quantity_unit_name   |    38
+(3 rows)
+
+--- Project-activity pairs with >1 resource ---
+ pairs_with_multiple_resources 
+-------------------------------
+                           883
+(1 row)
+
+--- Resource grain ---
+ total_resources | projects | numeric_ids | missing_ids | duplicate_ids | blank_summary 
+-----------------+----------+-------------+-------------+---------------+---------------
+             808 |      106 |         807 |           1 |             0 |             1
+(1 row)
+
+--- Resources with/without assignments ---
+ with_assignments | without_assignments 
+------------------+---------------------
+              491 |                 317
+(1 row)
+
+--- Assignment quantities ---
+ bare_id_null | zero_qty | positive_qty | min_qty |  max_qty   
+--------------+----------+--------------+---------+------------
+         2893 |       16 |         2417 |    0.00 | 2500000.00
+(1 row)
+
+--- Assignment name mismatch ---
+ project_code | resource_id | resource_name |  assignment_raw   | resource_name_in_assignment 
+--------------+-------------+---------------+-------------------+-----------------------------
+ C2016-42     |           8 | Engineer2     | 20[0.50 Engineer] | Engineer
+(1 row)
+
+
+=== 4. DUPLICATE AND ORPHAN RECORD FINDINGS ===
+--- EVM record summary ---
+ total_rows | projects | tracking_period | actual_schedule | blank_label | incomplete | duplicate_copies 
+------------+----------+-----------------+-----------------+-------------+------------+------------------
+       1564 |      117 |            1477 |              37 |          50 |         50 |               22
+(1 row)
+
+--- EVM duplicate snapshot details ---
+ project_code | status_date | tracking_label | duplicate_group_size | copies 
+--------------+-------------+----------------+----------------------+--------
+ C2019-08     |             |                |                   20 |     20
+ C2019-08     |             |                |                    2 |      6
+(2 rows)
+
+--- EVM date consistency ---
+ start_after_status | es_after_status | eact_before_status 
+--------------------+-----------------+--------------------
+                  0 |             194 |                273
+(1 row)
+
+--- Projects with multiple EVM snapshots ---
+ project_code | snapshots 
+--------------+-----------
+ C2011-13     |       120
+ C2018-08     |       118
+ C2019-08     |        49
+ C2011-10     |        41
+ C2015-35     |        41
+ C2012-17     |        41
+ C2018-13     |        37
+ C2014-04     |        36
+ C2016-08     |        34
+ C2013-05     |        31
+ C2013-10     |        30
+ C2014-02     |        29
+ C2012-13     |        28
+ C2014-01     |        24
+ C2018-10     |        24
+ C2019-04     |        24
+ C2019-11     |        23
+ C2016-42     |        23
+ C2011-07     |        23
+ C2019-03     |        22
+ C2016-10     |        21
+ C2015-31     |        21
+ C2013-11     |        20
+ C2019-07     |        20
+ C2017-06     |        19
+ C2014-06     |        19
+ C2013-03     |        18
+ C2013-06     |        18
+ C2013-02     |        17
+ C2016-01     |        14
+ C2015-30     |        14
+ C2015-32     |        14
+ C2016-06     |        14
+ C2014-07     |        14
+ C2014-05     |        13
+ C2013-08     |        13
+ C2014-03     |        13
+ C2016-02     |        13
+ C2014-08     |        13
+ C2016-04     |        12
+ C2013-07     |        11
+ C2016-03     |        11
+ C2013-04     |        11
+ C2016-07     |        11
+ C2019-06     |        11
+ C2019-01     |        10
+ C2015-06     |        10
+ C2013-09     |        10
+ C2019-02     |        10
+ C2019-05     |        10
+ C2016-05     |        10
+ C2015-09     |         9
+ C2015-07     |         9
+ C2015-03     |         9
+ C2013-13     |         9
+ C2015-02     |         9
+ C2015-01     |         9
+ C2016-09     |         9
+ C2011-12     |         8
+ C2015-04     |         8
+ C2015-29     |         8
+ C2015-08     |         8
+ C2015-34     |         7
+ C2012-15     |         7
+ C2015-16     |         6
+ C2015-27     |         6
+ C2013-01     |         6
+ C2015-24     |         6
+ C2013-15     |         6
+ C2016-12     |         5
+ C2016-14     |         5
+ C2015-33     |         5
+ C2015-05     |         5
+ C2016-11     |         5
+ C2016-13     |         5
+ C2015-17     |         5
+ C2015-26     |         5
+ C2013-16     |         5
+ C2011-05     |         5
+ C2013-17     |         5
+ C2013-12     |         5
+ C2015-22     |         4
+ C2015-14     |         4
+ C2016-20     |         4
+ C2015-20     |         4
+ C2015-28     |         4
+ C2016-22     |         4
+ C2016-26     |         4
+ C2016-27     |         4
+ C2016-30     |         4
+ C2015-23     |         4
+ C2016-16     |         4
+ C2015-13     |         4
+ C2016-24     |         4
+ C2016-33     |         4
+ C2016-15     |         4
+ C2016-23     |         4
+ C2016-21     |         4
+ C2016-29     |         4
+ C2016-18     |         4
+ C2015-19     |         4
+ C2016-25     |         4
+ C2016-17     |         4
+ C2016-28     |         4
+ C2016-31     |         4
+ C2016-19     |         4
+ C2016-32     |         4
+ C2016-34     |         3
+ C2015-11     |         3
+ C2015-18     |         3
+ C2019-09     |         3
+ C2015-10     |         3
+ C2015-15     |         3
+ C2015-25     |         3
+ C2015-12     |         3
+ C2013-14     |         2
+ C2015-21     |         2
+(117 rows)
+
+
+=== 5. FINANCIAL RECONCILIATION ===
+--- Master BAC ---
+ master_projects | with_bac |   total_bac   
+-----------------+----------+---------------
+             231 |      199 | 6901477059.10
+(1 row)
+
+--- Baseline activity cost ---
+ projects_with_baseline | activities_with_cost | zero_cost | total_baseline_cost 
+------------------------+----------------------+-----------+---------------------
+                    229 |                 9808 |     10219 |     7508942256.3113
+(1 row)
+
+--- Baseline cost vs BAC ---
+    comparison    | projects | min_ratio | max_ratio 
+------------------+----------+-----------+-----------
+ baseline_gt_bac  |      118 |      1.00 |      5.09
+ baseline_lt_bac  |       21 |      0.29 |      1.00
+ equal            |       19 |      1.00 |      1.00
+ no_bac           |       32 |           |          
+ no_baseline_cost |       41 |           |          
+(5 rows)
+
+--- Resource cost ---
+ projects_with_resource_cost |  total_resource_cost  
+-----------------------------+-----------------------
+                         106 | 847964326.31053867187
+(1 row)
+
+--- Resource cost vs BAC ---
+    comparison    | projects 
+------------------+----------
+ equal            |       20
+ no_bac           |       32
+ no_resource_cost |      132
+ resource_gt_bac  |        2
+ resource_lt_bac  |       45
+(5 rows)
+
+--- EVM latest snapshot ---
+ projects |       total_pv       |       total_ev       |       total_ac       | ac_gt_bac | ac_lt_bac | no_evm_bac 
+----------+----------------------+----------------------+----------------------+-----------+-----------+------------
+      117 | 297604343.3127731106 | 294631648.8432369381 | 312906959.5645077579 |        65 |        52 |          0
+(1 row)
+
+--- All EVM aggregates ---
+      total_pv_all       |      total_ev_all       |      total_ac_all       
+-------------------------+-------------------------+-------------------------
+ 5071990425.887308778129 | 4492084275.595894143338 | 4681386651.368222054065
+(1 row)
+
+--- Baseline cost distribution ---
+ median_cost | min_cost |    max_cost     | zero_count 
+-------------+----------+-----------------+------------
+           0 |   0.0000 | 1000000000.0000 |      10219
+(1 row)
+
+
+=== 6. EVM INTEGRATION ===
+--- Formula validation ---
+ sv_fail | spi_fail | cv_fail | cpi_fail | cpi_undefined 
+---------+----------+---------+----------+---------------
+       0 |        0 |       0 |        0 |            53
+(1 row)
+
+--- SV(t) formula ---
+ total |  ok  | mismatch 
+-------+------+----------
+  1564 | 1374 |       34
+(1 row)
+
+--- EVM grain ---
+ total_snapshots | distinct_project_date_label | duplicate_snapshots 
+-----------------+-----------------------------+---------------------
+            1564 |                        1516 |                  48
+(1 row)
+
+
+=== 7. DATA GRAIN DOCUMENTATION ===
+             table_name              |                                                   grain                                                    | rows  
+-------------------------------------+------------------------------------------------------------------------------------------------------------+-------
+ clean_projects_master               | 1 row per project                                                                                          |   231
+ clean_baseline_schedule             | 1 row per activity (+ 225 project summaries activity_id=0, 24 null activity_id, 1 dup pair C2023-12 id 89) | 25647
+ clean_risk_analysis                 | 1 row per activity (+ 224 project summaries, 3 unmatched, 2 dup pairs)                                     | 25626
+ clean_resources                     | 1 row per resource (+ 1 blank summary, 17 missing types, 107 unclassified availability)                    |   808
+ clean_resource_activity_assignments | 1 row per assignment segment (883 project-activity pairs with >1 resource)                                 |  5326
+ clean_tracking_evm                  | 1 row per tracking snapshot (1516 distinct project-status_date-label, 22 dup copies C2019-08)              |  1564
+(6 rows)
+
+--- Join duplication risk ---
+    join_path     | projects | min_activities_per_project | max_activities_per_project | total_activity_rows 
+------------------+----------+----------------------------+----------------------------+---------------------
+ baseline->master |      229 |                          7 |                       2154 |               25398
+(1 row)
+
+       join_path       | distinct_assign_activity_pairs | assignment_segments | extra_rows_if_joined_to_activity 
+-----------------------+--------------------------------+---------------------+----------------------------------
+ assignments->baseline |                           3288 |                5326 |                             2038
+(1 row)
+
+
+=== 8. POWER BI READINESS ASSESSMENT ===
+--- Recommended star schema ---
+   table_name    |                                                     source                                                     |                       pk                       |                                                                                key_measures                                                                                
+-----------------+----------------------------------------------------------------------------------------------------------------+------------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ dim_project     | clean_projects_master (231 rows, project_code PK)                                                              | project_code                                   | budget_at_completion, actual_cost, project_authenticity, tracking_authenticity, network metrics, EVM profile metrics
+ dim_activity    | clean_baseline_schedule WHERE activity_id > 0 (deduped on project_code, activity_id)                           | (project_code, activity_id)                    | duration_days, resource_demand, total_cost, WBS, predecessors, successors
+ dim_resource    | clean_resources WHERE NOT is_blank_summary_row AND NOT is_unidentified_row (807 rows)                          | (project_code, resource_id)                    | resource_type, availability_class, availability_capacity, cost_use_value, cost_unit_value, total_cost_value
+ fact_assignment | clean_resource_activity_assignments (5326 rows)                                                                | (project_code, resource_id, segment_ordinal)   | activity_id, allocation_quantity, allocation_unit_marker, assignment_parse_status
+ fact_evm        | clean_tracking_evm + reporting_date dimension (user selects reporting-date rule)                               | (project_code, reporting_date, tracking_label) | planned_value_pv, earned_value_ev, actual_cost_ac, sv_calc, spi, cost_variance_cv, cpi, eact_es_pf_1, earned_schedule_es, status_date, is_actual_schedule, duplicate flags
+ fact_risk       | clean_risk_analysis WHERE activity_id > 0 AND NOT is_project_summary AND activity_exists_in_baseline (deduped) | (project_code, activity_id)                    | duration_hours, optimistic_pct, most_probable_pct, pessimistic_pct, profile_type, baseline_duration_days
+(6 rows)
+
+--- Key join warnings ---
+          join           |                              warning                               
+-------------------------+--------------------------------------------------------------------
+ baseline -> master      | many-to-one; aggregates BAC if not pre-aggregated
+ risk -> baseline        | activity grain aligns; 3 unmatched activities need filtering
+ assignments -> baseline | many-to-one; duplicates activity rows if joined at resource level
+ EVM -> master           | many-to-one; requires latest-snapshot or date-filtered aggregation
+ EVM -> baseline         | different grain (snapshot vs activity); join via project_code only
+(5 rows)
+
+
+=== 9. OUTSTANDING ISSUES REQUIRING INVESTIGATION ===
+--- Projects with baseline_cost >> BAC (top 10) ---
+ project_code |     bac      | baseline_total_cost | ratio 
+--------------+--------------+---------------------+-------
+ C2011-02     |    366457.00 |        1867015.0000 |  5.09
+ C2012-09     |   4899912.00 |       24498600.0000 |  5.00
+ C2011-13     |  21369836.00 |       91661087.8087 |  4.29
+ C2013-11     |   5480520.00 |       22382071.5087 |  4.08
+ C2014-01     |  38697824.00 |      154849756.7700 |  4.00
+ C2013-10     |  11421890.00 |       40689992.5033 |  3.56
+ C2012-08     | 139062144.00 |      479528494.0140 |  3.45
+ C2015-03     |   2244091.00 |        7484415.7441 |  3.34
+ C2012-01     |     61699.00 |         194379.5000 |  3.15
+ C2016-08     |    375253.00 |        1159393.4164 |  3.09
+(10 rows)
+
+--- Projects with EVM AC > BAC (latest snapshot) ---
+ project_code |        ac        |     bac     | ratio 
+--------------+------------------+-------------+-------
+ C2016-09     | 1425155.96141052 |   584952.00 |  2.44
+ C2014-03     |            80721 |    43170.00 |  1.87
+ C2015-28     |           382475 |   219275.00 |  1.74
+ C2015-25     |             1780 |     1210.00 |  1.47
+ C2018-13     |            83920 |    58900.00 |  1.42
+ C2013-10     | 15218926.3788986 | 11421890.00 |  1.33
+ C2012-17     | 314856.143962145 |   241015.00 |  1.31
+ C2019-03     |       1270875.82 |   967878.00 |  1.31
+ C2015-06     | 184995.000310898 |   143673.00 |  1.29
+ C2011-13     | 26077764.7403033 | 21369836.00 |  1.22
+ C2016-18     |   60829.51953125 |    51116.00 |  1.19
+ C2013-04     |          2490288 |  2113684.00 |  1.18
+ C2016-16     |  64526.760131836 |    54578.00 |  1.18
+ C2016-17     | 64580.1697998047 |    54703.00 |  1.18
+ C2016-08     | 438741.660275459 |   375253.00 |  1.17
+ C2014-08     | 2304767.92102051 |  1992222.00 |  1.16
+ C2013-08     | 576624.051826477 |   501030.00 |  1.15
+ C2014-07     | 1253480.58181763 |  1102537.00 |  1.14
+ C2015-26     |  512546.14605017 |   458112.00 |  1.12
+ C2019-08     |           128200 |   114700.00 |  1.12
+ C2013-06     | 21546846.1818771 | 19429808.00 |  1.11
+ C2015-27     | 25313.1191711426 |    22704.00 |  1.11
+ C2013-09     | 1696971.78688812 |  1537398.00 |  1.10
+ C2014-05     | 577854.326904297 |   532410.00 |  1.09
+ C2019-07     |           116800 |   107500.00 |  1.09
+ C2013-12     | 879853.171112061 |   818440.00 |  1.08
+ C2016-27     | 879701.060546875 |   813663.00 |  1.08
+ C2015-35     | 16058066.3500977 | 14956314.00 |  1.07
+ C2016-34     |           383871 |   362476.00 |  1.06
+ C2013-03     |  16338027.197464 | 15440865.00 |  1.06
+ C2016-15     |           100763 |    95694.00 |  1.05
+ C2016-33     |           394829 |   377282.00 |  1.05
+ C2016-19     | 53351.3801269532 |    51303.00 |  1.04
+ C2016-32     |           496991 |   477381.00 |  1.04
+ C2016-25     | 56748.3294067383 |    54580.00 |  1.04
+ C2016-26     | 53319.2395629883 |    51286.00 |  1.04
+ C2016-01     | 696983.498779297 |   671384.00 |  1.04
+ C2016-29     |  1860330.6171875 |  1797874.00 |  1.03
+ C2014-01     | 39777643.3007812 | 38697824.00 |  1.03
+ C2016-13     |           379300 |   367952.00 |  1.03
+ C2016-20     | 53783.2801513672 |    52021.00 |  1.03
+ C2016-28     | 586086.849975586 |   569178.00 |  1.03
+ C2016-30     | 1353361.29101562 |  1319736.00 |  1.03
+ C2016-24     | 53176.8297729493 |    52263.00 |  1.02
+ C2016-12     |           226285 |   222858.00 |  1.02
+ C2019-02     |      748555.7982 |   734602.11 |  1.02
+ C2011-12     | 3102395.90605224 |  3027133.00 |  1.02
+ C2016-14     | 222021.780029297 |   218366.00 |  1.02
+ C2019-01     |       1315819.86 |  1292979.00 |  1.02
+ C2011-10     |  494947.71251595 |   484398.00 |  1.02
+ C2016-31     |           498473 |   488936.00 |  1.02
+ C2016-23     | 56645.7098388672 |    56183.00 |  1.01
+ C2016-21     | 54996.2200317383 |    54324.00 |  1.01
+ C2011-07     |        181673.06 |   180759.00 |  1.01
+ C2016-10     |         14466100 | 14362625.00 |  1.01
+ C2016-42     | 1715032.99991739 |  1703350.00 |  1.01
+ C2018-08     |       5694790.99 |  5611571.00 |  1.01
+ C2015-29     | 1887087.25276184 |  1874497.00 |  1.01
+ C2019-05     |          1476290 |  1456000.00 |  1.01
+ C2019-06     |          1534060 |  1512000.00 |  1.01
+ C2016-22     | 57822.3997802735 |    56969.00 |  1.01
+ C2016-11     |           163189 |   162472.00 |  1.00
+ C2018-10     | 115115.238876343 |   115115.23 |  1.00
+ C2016-02     | 966581.558410645 |   962182.00 |  1.00
+ C2014-04     | 62487847.4794922 | 62385600.00 |  1.00
+(65 rows)
+
+--- EVM date anomalies ---
+ project_code | es_after_status 
+--------------+-----------------
+ C2019-11     |              23
+ C2017-06     |              19
+ C2013-11     |              13
+ C2015-32     |              12
+ C2014-01     |              10
+ C2012-13     |               9
+ C2016-09     |               8
+ C2013-06     |               7
+ C2013-13     |               7
+ C2013-15     |               6
+ C2015-31     |               6
+ C2016-42     |               6
+ C2013-02     |               6
+ C2013-03     |               5
+ C2019-03     |               5
+ C2019-04     |               5
+ C2016-04     |               5
+ C2013-17     |               4
+ C2015-07     |               3
+ C2019-02     |               3
+ C2019-06     |               3
+ C2012-15     |               3
+ C2015-24     |               2
+ C2016-12     |               2
+ C2019-08     |               2
+ C2013-16     |               2
+ C2015-08     |               2
+ C2015-03     |               2
+ C2015-15     |               1
+ C2015-29     |               1
+ C2015-10     |               1
+ C2013-01     |               1
+ C2015-23     |               1
+ C2015-14     |               1
+ C2015-04     |               1
+ C2016-05     |               1
+ C2015-22     |               1
+ C2013-09     |               1
+ C2011-13     |               1
+ C2015-21     |               1
+ C2013-07     |               1
+ C2019-05     |               1
+(42 rows)
+
+ project_code | eact_before_status 
+--------------+--------------------
+ C2018-08     |                 37
+ C2013-10     |                 30
+ C2011-13     |                 12
+ C2014-04     |                 11
+ C2019-11     |                 10
+ C2013-05     |                  7
+ C2018-13     |                  6
+ C2012-17     |                  5
+ C2013-15     |                  5
+ C2018-10     |                  4
+ C2013-04     |                  4
+ C2016-07     |                  3
+ C2015-03     |                  3
+ C2016-01     |                  3
+ C2013-09     |                  3
+ C2015-35     |                  3
+ C2015-32     |                  3
+ C2015-31     |                  3
+ C2019-01     |                  3
+ C2015-01     |                  3
+ C2014-07     |                  3
+ C2019-08     |                  3
+ C2014-02     |                  3
+ C2011-07     |                  3
+ C2019-04     |                  3
+ C2013-07     |                  2
+ C2011-10     |                  2
+ C2011-12     |                  2
+ C2012-13     |                  2
+ C2013-02     |                  2
+ C2013-08     |                  2
+ C2013-12     |                  2
+ C2013-13     |                  2
+ C2013-16     |                  2
+ C2013-17     |                  2
+ C2014-05     |                  2
+ C2014-06     |                  2
+ C2014-08     |                  2
+ C2015-04     |                  2
+ C2015-06     |                  2
+ C2015-07     |                  2
+ C2015-09     |                  2
+ C2015-11     |                  2
+ C2015-15     |                  2
+ C2015-23     |                  2
+ C2015-27     |                  2
+ C2015-33     |                  2
+ C2015-34     |                  2
+ C2016-02     |                  2
+ C2016-03     |                  2
+ C2016-09     |                  2
+ C2019-07     |                  2
+ C2015-24     |                  1
+ C2015-25     |                  1
+ C2015-26     |                  1
+ C2019-03     |                  1
+ C2015-28     |                  1
+ C2015-29     |                  1
+ C2015-30     |                  1
+ C2015-14     |                  1
+ C2015-13     |                  1
+ C2011-05     |                  1
+ C2019-05     |                  1
+ C2015-12     |                  1
+ C2015-10     |                  1
+ C2019-06     |                  1
+ C2012-15     |                  1
+ C2016-04     |                  1
+ C2016-05     |                  1
+ C2016-06     |                  1
+ C2015-08     |                  1
+ C2016-08     |                  1
+ C2013-03     |                  1
+ C2016-10     |                  1
+ C2016-11     |                  1
+ C2016-13     |                  1
+ C2016-15     |                  1
+ C2016-27     |                  1
+ C2016-28     |                  1
+ C2016-29     |                  1
+ C2016-30     |                  1
+ C2016-31     |                  1
+ C2016-32     |                  1
+ C2016-33     |                  1
+ C2016-34     |                  1
+ C2017-06     |                  1
+ C2015-05     |                  1
+ C2015-02     |                  1
+ C2014-03     |                  1
+ C2013-14     |                  1
+ C2015-16     |                  1
+ C2015-17     |                  1
+ C2015-18     |                  1
+ C2015-19     |                  1
+ C2015-20     |                  1
+ C2015-21     |                  1
+ C2015-22     |                  1
+ C2019-02     |                  1
+(98 rows)
+
+--- Unmatched activities ---
+             detail             
+--------------------------------
+ Risk C2023-01 id 100
+ Risk C2023-11 blank id Siemens
+ Risk C2025-04 id 1
+(3 rows)
+
+--- Duplicate records retained ---
+                     detail                      
+-------------------------------------------------
+ Baseline: C2023-12 id 89 (2 rows)
+ Risk: C2023-12 id 89, C2023-13 id 244 (2 pairs)
+ EVM: C2019-08 Blank Label (22 copies)
+(3 rows)
+
+
+=== 10. FINAL VERDICT ===
+                   verdict                    | raw_master | clean_master | raw_baseline | clean_baseline | raw_risk | clean_risk | raw_resources | clean_resources | raw_tracking | clean_tracking | baseline_unmatched | risk_unmatched | resources_unmatched | assignments_unmatched | evm_unmatched | baseline_dup_pairs | resource_dup_ids | assignment_dup_keys | sv_fail | spi_fail | cv_fail | cpi_fail | master_checksum_ok | baseline_checksum_ok | risk_checksum_ok | resources_checksum_ok | tracking_checksum_ok 
+----------------------------------------------+------------+--------------+--------------+----------------+----------+------------+---------------+-----------------+--------------+----------------+--------------------+----------------+---------------------+-----------------------+---------------+--------------------+------------------+---------------------+---------+----------+---------+----------+--------------------+----------------------+------------------+-----------------------+----------------------
+ PHASE 7 VALIDATE INTEGRATED DATABASE: FAILED |        243 |          231 |        25647 |          25647 |    25626 |      25626 |           808 |             808 |         1564 |           1564 |                  0 |              0 |                   0 |                     0 |             0 |                  2 |                0 |                     |       0 |        0 |       0 |        0 | f                  | f                    | t                | t                     | t
+(1 row)
+
+
+============================================================
+DOCUMENTED EXCEPTIONS (not failures):
+  - 125 master projects have no resources (by design)
+  - 159 master projects have no resource assignments
+  - 114 master projects have no EVM tracking
+  - 2 master projects missing from Baseline/Risk (C2024-03, C2024-04)
+  - 225 Baseline project summary rows (activity_id=0)
+  - 224 Risk project summary rows (activity_id=0)
+  - 24 Baseline null activity_id rows (C2018-08, C2025-02, C2025-15, C2025-16)
+  - 1 Baseline duplicate activity pair (C2023-12 id 89)
+  - 2 Risk duplicate pairs (C2023-12 id 89, C2023-13 id 244)
+  - 3 Risk unmatched activities (C2023-01 id 100, C2023-11 Siemens, C2025-04 id 1)
+  - 1 Resource blank summary row (C2016-42)
+  - 1 Resource assignment name mismatch (C2016-42 id 8)
+  - 22 EVM duplicate copies (C2019-08 Blank Label)
+  - 157 projects with baseline_cost > BAC (investigate, not force)
+  - 78 projects with EVM AC > BAC (investigate, not force)
+============================================================

@@ -1,0 +1,37 @@
+# GitHub upload .gitignore for Enterprise PMO Control Centre
+
+# --- Temp / scratch files (do not upload) ---
+tmp_phase7_profile2_output.txt
+tmp_phase7_profile3_output.txt
+tmp_phase7_profile2.sql
+tmp_phase7_profile3.sql
+tmp_phase7_full_scans.sql
+sql/tmp_profile_master_numeric.sql
+sql/tmp_profile_master_ranges.sql
+
+# --- Run outputs / logs (optional — keep validation outputs as evidence) ---
+audit_resources_run.txt
+sql_doc.txt
+
+# --- Agent / IDE / system files ---
+.agent/
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+~$*
+
+# --- Power BI (upload .pbix manually — it's binary) ---
+# Enterprise_PMO_Control_Centre.pbix
+/Enterprise_PMO_Control_Centre.pbix
+
+# --- Python / environment ---
+__pycache__/
+*.pyc
+.env
+venv/
+venv/
+.venv/
+
+# --- OS ---
+*.local

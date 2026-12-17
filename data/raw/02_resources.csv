@@ -1,0 +1,809 @@
+project_code,ID,Name,Type,Availability,Cost/Use,Cost/Unit,Assigned To,Total Cost
+C2011-01 Nursing Home Noordhinder,1,Handlanger,Renewable,20 ,0,30,1[2.00 Handlanger];2[2.00 Handlanger];3[2.00 Handlanger];4[2.00 Handlanger];5[2.00 Handlanger];6[2.00 Handlanger];31[2.00 Handlanger];37[2.00 Handlanger];47[2.00 Handlanger];50[4.00 Handlanger];58[3.00 Handlanger];73[0.10 Handlanger];77;80[0.10 Handlanger];83[2.00 Handlanger];85[0.50 Handlanger];95[0.50 Handlanger];99[0.25 Handlanger];103[0.05 Handlanger];110[0.11 Handlanger];114[0.50 Handlanger];118[0.50 Handlanger];122[0.10 Handlanger];131[0.17 Handlanger];146[0.50 Handlanger];152[0.10 Handlanger];157[0.10 Handlanger];163;,41981.1015625
+C2011-01 Nursing Home Noordhinder,2,Grondwerker,Renewable,3 ,0,30,9[2.00 Grondwerker];11[2.00 Grondwerker];30;42;43;45[2.00 Grondwerker];46[3.00 Grondwerker];76[2.00 Grondwerker];,7200
+C2011-01 Nursing Home Noordhinder,3,Bekister,Renewable,10 ,0,30,14;23;72;79[4.00 Bekister];84[2.00 Bekister];94[4.00 Bekister];98[2.00 Bekister];102;109[4.00 Bekister];113[10.00 Bekister];121[2.00 Bekister];129[2.00 Bekister];139[4.00 Bekister];140;144[4.00 Bekister];145[2.00 Bekister];149[4.00 Bekister];151[4.00 Bekister];156[4.00 Bekister];162;,172650
+C2011-01 Nursing Home Noordhinder,4,Ijzervlechter,Renewable,10 ,0,30,15;24[0.88 Ijzervlechter];65;69;73;80[2.00 Ijzervlechter];85[10.00 Ijzervlechter];95[10.00 Ijzervlechter];99[4.00 Ijzervlechter];103;110[2.00 Ijzervlechter];114[10.00 Ijzervlechter];118[5.00 Ijzervlechter];122[2.00 Ijzervlechter];131[4.00 Ijzervlechter];141;146[10.00 Ijzervlechter];152[2.00 Ijzervlechter];157[2.00 Ijzervlechter];163;,251025.59375
+C2011-01 Nursing Home Noordhinder,5,Betoneerder,Renewable,4 ,0,30,16;18[0.20 Betoneerder];25;27[0.19 Betoneerder];32[2.00 Betoneerder];34;39;50[0.50 Betoneerder];54[0.97 Betoneerder];60;66;70;74;77[2.00 Betoneerder];81;86[4.00 Betoneerder];96[4.00 Betoneerder];100;104;111;115;119[2.00 Betoneerder];123;132;142;147[2.00 Betoneerder];153;158;164[0.96 Betoneerder];,45806.1015625
+C2011-01 Nursing Home Noordhinder,6,Monteerder,Renewable,4 ,0,30,18;27[0.95 Monteerder];48;53[4.00 Monteerder];56;59;62;117[3.00 Monteerder];125[4.00 Monteerder];126[4.00 Monteerder];130;150[2.00 Monteerder];155[3.00 Monteerder];166[2.00 Monteerder];169;180[2.00 Monteerder];,31513.5
+C2011-01 Nursing Home Noordhinder,7,Metser,Renewable,10 ,0,30,33[4.00 Metser];38[2.00 Metser];127[10.00 Metser];128[2.00 Metser];160[10.00 Metser];174[4.00 Metser];161[4.00 Metser];167[10.00 Metser];168[2.00 Metser];177[2.00 Metser];178[4.00 Metser];179[4.00 Metser];,131220
+C2011-01 Nursing Home Noordhinder,8,Betonpomp,Renewable,2 ,0,53.25,66[0.36 Betonpomp];70[0.23 Betonpomp];86[0.53 Betonpomp];96;147[0.96 Betonpomp];,7096.62744140625
+C2011-01 Nursing Home Noordhinder,9,Bronbemaling,Renewable,2 ,0,125,10;,410000
+C2011-01 Nursing Home Noordhinder,10,Hydraulische Graafkraan,Renewable,2 ,0,83.8,31[0.70 Hydraulische Graafkraan];37;42[0.50 Hydraulische Graafkraan];43[0.50 Hydraulische Graafkraan];45[0.67 Hydraulische Graafkraan];46;47[0.67 Hydraulische Graafkraan];58[0.95 Hydraulische Graafkraan];64[0.57 Hydraulische Graafkraan];68[0.37 Hydraulische Graafkraan];76;,24194.080078125
+C2011-01 Nursing Home Noordhinder,11,Torenkraan,Renewable,2 ,0,70.8,32[0.99 Torenkraan];34[0.50 Torenkraan];73[0.03 Torenkraan];74[0.24 Torenkraan];77[0.80 Torenkraan];80[0.06 Torenkraan];81[0.60 Torenkraan];85[0.29 Torenkraan];95[0.28 Torenkraan];97[0.32 Torenkraan];99[0.11 Torenkraan];100[0.68 Torenkraan];103[0.03 Torenkraan];104[0.57 Torenkraan];110[0.06 Torenkraan];111[0.77 Torenkraan];114[0.29 Torenkraan];115[0.76 Torenkraan];117;118[0.15 Torenkraan];119[0.76 Torenkraan];122[0.06 Torenkraan];123;127[0.19 Torenkraan];130[0.33 Torenkraan];131[0.11 Torenkraan];132[0.36 Torenkraan];139;140[0.50 Torenkraan];144[0.97 Torenkraan];146[0.29 Torenkraan];149[0.97 Torenkraan];150[0.87 Torenkraan];152[0.06 Torenkraan];153[0.88 Torenkraan];155[0.76 Torenkraan];157[0.06 Torenkraan];158[0.76 Torenkraan];160[0.36 Torenkraan];174[0.07 Torenkraan];161;163[0.02 Torenkraan];164[0.96 Torenkraan];166[0.33 Torenkraan];167[0.17 Torenkraan];180[0.73 Torenkraan];,102362.7890625
+C2011-01 Nursing Home Noordhinder,12,Wals,Renewable,2 ,0,31.25,43[0.50 Wals];46;58[0.95 Wals];76;,4645.3125
+C2011-02 Social Housing Kortrijk,1,KRAAN,Renewable,2 kranen,0,21.875,9;10[0.10 KRAAN];11;12;17[0.10 KRAAN];18[0.10 KRAAN];19[0.50 KRAAN];20[0.10 KRAAN];21[0.50 KRAAN];22;23;24[0.10 KRAAN];29[0.10 KRAAN];30[0.10 KRAAN];31[0.50 KRAAN];32[0.10 KRAAN];33[0.50 KRAAN];34;35;36[0.10 KRAAN];41[0.10 KRAAN];42[0.10 KRAAN];43[0.50 KRAAN];44[0.10 KRAAN];45[0.50 KRAAN];46;47;48[0.10 KRAAN];53[0.10 KRAAN];54[0.10 KRAAN];55[0.50 KRAAN];56[0.10 KRAAN];57[0.50 KRAAN];58;59;60[0.10 KRAAN];65[0.10 KRAAN];66[0.10 KRAAN];67[0.50 KRAAN];68[0.10 KRAAN];69[0.50 KRAAN];70;71;72[0.10 KRAAN];73[0.20 KRAAN];74[0.05 KRAAN];79;80[0.10 KRAAN];81;82;87[0.10 KRAAN];88[0.10 KRAAN];89[0.50 KRAAN];90[0.10 KRAAN];91[0.50 KRAAN];92;93;94[0.10 KRAAN];99[0.10 KRAAN];100[0.10 KRAAN];101[0.50 KRAAN];102[0.10 KRAAN];103[0.50 KRAAN];104;105;106[0.10 KRAAN];111[0.10 KRAAN];112[0.10 KRAAN];113[0.50 KRAAN];114[0.10 KRAAN];115[0.50 KRAAN];116;117;118[0.10 KRAAN];123[0.10 KRAAN];124[0.10 KRAAN];125[0.50 KRAAN];126[0.10 KRAAN];127[0.50 KRAAN];128;129;130[0.10 KRAAN];131[0.20 KRAAN];132[0.05 KRAAN];,26232.5
+C2011-02 Social Housing Kortrijk,2,Arbeiders,Renewable,8 arbeiders,0,32,16[2.00 Arbeiders];17[4.00 Arbeiders];18[4.00 Arbeiders];19[4.00 Arbeiders];20[4.00 Arbeiders];21[4.00 Arbeiders];22[4.00 Arbeiders];23[4.00 Arbeiders];24[5.00 Arbeiders];26[5.00 Arbeiders];27[2.00 Arbeiders];28[4.00 Arbeiders];29[4.00 Arbeiders];30[4.00 Arbeiders];31[4.00 Arbeiders];32[4.00 Arbeiders];33[4.00 Arbeiders];34[4.00 Arbeiders];35[4.00 Arbeiders];36[5.00 Arbeiders];38[5.00 Arbeiders];39[2.00 Arbeiders];40[4.00 Arbeiders];41[4.00 Arbeiders];42[4.00 Arbeiders];43[4.00 Arbeiders];44[4.00 Arbeiders];45[4.00 Arbeiders];46[4.00 Arbeiders];47[4.00 Arbeiders];48[5.00 Arbeiders];50[5.00 Arbeiders];51[2.00 Arbeiders];52[4.00 Arbeiders];53[4.00 Arbeiders];54[4.00 Arbeiders];55[4.00 Arbeiders];56[4.00 Arbeiders];57[4.00 Arbeiders];58[4.00 Arbeiders];59[4.00 Arbeiders];60[5.00 Arbeiders];62[5.00 Arbeiders];63[2.00 Arbeiders];64[4.00 Arbeiders];65[4.00 Arbeiders];66[4.00 Arbeiders];67[4.00 Arbeiders];68[4.00 Arbeiders];69[4.00 Arbeiders];70[4.00 Arbeiders];71[4.00 Arbeiders];72[4.00 Arbeiders];73[4.00 Arbeiders];74[5.00 Arbeiders];86[2.00 Arbeiders];87[4.00 Arbeiders];88[4.00 Arbeiders];89[4.00 Arbeiders];90[4.00 Arbeiders];91[4.00 Arbeiders];92[4.00 Arbeiders];93[4.00 Arbeiders];94[5.00 Arbeiders];96[5.00 Arbeiders];97[2.00 Arbeiders];98[4.00 Arbeiders];99[4.00 Arbeiders];100[4.00 Arbeiders];101[4.00 Arbeiders];102[4.00 Arbeiders];103[4.00 Arbeiders];104[4.00 Arbeiders];105[4.00 Arbeiders];106[5.00 Arbeiders];108[5.00 Arbeiders];109[2.00 Arbeiders];110[4.00 Arbeiders];111[4.00 Arbeiders];112[4.00 Arbeiders];113[4.00 Arbeiders];114[4.00 Arbeiders];115[4.00 Arbeiders];116[4.00 Arbeiders];117[4.00 Arbeiders];118[5.00 Arbeiders];120[5.00 Arbeiders];121[2.00 Arbeiders];122[4.00 Arbeiders];123[4.00 Arbeiders];124[4.00 Arbeiders];125[4.00 Arbeiders];126[4.00 Arbeiders];127[4.00 Arbeiders];128[4.00 Arbeiders];129[4.00 Arbeiders];130[5.00 Arbeiders];,340224
+C2011-03 Family Day,1,Employees,Renewable,3 ,0,4,2[2.00 Employees];3;4;5;6;7[2.00 Employees];8;9[2.00 Employees];10[2.00 Employees];11;12;13;14;15;16;17[2.00 Employees];18;19;20;22;,8160
+C2011-03 Family Day,2,Full-Time,Renewable,2 ,0,12,1[2.00 Full-Time];21[2.00 Full-Time];,384
+C2011-04 Railway Station Sint-Joost,1,werkkracht,Renewable,1 ,0,56.26,1[0.83 werkkracht];2;3[0.50 werkkracht];4[0.83 werkkracht];5[0.83 werkkracht];6[0.50 werkkracht];7[0.50 werkkracht];8[0.33 werkkracht];9[0.50 werkkracht];10[0.50 werkkracht];11[0.50 werkkracht];12[0.50 werkkracht];13[0.83 werkkracht];14[0.50 werkkracht];15[0.50 werkkracht];16[0.50 werkkracht];17[0.33 werkkracht];18;,46090.75390625
+C2011-04 Railway Station Sint-Joost,2,kraan,Renewable,1 ,0,30,1[0.25 kraan];2[0.25 kraan];3[0.75 kraan];4[0.50 kraan];5[0.50 kraan];6[0.25 kraan];9[0.75 kraan];18[0.50 kraan];,13740
+C2011-05 Telecom System Agnes,1,project leader,Renewable,1 #persons,0,100,1;2;4;5;20;21;,7200
+C2011-05 Telecom System Agnes,2,procurement manager,Renewable,1 #persons,0,55,3;,440
+C2011-05 Telecom System Agnes,3,technician,Renewable,3 #persons,0,46,7[2.00 technician];8[3.00 technician];9[3.00 technician];12[3.00 technician];17[3.00 technician];18;20;,30176
+C2011-05 Telecom System Agnes,4,programmer,Renewable,1 #persons,0,80,13;17;18;19;,6400
+C2011-05 Telecom System Agnes,5,steeplejack,Renewable,1 #persons,200,0,12;,200
+C2011-05 Telecom System Agnes,6,subcontracted technicians,Renewable,9 #persons,0,55.2,10[3.00 subcontracted technicians];11[3.00 subcontracted technicians];14[3.00 subcontracted technicians];15[3.00 subcontracted technicians];16[3.00 subcontracted technicians];,63590.3984375
+C2011-06 Veterinary Exposition,1,Previous Exposition Commission,Renewable,1 ,0,0,2;4;13;14;17;,0
+C2011-06 Veterinary Exposition,2,Core Staff,Renewable,1 ,0,0,3;68;69;70;76;,0
+C2011-06 Veterinary Exposition,3,Main Officer,Renewable,1 ,0,0,4;6;7;10;20;21;28;29;30;33;38;44;45;50;53;60;61;62;63;64;65;68;69;70;75;76;77;79;,0
+C2011-06 Veterinary Exposition,4,Conference Supervisor,Renewable,1 ,0,0,5;10;31;53;68;69;70;75;76;,0
+C2011-06 Veterinary Exposition,5,Catalogue Supervisor,Renewable,1 ,0,0,10;28;32;33;38;39;40;53;60;68;69;70;75;76;,0
+C2011-06 Veterinary Exposition,6,Catering Supervisor,Renewable,1 ,0,0,7;8;10;47;53;62;68;69;70;75;76;,0
+C2011-06 Veterinary Exposition,7,Finance Manager,Renewable,1 ,0,0,9;10;27;43;48;49;53;68;69;70;73;74;75;76;77;79;84;,0
+C2011-06 Veterinary Exposition,8,Translator,Renewable,1 ,0,0,15;34;43;63;65;,0
+C2011-06 Veterinary Exposition,9,Layouter,Renewable,1 ,0,0,16;35;36;51;,0
+C2011-06 Veterinary Exposition,10,Exhibition Company,Renewable,1 ,0,0,6;22;64;68;69;,0
+C2011-06 Veterinary Exposition,11,Public Relations,Renewable,1 ,0,0,10;23;24;53;54;55;56;57;58;59;68;69;70;75;76;,0
+C2011-06 Veterinary Exposition,12,Treasurer,Renewable,1 ,0,0,68;69;70;72;76;77;78;,0
+C2011-06 Veterinary Exposition,13,Webmaster,Renewable,1 ,0,0,43;,0
+C2011-06 Veterinary Exposition,14,Printing Company,Renewable,1 ,0,0,37;39;52;,0
+C2011-06 Veterinary Exposition,15,Bar Supervisor,Renewable,1 ,0,0,10;46;53;60;62;68;69;70;75;76;,0
+C2011-07 Patient Transport System,1,Project Coordinator,Renewable,1 #persons,0,31.28,1;3;4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23;24;25;26;27;28;31;32;33;34;35;36;37;38;39;40;41;42;43;44;47;48;49;,16953.765625
+C2011-07 Patient Transport System,2,Headnurses,Renewable,65 #persons,0,31.28,2[65.00 Headnurses];28[65.00 Headnurses];40[17.00 Headnurses];41[16.00 Headnurses];42[16.00 Headnurses];43[16.00 Headnurses];48[65.00 Headnurses];,48796.80078125
+C2011-07 Patient Transport System,3,ICT committee,Renewable,5 #persons,0,27.62,4[5.00 ICT committee];6;10;13[5.00 ICT committee];20[5.00 ICT committee];24[5.00 ICT committee];27[5.00 ICT committee];29[2.00 ICT committee];30[2.00 ICT committee];35;45[5.00 ICT committee];,12097.5595703125
+C2011-07 Patient Transport System,4,Board of directors,Renewable,7 #persons,0,62.1,4[7.00 Board of directors];10[7.00 Board of directors];13[7.00 Board of directors];17[7.00 Board of directors];19;23[7.00 Board of directors];26;27[7.00 Board of directors];47[7.00 Board of directors];,11799.001953125
+C2011-07 Patient Transport System,5,Stretcher-bearer/logisticians,Renewable,24 #persons,0,22.31,2[24.00 Stretcher-bearer/logisticians];28[24.00 Stretcher-bearer/logisticians];34[24.00 Stretcher-bearer/logisticians];38[12.00 Stretcher-bearer/logisticians];39[12.00 Stretcher-bearer/logisticians];,14992.3203125
+C2011-08 Sports Center Tielt,1,#People,Renewable,10 #10,0,12.5,1[10.00 #People];2[6.00 #People];3;4[2.00 #People];5[7.00 #People];6[4.00 #People];7[5.00 #People];8[3.00 #People];9[5.00 #People];10[2.00 #People];11[7.00 #People];12[5.00 #People];13[8.00 #People];14[6.00 #People];15[6.00 #People];16[3.00 #People];17[2.00 #People];18[3.00 #People];19[2.00 #People];20[5.00 #People];21[3.00 #People];22[2.00 #People];23[3.00 #People];24[8.00 #People];25[3.00 #People];26[5.00 #People];,54100
+C2011-09 Commercial IT Project,1,Programmers,Renewable,3 Programmers,0,17,10;11[1.50 Programmers];16[2.00 Programmers];17[2.50 Programmers];18[2.00 Programmers];19[3.00 Programmers];20[2.00 Programmers];21[3.00 Programmers];31[2.00 Programmers];32;,4845
+C2011-09 Commercial IT Project,2,IT Manager,Renewable,1 IT Manager,0,29,1[0.20 IT Manager];39[0.10 IT Manager];40[0.10 IT Manager];28;29[0.50 IT Manager];34;35[0.50 IT Manager];,493
+C2011-09 Commercial IT Project,3,Database administrator,Renewable,1 Database administrator,0,19,4;5[0.50 Database administrator];6;8;9;12[0.40 Database administrator];13[0.60 Database administrator];14[0.40 Database administrator];15[0.60 Database administrator];31[0.30 Database administrator];,1103.90002441406
+C2011-09 Commercial IT Project,4,Analyst programmer,Renewable,1 Analyst programmer,0,19,1;2;3;5[0.50 Analyst programmer];7[0.30 Analyst programmer];27[0.30 Analyst programmer];28;31[0.10 Analyst programmer];33[0.20 Analyst programmer];34;,1084.90002441406
+C2011-09 Commercial IT Project,5,Secretary,Renewable,1 Secretary,0,11,37;27;33;,286
+C2011-09 Commercial IT Project,6,Marketing manager,Renewable,1 Marketing manager,0,30,39[0.50 Marketing manager];40[0.50 Marketing manager];37[0.50 Marketing manager];,510
+C2011-09 Commercial IT Project,7,Sales representatives,Renewable,2 Sales representatives,0,15,38[2.00 Sales representatives];,2400
+C2011-09 Commercial IT Project,8,Technicians,Renewable,3 Technicians,0,13,36[3.00 Technicians];41;42;,2600
+C2011-10 Building a House,1,Workforce,Renewable,6 ,0,15.5,1[2.00 Workforce];2[4.00 Workforce];3[5.00 Workforce];4[5.00 Workforce];5[3.33 Workforce];6[4.00 Workforce];7[1.71 Workforce];8[6.00 Workforce];9[6.00 Workforce];10[3.00 Workforce];11[3.00 Workforce];12[3.00 Workforce];13[6.00 Workforce];14[2.00 Workforce];15[3.00 Workforce];16[3.00 Workforce];17[3.00 Workforce];18[4.00 Workforce];19[2.40 Workforce];20[1.71 Workforce];21[1.71 Workforce];22[1.14 Workforce];23[3.00 Workforce];24[2.40 Workforce];25[1.71 Workforce];26[6.00 Workforce];27[1.14 Workforce];28[3.00 Workforce];29[4.00 Workforce];30[4.00 Workforce];31[4.00 Workforce];32[2.00 Workforce];,124124
+C2011-11 Eating Belgium,1,Team,Renewable,5 mensen,0,10,1[5.00 Team];23;13;2;3[5.00 Team];4[4.00 Team];22;5;6;7[2.00 Team];8;14;15;16;17;18;21;10[5.00 Team];9;11[2.00 Team];12;19[3.00 Team];20[5.00 Team];,37760
+C2011-11 Eating Belgium,2,volunteers,Renewable,20 mensen,0,0,19[20.00 volunteers];,0
+C2011-12 Claeys-Verhelst Premises,1,plumber,Renewable,4 #4,0,36,30;52;53;,8640
+C2011-12 Claeys-Verhelst Premises,2,electrician,Renewable,4 #4,0,32,29;51;61;54;,24320
+C2011-12 Claeys-Verhelst Premises,3,team VDW,Renewable,8 #8,0,38.56,6[4.00 team VDW];17;69;18[3.00 team VDW];21[3.00 team VDW];23[5.00 team VDW];19[4.00 team VDW];20[4.00 team VDW];22[3.00 team VDW];24[4.00 team VDW];25[2.00 team VDW];28[5.00 team VDW];,173057.28125
+C2011-12 Claeys-Verhelst Premises,4,mason,Renewable,4 #4,0,40.65,27;45;55;,9756
+C2011-12 Claeys-Verhelst Premises,5,heating,Renewable,2 #2,0,43.2,59;60;,13824
+C2011-12 Claeys-Verhelst Premises,6,roofing,Renewable,4 #4,0,36,49[4.00 roofing];,11520
+C2011-12 Claeys-Verhelst Premises,7,windows,Renewable,3 #3,0,38,26[3.00 windows];,9120
+C2011-12 Claeys-Verhelst Premises,8,flooring,Renewable,4 #4,0,41.56,35;57;58;,19948.80078125
+C2011-12 Claeys-Verhelst Premises,9,chapen,Renewable,3 #3,0,0,34[2.00 chapen];56;,0
+C2011-12 Claeys-Verhelst Premises,10,stucco,Renewable,4 #4,0,41.38,32[3.00 stucco];,14896.80078125
+C2011-12 Claeys-Verhelst Premises,11,painter,Renewable,6 #6,0,35,39[4.00 painter];,16800
+C2011-12 Claeys-Verhelst Premises,12,furniture,Renewable,5 #5,0,42,40[5.00 furniture];,8400
+C2012-01 Manufacturing Tool Cost Module,1,Dirk Pilu,Renewable,1 ,0,72.8,3;4;5;8;9;10;11;12;38;,10337.599609375
+C2012-01 Manufacturing Tool Cost Module,2,Geert Engelrest,Renewable,1 ,0,61.35,3;4;5;8;9;10;11;12;38;,8711.69921875
+C2012-01 Manufacturing Tool Cost Module,3,Hubert Lutters,Renewable,1 ,0,50.45,8;9;10;11;12;16;17;30;34;35;38;39;,16547.6015625
+C2012-01 Manufacturing Tool Cost Module,4,Kristof Himpens,Renewable,1 ,0,50.45,8;9;10;11;12;20;21;22;25;26;27;34;35;38;39;,17758.40234375
+C2012-01 Manufacturing Tool Cost Module,5,Youri Deweerdt,Renewable,1 ,0,61.35,8;9;10;11;12;38;,8343.599609375
+C2012-02 Nut Mixing Station,1,Herassen,Renewable,100 ,0,0,6[50.00 Herassen];,0
+C2012-02 Nut Mixing Station,2,Vergaderkeet,Renewable,1 ,0,0,6;,0
+C2012-02 Nut Mixing Station,3,Graafkraan + bestuurder,Renewable,1 ,0,150,8;10;22;,7200
+C2012-02 Nut Mixing Station,4,Vrachtwagen,Renewable,1 ,0,150,8;,3600
+C2012-02 Nut Mixing Station,5,Paalboorinstallatie + bestuurder,Renewable,1 ,0,350,9;51;,8400
+C2012-02 Nut Mixing Station,6,Arbeider,Renewable,20 ,0,40,8;9[2.00 Arbeider];10[3.00 Arbeider];12[4.00 Arbeider];13[2.00 Arbeider];15[3.00 Arbeider];16[3.00 Arbeider];17[3.00 Arbeider];19[2.00 Arbeider];20[2.00 Arbeider];21;22;23[4.00 Arbeider];24[4.00 Arbeider];25[2.00 Arbeider];26;27[2.00 Arbeider];28[2.00 Arbeider];29[2.00 Arbeider];31[2.00 Arbeider];46[2.00 Arbeider];48[2.00 Arbeider];49[4.00 Arbeider];51[3.00 Arbeider];59[2.00 Arbeider];,40000
+C2012-02 Nut Mixing Station,7,Montagekraan + bestuurder,Renewable,1 ,0,250,15;16;17;37;,24000
+C2012-02 Nut Mixing Station,8,Betonpomp + bediener,Renewable,1 ,0,75,19;24;,1800
+C2012-02 Nut Mixing Station,9,Vlindertoestel,Renewable,2 ,0,10,19;24[2.00 Vlindertoestel];,320
+C2012-02 Nut Mixing Station,10,Metser,Renewable,1 ,0,40,26;,960
+C2012-02 Nut Mixing Station,11,Hoogtewerker,Renewable,12 ,0,40,15[2.00 Hoogtewerker];16[2.00 Hoogtewerker];17[2.00 Hoogtewerker];37[2.00 Hoogtewerker];38[2.00 Hoogtewerker];39;40;42;43;44;46;52[2.00 Hoogtewerker];54;56;57;58;59;60;61;,20480
+C2012-02 Nut Mixing Station,12,Verreiker + bestuurder,Renewable,4 ,0,150,21;27;29;38;39;40;46;51;52;53;55;,19200
+C2012-02 Nut Mixing Station,13,Dakwerkers,Renewable,3 ,0,40,32[3.00 Dakwerkers];33[3.00 Dakwerkers];,4800
+C2012-02 Nut Mixing Station,14,Veiligheidsinstallateur,Renewable,1 ,0,60,34;,480
+C2012-02 Nut Mixing Station,15,Staalmonteur,Renewable,4 ,0,40,36[2.00 Staalmonteur];37[4.00 Staalmonteur];38[2.00 Staalmonteur];39[2.00 Staalmonteur];40[2.00 Staalmonteur];,6400
+C2012-02 Nut Mixing Station,16,Elektricien,Renewable,3 ,0,40,42[3.00 Elektricien];,4800
+C2012-02 Nut Mixing Station,17,Stukadoor,Renewable,1 ,0,40,48;,960
+C2012-02 Nut Mixing Station,18,Schilder,Renewable,1 ,0,40,48;,960
+C2012-02 Nut Mixing Station,19,Loodgieter,Renewable,5 ,0,40,43[3.00 Loodgieter];44[2.00 Loodgieter];,3200
+C2012-02 Nut Mixing Station,20,Techniekers Nut Mixing Station,Renewable,9 ,0,40,52[3.00 Techniekers Nut Mixing Station];53[3.00 Techniekers Nut Mixing Station];54[2.00 Techniekers Nut Mixing Station];55[2.00 Techniekers Nut Mixing Station];56[2.00 Techniekers Nut Mixing Station];58[2.00 Techniekers Nut Mixing Station];,8320
+C2012-02 Nut Mixing Station,21,Technieker Automatisering,Renewable,2 ,0,40,60;,1600
+C2012-02 Nut Mixing Station,22,Brandtechnicus,Renewable,2 ,0,40,61[2.00 Brandtechnicus];,1920
+C2012-02 Nut Mixing Station,23,Pneumatische drilhamer,Renewable,2 ,0,15,12;,600
+C2012-02 Nut Mixing Station,24,Chauffagist,Renewable,2 ,0,40,57[2.00 Chauffagist];,1920
+C2012-04 Asti-Cuneo Highway,1,Labourers,Renewable,10 men,0,60,1[2.00 Labourers];2[4.00 Labourers];3[3.00 Labourers];4[2.00 Labourers];5[3.00 Labourers];6[2.00 Labourers];7[7.00 Labourers];8[4.00 Labourers];9[3.00 Labourers];14[3.00 Labourers];11[4.00 Labourers];19[10.00 Labourers];20[4.00 Labourers];17[9.00 Labourers];22[4.00 Labourers];24[4.00 Labourers];25[6.00 Labourers];27[4.00 Labourers];29[4.00 Labourers];31[4.00 Labourers];33[4.00 Labourers];34[5.00 Labourers];36[5.00 Labourers];41[3.00 Labourers];42[3.00 Labourers];38[10.00 Labourers];39[4.00 Labourers];63[2.00 Labourers];62[4.00 Labourers];66[5.00 Labourers];68[4.00 Labourers];69[5.00 Labourers];82[3.00 Labourers];83[4.00 Labourers];75[10.00 Labourers];73[3.00 Labourers];72[10.00 Labourers];80[3.00 Labourers];78[4.00 Labourers];77[3.00 Labourers];48[3.00 Labourers];49[3.00 Labourers];46[10.00 Labourers];44[4.00 Labourers];58[3.00 Labourers];59[4.00 Labourers];52[3.00 Labourers];51[8.00 Labourers];55[3.00 Labourers];56[4.00 Labourers];85[7.00 Labourers];86[4.00 Labourers];87[5.00 Labourers];88[3.00 Labourers];89[2.00 Labourers];91[2.00 Labourers];92[2.00 Labourers];93[2.00 Labourers];94[2.00 Labourers];,1014120
+C2012-04 Asti-Cuneo Highway,2,Truck IVECO Trakker,Renewable,6 mach,0,70,1;2[3.00 Truck IVECO Trakker];3;4;5;6;7[5.00 Truck IVECO Trakker];8[2.00 Truck IVECO Trakker];9;14;11;19[6.00 Truck IVECO Trakker];20;17[6.00 Truck IVECO Trakker];22;24[3.00 Truck IVECO Trakker];25;27;29;31;33;34;36[3.00 Truck IVECO Trakker];41[2.00 Truck IVECO Trakker];42;38[6.00 Truck IVECO Trakker];39;63;62[2.00 Truck IVECO Trakker];66;68;69;82[2.00 Truck IVECO Trakker];83[2.00 Truck IVECO Trakker];75[6.00 Truck IVECO Trakker];72[6.00 Truck IVECO Trakker];80;78[2.00 Truck IVECO Trakker];77;48[2.00 Truck IVECO Trakker];49;46[6.00 Truck IVECO Trakker];44[2.00 Truck IVECO Trakker];58[2.00 Truck IVECO Trakker];59[2.00 Truck IVECO Trakker];51[6.00 Truck IVECO Trakker];55;56[2.00 Truck IVECO Trakker];85[5.00 Truck IVECO Trakker];86;87[2.00 Truck IVECO Trakker];88;89;91;92;93;94;,650790
+C2012-04 Asti-Cuneo Highway,3,Bulldozer D8T,Renewable,1 mach,0,75,3;9;42;83;49;59;,22950
+C2012-04 Asti-Cuneo Highway,4,Wheel Loader,Renewable,2 mach,0,60,2;3;7[2.00 Wheel Loader];9;19[2.00 Wheel Loader];25;36;42;38[2.00 Wheel Loader];83;75[2.00 Wheel Loader];72[2.00 Wheel Loader];49;46[2.00 Wheel Loader];59;87[2.00 Wheel Loader];93;,140400
+C2012-04 Asti-Cuneo Highway,5,Sheepfoot rolles,Renewable,2 mach,0,70,7;19;17;36;38;75;73;72;46;52;,75600
+C2012-04 Asti-Cuneo Highway,6,Smooth Roller,Renewable,2 mach,0,60,85;,16200
+C2012-04 Asti-Cuneo Highway,7,Crawler Excavator,Renewable,2 mach,0,98,8;17[2.00 Crawler Excavator];22;24;62;73;78;77;44;52;51[2.00 Crawler Excavator];55;56;,58212
+C2012-04 Asti-Cuneo Highway,8,Drilling Rid,Renewable,1 mach,0,75,25;,2700
+C2012-04 Asti-Cuneo Highway,9,Concrete Mixer Truck,Renewable,1 mach,0,95,7;11;19;25;27;29;31;34;38;66;,43605
+C2012-04 Asti-Cuneo Highway,10,Crane,Renewable,1 mach,0,105,4;14;11;20;22;25;27;29;31;33;34;39;63;62;66;68;69;80;78;77;44;55;56;92;,46305
+C2012-04 Asti-Cuneo Highway,11,Paler,Renewable,1 mach,0,65,8;85;,18135
+C2012-04 Asti-Cuneo Highway,12,Cold Milling Machine,Renewable,1 mach,0,230,41;82;48;58;,8280
+C2012-04 Asti-Cuneo Highway,13,Pile Driver,Renewable,1 mach,0,48,86;,11664
+C2012-04 Asti-Cuneo Highway,14,Pruning Machine,Renewable,1 mach,0,40,87;,3240
+C2012-04 Asti-Cuneo Highway,15,Tank Truck,Renewable,1 mach,0,78,75;73;72;46;52;,42120
+C2012-04 Asti-Cuneo Highway,16,Line Striper Machine,Renewable,1 mach,0,30,89;,540
+C2012-04 Asti-Cuneo Highway,17,Materials,Consumable,-1 €,0,1,1[10000.00F Materials];6[30000.00F Materials];7[50000.00F Materials];14[3000.00F Materials];11[3000.00F Materials];19[55000.00F Materials];20[23000.00F Materials];22[1500.00F Materials];24[0.00F Materials];25[190000.00F Materials];27[100000.00F Materials];29[11000.00F Materials];31[81000.00F Materials];33[52000.00F Materials];34[23500.00F Materials];36[18000.00F Materials];38[68600.00F Materials];39[12600.00F Materials];63[6000.00F Materials];62[15000.00F Materials];66[88000.00F Materials];68[50000.00F Materials];69[8000.00F Materials];75[140000.00F Materials];73[1800.00F Materials];80[7000.00F Materials];78[20000.00F Materials];77[3600.00F Materials];46[32000.00F Materials];44[10000.00F Materials];52[15000.00F Materials];55[26000.00F Materials];56[10000.00F Materials];86[300000.00F Materials];87[15000.00F Materials];88[16500.00F Materials];89[80000.00F Materials];,1576100
+C2012-04 Asti-Cuneo Highway,18,Paving Material,Consumable,-1 €,0,1,85[2500000.00F Paving Material];,2500000
+C2012-05 Tappan Zee Bridge,1,Sheetpile Vibratory Hammer,Renewable,3 ,0,2000,9[2.00 Sheetpile Vibratory Hammer];10[2.00 Sheetpile Vibratory Hammer];13;16;,6200000
+C2012-05 Tappan Zee Bridge,2,Barge Mounted 500 ton Crane,Renewable,1 ,0,3500,8;,4375000
+C2012-05 Tappan Zee Bridge,3,Barge Mounted 100 ton Crane,Renewable,8 ,0,1500,3[2.00 Barge Mounted 100 ton Crane];8[3.00 Barge Mounted 100 ton Crane];11[2.00 Barge Mounted 100 ton Crane];12[2.00 Barge Mounted 100 ton Crane];13;16;,13275000
+C2012-05 Tappan Zee Bridge,4,Pile Vibratory Hammer,Renewable,4 ,0,2695,8[4.00 Pile Vibratory Hammer];11[2.00 Pile Vibratory Hammer];12[2.00 Pile Vibratory Hammer];,19943000
+C2012-05 Tappan Zee Bridge,5,Compressors,Renewable,20 ,0,1560,1[4.00 Compressors];3[10.00 Compressors];9[15.00 Compressors];10[15.00 Compressors];13[15.00 Compressors];14[5.00 Compressors];16[15.00 Compressors];17[5.00 Compressors];,78780000
+C2012-05 Tappan Zee Bridge,6,Generators,Renewable,25 ,0,1000,1[16.00 Generators];2[5.00 Generators];3[15.00 Generators];8[10.00 Generators];9[15.00 Generators];10[15.00 Generators];11[10.00 Generators];12[10.00 Generators];13[15.00 Generators];14[10.00 Generators];15[5.00 Generators];16[15.00 Generators];17[10.00 Generators];18[5.00 Generators];,111750000
+C2012-05 Tappan Zee Bridge,7,Water Pumps,Renewable,25 ,0,1500,9[20.00 Water Pumps];10[20.00 Water Pumps];11[5.00 Water Pumps];12[5.00 Water Pumps];13[15.00 Water Pumps];15[5.00 Water Pumps];16[15.00 Water Pumps];18[5.00 Water Pumps];,81750000
+C2012-05 Tappan Zee Bridge,8,Rock Socket Drilling Rig,Renewable,4 ,0,3080,3[2.00 Rock Socket Drilling Rig];9[2.00 Rock Socket Drilling Rig];10[2.00 Rock Socket Drilling Rig];,8624000
+C2012-05 Tappan Zee Bridge,9,Tug Boats,Renewable,18 ,0,1540,3[2.00 Tug Boats];4[4.00 Tug Boats];5[4.00 Tug Boats];6[4.00 Tug Boats];7[8.00 Tug Boats];8[2.00 Tug Boats];9[4.00 Tug Boats];10[4.00 Tug Boats];11[4.00 Tug Boats];12[4.00 Tug Boats];13[2.00 Tug Boats];16[2.00 Tug Boats];,37730000
+C2012-05 Tappan Zee Bridge,10,Dredges,Renewable,2 ,0,5775,4[2.00 Dredges];5[2.00 Dredges];6[2.00 Dredges];,19057500
+C2012-05 Tappan Zee Bridge,11,Hopper Scows,Renewable,40 ,0,3080,3[12.00 Hopper Scows];7[12.00 Hopper Scows];8[20.00 Hopper Scows];9[8.00 Hopper Scows];10[8.00 Hopper Scows];11[12.00 Hopper Scows];12[12.00 Hopper Scows];13[10.00 Hopper Scows];16[10.00 Hopper Scows];,224224000
+C2012-05 Tappan Zee Bridge,12,Dump Scows,Renewable,6 ,0,2310,2;3;4[4.00 Dump Scows];5[4.00 Dump Scows];6[4.00 Dump Scows];9;10;11;12;13[2.00 Dump Scows];14[2.00 Dump Scows];16;17[2.00 Dump Scows];,32802000
+C2012-05 Tappan Zee Bridge,13,Flat Deck Barges,Renewable,20 ,0,0,,0
+C2012-05 Tappan Zee Bridge,14,Concrete Delivery Barges,Renewable,20 ,0,3080,,0
+C2012-05 Tappan Zee Bridge,15,Concrete Pumping Barges,Renewable,6 ,0,3850,3[4.00 Concrete Pumping Barges];9[5.00 Concrete Pumping Barges];10[5.00 Concrete Pumping Barges];13[2.00 Concrete Pumping Barges];16[2.00 Concrete Pumping Barges];,36190000
+C2012-05 Tappan Zee Bridge,16,Pile Delivery Barges,Renewable,8 ,0,3080,7[6.00 Pile Delivery Barges];11[2.00 Pile Delivery Barges];12[2.00 Pile Delivery Barges];,14784000
+C2012-05 Tappan Zee Bridge,17,Truss Delivery Barges,Renewable,2 ,0,4620,11[2.00 Truss Delivery Barges];12[2.00 Truss Delivery Barges];,11088000
+C2012-05 Tappan Zee Bridge,18,Truss Lifting Winches,Renewable,3 ,0,2695,11;12;,3234000
+C2012-05 Tappan Zee Bridge,19,Jacking T Cranes (pylons),Renewable,10 ,0,4620,8[2.00 Jacking T Cranes (pylons)];11;12;,17094000
+C2012-05 Tappan Zee Bridge,20,Temporary Cable Stayed Pylon,Renewable,8 ,0,1925,8[6.00 Temporary Cable Stayed Pylon];11[2.00 Temporary Cable Stayed Pylon];12[2.00 Temporary Cable Stayed Pylon];,19057500
+C2012-06 Youth Hostel Merkenveld,1,Arbeider,Renewable,4 workers,0,0,1;2[2.00 Arbeider];3;4[3.00 Arbeider];5[2.00 Arbeider];6;7[4.00 Arbeider];8[4.00 Arbeider];9[3.00 Arbeider];10[4.00 Arbeider];11[2.00 Arbeider];12[2.00 Arbeider];13[3.00 Arbeider];14[3.00 Arbeider];15[2.00 Arbeider];16[2.00 Arbeider];17[2.00 Arbeider];18[3.00 Arbeider];19[3.00 Arbeider];20[3.00 Arbeider];21[2.00 Arbeider];22[3.00 Arbeider];23;24[2.00 Arbeider];25[3.00 Arbeider];26[2.00 Arbeider];27[4.00 Arbeider];28[4.00 Arbeider];29[4.00 Arbeider];30[3.00 Arbeider];31[4.00 Arbeider];32[4.00 Arbeider];33[4.00 Arbeider];34[4.00 Arbeider];35[4.00 Arbeider];36[2.00 Arbeider];37;40;42[3.00 Arbeider];43[3.00 Arbeider];46[2.00 Arbeider];,0
+C2012-06 Youth Hostel Merkenveld,2,Schrijnwerker,Renewable,1 cabinetmakers,0,0,36;40;45;,0
+C2012-06 Youth Hostel Merkenveld,3,Stukadoor,Renewable,2 stucco-workers,0,0,44[2.00 Stukadoor];,0
+C2012-06 Youth Hostel Merkenveld,4,Chauffagist,Renewable,1 chauffagist,0,0,38;39;46;,0
+C2012-06 Youth Hostel Merkenveld,5,Electricien,Renewable,1 electrician,0,0,41;,0
+C2012-08 Sea Electricity,1,Skipper,Renewable,4 s,0,60,3;6;7;526[0.50 Skipper];527[0.50 Skipper];528[0.50 Skipper];529[0.50 Skipper];530[0.50 Skipper];531[0.50 Skipper];532[0.50 Skipper];533[0.50 Skipper];534[0.50 Skipper];535[0.50 Skipper];536[0.50 Skipper];537[0.50 Skipper];538[0.50 Skipper];539[0.50 Skipper];540[0.50 Skipper];541[0.50 Skipper];542[0.50 Skipper];543[0.50 Skipper];544[0.50 Skipper];545[0.50 Skipper];546[0.50 Skipper];547[0.50 Skipper];548[0.50 Skipper];549[0.50 Skipper];550[0.50 Skipper];12;13;14;196;197;198;199;200;201;202;203;204;205;206;207;208;209;210;211;212;213;214;215;216;217;16;17;162;218;219;220;221;222;223;224;225;226;227;228;229;230;231;232;233;234;235;236;237;238;239;240;241;242;243;244;245;246;247;248;249;250;251;252;253;254;255;256;257;258;259;260;261;262;263;264;313;314;315;316;317;318;319;320;321;322;323;324;325;326;327;328;329;330;331;332;333;334;335;336;289;290;291;292;293;294;295;296;297;298;299;300;301;302;303;304;305;306;307;308;309;310;311;312;265;266;267;268;269;270;271;272;273;274;275;276;277;278;279;280;281;282;283;284;285;286;287;288;502[2.00 Skipper];503[2.00 Skipper];504[2.00 Skipper];505[2.00 Skipper];506[2.00 Skipper];507[2.00 Skipper];508[2.00 Skipper];509[2.00 Skipper];510[2.00 Skipper];511[2.00 Skipper];512[2.00 Skipper];513[2.00 Skipper];514[2.00 Skipper];515[2.00 Skipper];516[2.00 Skipper];517[2.00 Skipper];518[2.00 Skipper];519[2.00 Skipper];520[2.00 Skipper];521[2.00 Skipper];522[2.00 Skipper];523[2.00 Skipper];524[2.00 Skipper];525[2.00 Skipper];478[2.00 Skipper];479[2.00 Skipper];480[2.00 Skipper];481[2.00 Skipper];482[2.00 Skipper];483[2.00 Skipper];484[2.00 Skipper];485[2.00 Skipper];486[2.00 Skipper];487[2.00 Skipper];488[2.00 Skipper];489[2.00 Skipper];490[2.00 Skipper];491[2.00 Skipper];492[2.00 Skipper];493[2.00 Skipper];494[2.00 Skipper];495[2.00 Skipper];496[2.00 Skipper];497[2.00 Skipper];498[2.00 Skipper];499[2.00 Skipper];500[2.00 Skipper];501[2.00 Skipper];77;82;81;94;95;100;101;102;105;106;108;110;112;126;130;131;133;134;149;151;157;158;,521760
+C2012-08 Sea Electricity,2,Welder,Renewable,8 w,0,60,57;58;193[8.00 Welder];,130560
+C2012-08 Sea Electricity,3,Engineer,Renewable,18 e,0,160,3[3.00 Engineer];7[6.00 Engineer];12[6.00 Engineer];13[6.00 Engineer];14[6.00 Engineer];196[6.00 Engineer];197[6.00 Engineer];198[6.00 Engineer];199[6.00 Engineer];200[6.00 Engineer];201[6.00 Engineer];202[6.00 Engineer];203[6.00 Engineer];204[6.00 Engineer];205[6.00 Engineer];206[6.00 Engineer];207[6.00 Engineer];208[6.00 Engineer];209[6.00 Engineer];210[6.00 Engineer];211[6.00 Engineer];212[6.00 Engineer];213[6.00 Engineer];214[6.00 Engineer];215[6.00 Engineer];216[6.00 Engineer];217[6.00 Engineer];16[6.00 Engineer];17[6.00 Engineer];162[6.00 Engineer];218[6.00 Engineer];219[6.00 Engineer];220[6.00 Engineer];221[6.00 Engineer];222[6.00 Engineer];223[6.00 Engineer];224[6.00 Engineer];225[6.00 Engineer];226[6.00 Engineer];227[6.00 Engineer];228[6.00 Engineer];229[6.00 Engineer];230[6.00 Engineer];231[6.00 Engineer];232[6.00 Engineer];233[6.00 Engineer];234[6.00 Engineer];235[6.00 Engineer];236[6.00 Engineer];237[6.00 Engineer];238[6.00 Engineer];239[6.00 Engineer];240[6.00 Engineer];241[6.00 Engineer];242[6.00 Engineer];243[6.00 Engineer];244[6.00 Engineer];245[6.00 Engineer];246[6.00 Engineer];247[6.00 Engineer];248[6.00 Engineer];249[6.00 Engineer];250[6.00 Engineer];251[6.00 Engineer];252[6.00 Engineer];253[6.00 Engineer];254[6.00 Engineer];255[6.00 Engineer];256[6.00 Engineer];257[6.00 Engineer];258[6.00 Engineer];259[6.00 Engineer];260[6.00 Engineer];261[6.00 Engineer];262[6.00 Engineer];263[6.00 Engineer];264[6.00 Engineer];289[6.00 Engineer];290[6.00 Engineer];291[6.00 Engineer];292[6.00 Engineer];293[6.00 Engineer];294[6.00 Engineer];295[6.00 Engineer];296[6.00 Engineer];297[6.00 Engineer];298[6.00 Engineer];299[6.00 Engineer];300[6.00 Engineer];301[6.00 Engineer];302[6.00 Engineer];303[6.00 Engineer];304[6.00 Engineer];305[6.00 Engineer];306[6.00 Engineer];307[6.00 Engineer];308[6.00 Engineer];309[6.00 Engineer];310[6.00 Engineer];311[6.00 Engineer];312[6.00 Engineer];265[6.00 Engineer];266[6.00 Engineer];267[6.00 Engineer];268[6.00 Engineer];269[6.00 Engineer];270[6.00 Engineer];271[6.00 Engineer];272[6.00 Engineer];273[6.00 Engineer];274[6.00 Engineer];275[6.00 Engineer];276[6.00 Engineer];277[6.00 Engineer];278[6.00 Engineer];279[6.00 Engineer];280[6.00 Engineer];281[6.00 Engineer];282[6.00 Engineer];283[6.00 Engineer];284[6.00 Engineer];285[6.00 Engineer];286[6.00 Engineer];287[6.00 Engineer];288[6.00 Engineer];56[6.00 Engineer];57[3.00 Engineer];58[3.00 Engineer];502[8.00 Engineer];503[8.00 Engineer];504[8.00 Engineer];505[8.00 Engineer];506[8.00 Engineer];507[8.00 Engineer];508[8.00 Engineer];509[8.00 Engineer];510[8.00 Engineer];511[8.00 Engineer];512[8.00 Engineer];513[8.00 Engineer];514[8.00 Engineer];515[8.00 Engineer];516[8.00 Engineer];517[8.00 Engineer];518[8.00 Engineer];519[8.00 Engineer];520[8.00 Engineer];521[8.00 Engineer];522[8.00 Engineer];523[8.00 Engineer];524[8.00 Engineer];525[8.00 Engineer];478[8.00 Engineer];479[8.00 Engineer];480[8.00 Engineer];481[8.00 Engineer];482[8.00 Engineer];483[8.00 Engineer];484[8.00 Engineer];485[8.00 Engineer];486[8.00 Engineer];487[8.00 Engineer];488[8.00 Engineer];489[8.00 Engineer];490[8.00 Engineer];491[8.00 Engineer];492[8.00 Engineer];493[8.00 Engineer];494[8.00 Engineer];495[8.00 Engineer];496[8.00 Engineer];497[8.00 Engineer];498[8.00 Engineer];499[8.00 Engineer];500[8.00 Engineer];501[8.00 Engineer];82[4.00 Engineer];81[6.00 Engineer];94;95[6.00 Engineer];100[4.00 Engineer];101[4.00 Engineer];102[3.00 Engineer];106[3.00 Engineer];110[4.00 Engineer];111[4.00 Engineer];112[4.00 Engineer];126[3.00 Engineer];133[4.00 Engineer];134[4.00 Engineer];193;137[4.00 Engineer];138[4.00 Engineer];140[4.00 Engineer];149[4.00 Engineer];150[3.00 Engineer];151[6.00 Engineer];152[6.00 Engineer];,6740480
+C2012-08 Sea Electricity,4,Special team,Renewable,2 st,0,800,454;455;456;457;458;459;460;461;462;463;464;465;466;467;468;469;470;471;472;473;474;475;476;477;109[2.00 Special team];,2150400
+C2012-08 Sea Electricity,5,Disconnecting team,Renewable,1 dct,0,800,141;195;153;,64000
+C2012-08 Sea Electricity,6,Commissioning team,Renewable,1 ct,0,800,430;431;432;433;434;435;436;437;438;439;440;441;442;443;444;445;446;447;448;449;450;451;452;453;,1536000
+C2012-08 Sea Electricity,7,Testing team,Renewable,1 tt,0,800,406[0.20 Testing team];407[0.20 Testing team];408[0.20 Testing team];409[0.20 Testing team];410[0.20 Testing team];411[0.20 Testing team];412[0.20 Testing team];413[0.20 Testing team];414[0.20 Testing team];415[0.20 Testing team];416[0.20 Testing team];417[0.20 Testing team];418[0.20 Testing team];419[0.20 Testing team];421[0.20 Testing team];420[0.20 Testing team];422[0.20 Testing team];423[0.20 Testing team];424[0.20 Testing team];425[0.20 Testing team];426[0.20 Testing team];427[0.20 Testing team];428[0.20 Testing team];429[0.20 Testing team];107;139;194;154;,371200
+C2012-08 Sea Electricity,8,Diving team,Renewable,1 dvt,0,900,265;266;267;268;269;270;271;272;273;274;275;276;277;278;279;280;281;282;283;284;285;286;287;288;,345600
+C2012-08 Sea Electricity,9,Crane,Renewable,3 c,0,200,526;527;528;529;530;531;532;533;534;535;536;537;538;539;540;541;542;543;544;545;546;547;548;549;550;313[2.00 Crane];314[2.00 Crane];315[2.00 Crane];316[2.00 Crane];317[2.00 Crane];318[2.00 Crane];319[2.00 Crane];320[2.00 Crane];321[2.00 Crane];322[2.00 Crane];323[2.00 Crane];324[2.00 Crane];325[2.00 Crane];326[2.00 Crane];327[2.00 Crane];328[2.00 Crane];329[2.00 Crane];330[2.00 Crane];331[2.00 Crane];332[2.00 Crane];333[2.00 Crane];334[2.00 Crane];335[2.00 Crane];336[2.00 Crane];56[3.00 Crane];57;58;502;503;504;505;506;507;508;509;510;511;512;513;514;515;516;517;518;519;520;521;522;523;524;525;77;82;94;105;131[2.00 Crane];193;140;,1145600
+C2012-08 Sea Electricity,10,Vessel Pompei,Renewable,1 vp,0,3320,6;7;16;162;218;219;220;221;222;223;224;225;226;227;228;229;230;231;232;233;234;235;236;237;238;239;240;100;101;102;106;126;157;158;,4568320
+C2012-08 Sea Electricity,11,Vessel Neptune,Renewable,1 vn,0,3750,502;503;504;505;506;507;508;509;510;511;512;513;514;515;516;517;518;519;520;521;522;523;524;525;478;479;480;481;482;483;484;485;486;487;488;489;490;491;492;493;494;495;496;497;498;499;500;501;,5760000
+C2012-08 Sea Electricity,12,Vessel Vagant,Renewable,1 vv,0,3180,502;503;504;505;506;507;508;509;510;511;512;513;514;515;516;517;518;519;520;521;522;523;524;525;478;479;480;481;482;483;484;485;486;487;488;489;490;491;492;493;494;495;496;497;498;499;500;501;,4884480
+C2012-08 Sea Electricity,13,Vessel Sternat Spirit,Renewable,1 vss,0,3250,130;131;,468000
+C2012-08 Sea Electricity,14,Vessel Souverreign,Renewable,1 vs,0,3250,105;,260000
+C2012-08 Sea Electricity,15,Vessel Rambiz,Renewable,1 vr,0,3620,289;290;291;292;293;294;295;296;297;298;299;300;301;302;303;304;305;306;307;308;309;310;311;312;265;266;267;268;269;270;271;272;273;274;275;276;277;278;279;280;281;282;283;284;285;286;287;288;81;95;,2896000
+C2012-08 Sea Electricity,16,Vessel Buzzard,Renewable,1 vbz,0,3200,3;12;13;14;196;197;198;199;200;201;202;203;204;205;206;207;208;209;210;211;212;213;214;215;216;217;17;241;242;243;244;245;246;247;248;249;250;251;252;253;254;255;256;257;258;259;260;261;262;263;264;,3891200
+C2012-08 Sea Electricity,17,Vessel Breydel,Renewable,2 vbd,0,3200,149;,512000
+C2012-08 Sea Electricity,18,Vessel Breughel,Renewable,1 vbg,0,3200,133;134;,512000
+C2012-08 Sea Electricity,19,Vessel Pearl River,Renewable,1 vpr,0,3250,151;,156000
+C2012-08 Sea Electricity,20,Vessel Maersk,Renewable,1 vm,0,800,526[0.50 Vessel Maersk];527[0.50 Vessel Maersk];528[0.50 Vessel Maersk];529[0.50 Vessel Maersk];530[0.50 Vessel Maersk];531[0.50 Vessel Maersk];532[0.50 Vessel Maersk];533[0.50 Vessel Maersk];534[0.50 Vessel Maersk];535[0.50 Vessel Maersk];536[0.50 Vessel Maersk];537[0.50 Vessel Maersk];538[0.50 Vessel Maersk];539[0.50 Vessel Maersk];540[0.50 Vessel Maersk];541[0.50 Vessel Maersk];542[0.50 Vessel Maersk];543[0.50 Vessel Maersk];544[0.50 Vessel Maersk];545[0.50 Vessel Maersk];546[0.50 Vessel Maersk];547[0.50 Vessel Maersk];548[0.50 Vessel Maersk];549[0.50 Vessel Maersk];550[0.50 Vessel Maersk];,160000
+C2012-08 Sea Electricity,21,Vessel Innovator,Renewable,1 vi,0,3250,108;110;112;,3224000
+C2012-08 Sea Electricity,22,Pre-piling template,Renewable,1 pt,0,200,,0
+C2012-08 Sea Electricity,23,Towning tugs,Renewable,2 twt,0,450,313;314;315;316;317;318;319;320;321;322;323;324;325;326;327;328;329;330;331;332;333;334;335;336;77;82;94;,201600
+C2012-08 Sea Electricity,24,Transport barges,Renewable,2 tb,0,400,313;314;315;316;317;318;319;320;321;322;323;324;325;326;327;328;329;330;331;332;333;334;335;336;77;82;94;,179200
+C2012-08 Sea Electricity,25,Drilling machine,Renewable,2 dm,0,1200,137[2.00 Drilling machine];,576000
+C2012-08 Sea Electricity,26,Pulling machine,Renewable,1 pm,0,1300,138;140;150;,187200
+C2012-08 Sea Electricity,27,Laborer,Renewable,60 l,0,40,3[5.00 Laborer];6[5.00 Laborer];7[22.00 Laborer];526[5.00 Laborer];527[5.00 Laborer];528[5.00 Laborer];529[5.00 Laborer];530[5.00 Laborer];531[5.00 Laborer];532[5.00 Laborer];533[5.00 Laborer];534[5.00 Laborer];535[5.00 Laborer];536[5.00 Laborer];537[5.00 Laborer];538[5.00 Laborer];539[5.00 Laborer];540[5.00 Laborer];541[5.00 Laborer];542[5.00 Laborer];543[5.00 Laborer];544[5.00 Laborer];545[5.00 Laborer];546[5.00 Laborer];547[5.00 Laborer];548[5.00 Laborer];549[5.00 Laborer];550[5.00 Laborer];12[22.00 Laborer];13[22.00 Laborer];14[22.00 Laborer];196[22.00 Laborer];197[22.00 Laborer];198[22.00 Laborer];199[22.00 Laborer];200[22.00 Laborer];201[22.00 Laborer];202[22.00 Laborer];203[22.00 Laborer];204[22.00 Laborer];205[22.00 Laborer];206[22.00 Laborer];207[22.00 Laborer];208[22.00 Laborer];209[22.00 Laborer];210[22.00 Laborer];211[22.00 Laborer];212[22.00 Laborer];213[22.00 Laborer];214[22.00 Laborer];215[22.00 Laborer];216[22.00 Laborer];217[22.00 Laborer];16[18.00 Laborer];17[20.00 Laborer];162[18.00 Laborer];218[18.00 Laborer];219[18.00 Laborer];220[18.00 Laborer];221[18.00 Laborer];222[18.00 Laborer];223[18.00 Laborer];224[18.00 Laborer];225[18.00 Laborer];226[18.00 Laborer];227[18.00 Laborer];228[18.00 Laborer];229[18.00 Laborer];230[18.00 Laborer];231[18.00 Laborer];232[18.00 Laborer];233[18.00 Laborer];234[18.00 Laborer];235[18.00 Laborer];236[18.00 Laborer];237[18.00 Laborer];238[18.00 Laborer];239[18.00 Laborer];240[18.00 Laborer];241[20.00 Laborer];242[20.00 Laborer];243[20.00 Laborer];244[20.00 Laborer];245[20.00 Laborer];246[20.00 Laborer];247[20.00 Laborer];248[20.00 Laborer];249[20.00 Laborer];250[20.00 Laborer];251[20.00 Laborer];252[20.00 Laborer];253[20.00 Laborer];254[20.00 Laborer];255[20.00 Laborer];256[20.00 Laborer];257[20.00 Laborer];258[20.00 Laborer];259[20.00 Laborer];260[20.00 Laborer];261[20.00 Laborer];262[20.00 Laborer];263[20.00 Laborer];264[20.00 Laborer];313[6.00 Laborer];314[6.00 Laborer];315[6.00 Laborer];316[6.00 Laborer];317[6.00 Laborer];318[6.00 Laborer];319[6.00 Laborer];320[6.00 Laborer];321[6.00 Laborer];322[6.00 Laborer];323[6.00 Laborer];324[6.00 Laborer];325[6.00 Laborer];326[6.00 Laborer];327[6.00 Laborer];328[6.00 Laborer];329[6.00 Laborer];330[6.00 Laborer];331[6.00 Laborer];332[6.00 Laborer];333[6.00 Laborer];334[6.00 Laborer];335[6.00 Laborer];336[6.00 Laborer];289[22.00 Laborer];290[22.00 Laborer];291[22.00 Laborer];292[22.00 Laborer];293[22.00 Laborer];294[22.00 Laborer];295[22.00 Laborer];296[22.00 Laborer];297[22.00 Laborer];298[22.00 Laborer];299[22.00 Laborer];300[22.00 Laborer];301[22.00 Laborer];302[22.00 Laborer];303[22.00 Laborer];304[22.00 Laborer];305[22.00 Laborer];306[22.00 Laborer];307[22.00 Laborer];308[22.00 Laborer];309[22.00 Laborer];310[22.00 Laborer];311[22.00 Laborer];312[22.00 Laborer];265[12.00 Laborer];266[12.00 Laborer];267[12.00 Laborer];268[12.00 Laborer];269[12.00 Laborer];270[12.00 Laborer];271[12.00 Laborer];272[12.00 Laborer];273[12.00 Laborer];274[12.00 Laborer];275[12.00 Laborer];276[12.00 Laborer];277[12.00 Laborer];278[12.00 Laborer];279[12.00 Laborer];280[12.00 Laborer];281[12.00 Laborer];282[12.00 Laborer];283[12.00 Laborer];284[12.00 Laborer];285[12.00 Laborer];286[12.00 Laborer];287[12.00 Laborer];288[12.00 Laborer];56[32.00 Laborer];57[16.00 Laborer];58[19.00 Laborer];502[16.00 Laborer];503[16.00 Laborer];504[16.00 Laborer];505[16.00 Laborer];506[16.00 Laborer];507[16.00 Laborer];508[16.00 Laborer];509[16.00 Laborer];510[16.00 Laborer];511[16.00 Laborer];512[16.00 Laborer];513[16.00 Laborer];514[16.00 Laborer];515[16.00 Laborer];516[16.00 Laborer];517[16.00 Laborer];518[16.00 Laborer];519[16.00 Laborer];520[16.00 Laborer];521[16.00 Laborer];522[16.00 Laborer];523[16.00 Laborer];524[16.00 Laborer];525[16.00 Laborer];478[16.00 Laborer];479[16.00 Laborer];480[16.00 Laborer];481[16.00 Laborer];482[16.00 Laborer];483[16.00 Laborer];484[16.00 Laborer];485[16.00 Laborer];486[16.00 Laborer];487[16.00 Laborer];488[16.00 Laborer];489[16.00 Laborer];490[16.00 Laborer];491[16.00 Laborer];492[16.00 Laborer];493[16.00 Laborer];494[16.00 Laborer];495[16.00 Laborer];496[16.00 Laborer];497[16.00 Laborer];498[16.00 Laborer];499[16.00 Laborer];500[16.00 Laborer];501[16.00 Laborer];77[8.00 Laborer];82[8.00 Laborer];81[18.00 Laborer];94[4.00 Laborer];95[18.00 Laborer];100[5.00 Laborer];101[5.00 Laborer];102[5.00 Laborer];105[10.00 Laborer];106[18.00 Laborer];107[12.00 Laborer];108[22.00 Laborer];110[22.00 Laborer];112[22.00 Laborer];126[5.00 Laborer];130[6.00 Laborer];131[6.00 Laborer];133[18.00 Laborer];134[18.00 Laborer];193[12.00 Laborer];137[16.00 Laborer];138[14.00 Laborer];140[13.00 Laborer];149[17.00 Laborer];150[13.00 Laborer];151[12.00 Laborer];152[20.00 Laborer];157[5.00 Laborer];158[5.00 Laborer];,6674560
+C2012-09 Digipolis Talent Management Suite,1,Employee,Renewable,6 ,0,30,5;6;7;8;9;10;11;12;13;15;16;17;18;20;21;22;23;24;26;27;28;29;30;31;32;33;35;36;37;38;40;41;42;43;53;61;62;63;64;66;67;68;69;70;71;72;73;74;75;76;77;78;79;80;81;83;84;85;93;94;95;97;98;99;101;102;103;105;106;107;109;110;111;113;114;115;117;118;119;120;121;122;126;127;128;129;131;132;133;134;136;137;138;139;141;142;143;144;145;146;147;148;149;150;151;153;154;155;156;157;159;160;161;162;164;165;166;167;169;170;171;172;174;175;176;177;180;181;182;183;186;187;188;189;190;191;192;194;195;196;197;200;201;202;206;207;208;209;211;212;213;214;216;217;218;219;221;222;223;224;225;228;229;230;231;235;236;237;238;242;243;244;245;246;249;250;251;253;254;255;257;258;259;261;262;263;267;268;269;270;272;273;274;275;277;278;279;280;281;283;284;285;286;288;289;290;291;294;295;296;297;299;300;301;302;303;304;305;306;307;308;309;313;314;315;316;318;319;320;321;323;324;325;326;328;329;330;331;332;334;335;336;337;339;340;341;342;344;346;347;348;349;351;352;353;354;356;357;358;359;361;362;363;364;,233250
+C2012-10 Gabala Resort Outdoor Pool,1,Standard operator,Renewable,3 ,0,15,1[3.00 Standard operator];3[2.00 Standard operator];4[3.00 Standard operator];6[2.00 Standard operator];10[2.00 Standard operator];11;14[2.00 Standard operator];15[2.00 Standard operator];16[2.00 Standard operator];17;,7800
+C2012-10 Gabala Resort Outdoor Pool,2,Bricklayers,Renewable,3 ,0,20,2[3.00 Bricklayers];,3360
+C2012-10 Gabala Resort Outdoor Pool,3,Concrete finisher,Renewable,3 ,0,23,5[3.00 Concrete finisher];,3312
+C2012-10 Gabala Resort Outdoor Pool,4,Tilers,Renewable,2 ,0,20,7[2.00 Tilers];,1600
+C2012-10 Gabala Resort Outdoor Pool,5,Plumber,Renewable,3 ,0,28,8[3.00 Plumber];9[2.00 Plumber];,4704
+C2012-10 Gabala Resort Outdoor Pool,6,Heating and cooling specialist,Renewable,2 ,0,27,12[2.00 Heating and cooling specialist];14;,864
+C2012-10 Gabala Resort Outdoor Pool,7,Designer,Renewable,1 ,0,50,16;,2000
+C2012-10 Gabala Resort Outdoor Pool,8,Chemical cleaning specialist,Renewable,1 ,0,30,18;,480
+C2012-10 Gabala Resort Outdoor Pool,9,Electrician,Renewable,1 ,0,40,14;16;,2240
+C2012-11 MIVB SeSaMe,1,Labourer,Renewable,7 h,0,20,2[2.00 Labourer];3[0.88 Labourer];4[3.00 Labourer];5[1.60 Labourer];6[4.09 Labourer];7[0.88 Labourer];8[3.00 Labourer];10[7.00 Labourer];11[4.00 Labourer];16[1.50 Labourer];17;18[3.00 Labourer];19[0.50 Labourer];20[4.00 Labourer];,5940
+C2012-11 MIVB SeSaMe,2,informatician,Renewable,1 h,0,24,13[0.83 informatician];14;23;24;25;27[0.62 informatician];28[0.80 informatician];29;,1104
+C2012-13 Pumping Station Jabbeke,1,ploeg 1&2,Renewable,2 ,0,93.75,1;2;3;4;5;6;7;8;9;12;13;14;16;17;18;19;20;22;23;24;25;26;27;28;29;30;31;32;33;34;35;36;37;38;39;40;41;42;43;44;45;46;47;48;49;50;51;52;53;54;55;56;57;58;59;60;61;62;63;64;65;66;67;68;69;70;71;72;73;74;,127500
+C2012-13 Pumping Station Jabbeke,2,vandezande,Renewable,1 ,0,93.75,10;11;15;21;,6750
+C2012-14 Sluiskil Tunnel,1,Manpower,Renewable,100 MP,0,40,3[10.00 Manpower];4[10.00 Manpower];13[20.00 Manpower];14[60.00 Manpower];15[50.00 Manpower];16[100.00 Manpower];17[100.00 Manpower];20[20.00 Manpower];21[20.00 Manpower];24[50.00 Manpower];26[20.00 Manpower];27[20.00 Manpower];28[80.00 Manpower];29[50.00 Manpower];30[20.00 Manpower];31[80.00 Manpower];32[50.00 Manpower];33[20.00 Manpower];42[10.00 Manpower];48[10.00 Manpower];,13556000
+C2012-14 Sluiskil Tunnel,2,Electric engineer designer,Renewable,2 EED,0,80,5[2.00 Electric engineer designer];8[2.00 Electric engineer designer];43[2.00 Electric engineer designer];44[2.00 Electric engineer designer];47[2.00 Electric engineer designer];,81920
+C2012-14 Sluiskil Tunnel,3,Crane,Renewable,4 C,0,60,14[2.00 Crane];15[2.00 Crane];16[4.00 Crane];17[4.00 Crane];35[2.00 Crane];36[2.00 Crane];,419520
+C2012-14 Sluiskil Tunnel,4,Truck driver,Renewable,4 TD,0,60,13[4.00 Truck driver];20[4.00 Truck driver];21[4.00 Truck driver];33[4.00 Truck driver];34[4.00 Truck driver];41[4.00 Truck driver];42[2.00 Truck driver];48[2.00 Truck driver];,168960
+C2012-14 Sluiskil Tunnel,5,Electrician,Renewable,10 E,0,70,2[6.00 Electrician];18[10.00 Electrician];19[10.00 Electrician];29[10.00 Electrician];32[10.00 Electrician];43[2.00 Electrician];44[2.00 Electrician];45[2.00 Electrician];46[2.00 Electrician];47[2.00 Electrician];,1260420
+C2012-14 Sluiskil Tunnel,6,Road workers,Renewable,20 RW,0,60,14[20.00 Road workers];15[20.00 Road workers];35[20.00 Road workers];36[10.00 Road workers];37[10.00 Road workers];38[10.00 Road workers];39[10.00 Road workers];40[10.00 Road workers];,2841600
+C2012-14 Sluiskil Tunnel,7,Construction Engineer,Renewable,4 CE,0,100,8[2.00 Construction Engineer];9[2.00 Construction Engineer];14[4.00 Construction Engineer];15[4.00 Construction Engineer];16[2.00 Construction Engineer];17[2.00 Construction Engineer];22[4.00 Construction Engineer];23[4.00 Construction Engineer];35[4.00 Construction Engineer];36[4.00 Construction Engineer];47[2.00 Construction Engineer];,1540800
+C2012-14 Sluiskil Tunnel,8,Tunnel drill,Renewable,1 T,0,0,28;31;,0
+C2012-15 The Master Project,1,Ann-Sophie,Renewable,1 #Ann-Sophie,0,0,1;2;3;7;10;11;12;16;17;19;20;22;24;25;30;34;38;39;42;43;44;48;49;54;55;56;57;59;61;62;66;69;70;72;75;77;79;80;84;86;87;91;95;96;97;100;101;102;105;108;111;112;113;114;117;118;119;120;123;124;125;126;130;131;133;134;139;,0
+C2012-15 The Master Project,2,Sanne,Renewable,1 #Sanne,0,0,1;3;4;7;11;14;16;18;22;23;25;28;31;34;37;38;43;44;47;48;49;51;54;55;57;58;59;61;65;67;69;72;73;74;75;80;82;83;84;88;91;94;95;99;101;102;105;107;109;112;114;115;117;119;120;123;124;127;129;131;133;135;139;,0
+C2012-15 The Master Project,3,Eline,Renewable,1 #Eline,0,0,1;3;6;7;8;9;11;13;16;21;22;25;26;31;32;33;34;36;38;40;43;44;45;48;49;50;53;54;55;57;59;60;61;63;67;68;69;71;72;75;80;81;84;88;89;91;92;93;95;98;101;102;103;105;106;109;110;112;114;117;119;120;122;123;124;131;133;135;136;137;138;139;,0
+C2012-16 Metal Extraction,1,Construction,Renewable,8 ,0,0,11[2.00 Construction];12[2.00 Construction];13[2.00 Construction];14[2.00 Construction];15[2.00 Construction];22[4.00 Construction];23[4.00 Construction];24[4.00 Construction];25[4.00 Construction];26[3.00 Construction];27[3.00 Construction];28[3.00 Construction];29[3.00 Construction];30[3.00 Construction];31[3.00 Construction];32[3.00 Construction];33[2.00 Construction];34[3.00 Construction];35[2.00 Construction];36[2.00 Construction];37[2.00 Construction];38[3.00 Construction];39[3.00 Construction];40[2.00 Construction];41[2.00 Construction];42[2.00 Construction];43[2.00 Construction];44[2.00 Construction];45[2.00 Construction];46[2.00 Construction];47[2.00 Construction];48[2.00 Construction];49[3.00 Construction];50[2.00 Construction];51[2.00 Construction];52[3.00 Construction];53[2.00 Construction];54[3.00 Construction];55[2.00 Construction];56[2.00 Construction];57[2.00 Construction];58[2.00 Construction];59[2.00 Construction];60[2.00 Construction];61[2.00 Construction];62[3.00 Construction];63[3.00 Construction];64[3.00 Construction];65[2.00 Construction];66;,0
+C2012-16 Metal Extraction,2,1 Manitu 6t,Renewable,2 ,0,0,22;23;24;25;26[0.50 1 Manitu 6t];27[0.50 1 Manitu 6t];28[0.50 1 Manitu 6t];29[0.50 1 Manitu 6t];30[0.50 1 Manitu 6t];31[0.50 1 Manitu 6t];32[0.50 1 Manitu 6t];34[0.50 1 Manitu 6t];35[0.50 1 Manitu 6t];36[0.50 1 Manitu 6t];37[0.50 1 Manitu 6t];38;39;40;41[0.50 1 Manitu 6t];42[0.50 1 Manitu 6t];43[0.50 1 Manitu 6t];44[0.50 1 Manitu 6t];45[0.50 1 Manitu 6t];46[0.50 1 Manitu 6t];47[0.50 1 Manitu 6t];48[0.50 1 Manitu 6t];49;50[0.50 1 Manitu 6t];51[0.50 1 Manitu 6t];52[0.50 1 Manitu 6t];53;54;55[0.50 1 Manitu 6t];56[0.50 1 Manitu 6t];57[0.50 1 Manitu 6t];58[0.50 1 Manitu 6t];59[0.50 1 Manitu 6t];60[0.50 1 Manitu 6t];61[0.50 1 Manitu 6t];62;63;64;65;66;67[0.50 1 Manitu 6t];68;69[0.50 1 Manitu 6t];71;72[0.50 1 Manitu 6t];73[0.50 1 Manitu 6t];74[0.50 1 Manitu 6t];,0
+C2012-16 Metal Extraction,3,2 Hand lift truck,Renewable,2 ,0,0,26;27;28;29;30;31;32;34;40;71;,0
+C2012-16 Metal Extraction,4,3 Fork lift 6t,Renewable,1 ,0,0,22[0.50 3 Fork lift 6t];26[0.25 3 Fork lift 6t];27[0.25 3 Fork lift 6t];28[0.25 3 Fork lift 6t];29[0.25 3 Fork lift 6t];30[0.25 3 Fork lift 6t];31[0.25 3 Fork lift 6t];32[0.25 3 Fork lift 6t];34[0.25 3 Fork lift 6t];35[0.25 3 Fork lift 6t];36[0.25 3 Fork lift 6t];37[0.25 3 Fork lift 6t];38[0.50 3 Fork lift 6t];39[0.50 3 Fork lift 6t];40[0.50 3 Fork lift 6t];41[0.25 3 Fork lift 6t];42[0.25 3 Fork lift 6t];43[0.25 3 Fork lift 6t];44[0.25 3 Fork lift 6t];45[0.25 3 Fork lift 6t];46[0.25 3 Fork lift 6t];47[0.25 3 Fork lift 6t];48[0.25 3 Fork lift 6t];49[0.50 3 Fork lift 6t];50[0.25 3 Fork lift 6t];51[0.25 3 Fork lift 6t];52[0.25 3 Fork lift 6t];53[0.50 3 Fork lift 6t];54[0.50 3 Fork lift 6t];55[0.25 3 Fork lift 6t];56[0.25 3 Fork lift 6t];57[0.25 3 Fork lift 6t];58[0.25 3 Fork lift 6t];59[0.25 3 Fork lift 6t];60[0.25 3 Fork lift 6t];61[0.25 3 Fork lift 6t];64[0.50 3 Fork lift 6t];67[0.25 3 Fork lift 6t];68[0.50 3 Fork lift 6t];69[0.25 3 Fork lift 6t];71[0.50 3 Fork lift 6t];73[0.25 3 Fork lift 6t];74[0.25 3 Fork lift 6t];,0
+C2012-16 Metal Extraction,5,4 Telescope lifting platform,Renewable,1 ,0,0,8[0.50 4 Telescope lifting platform];9[0.50 4 Telescope lifting platform];10;22[0.25 4 Telescope lifting platform];23[0.50 4 Telescope lifting platform];24[0.50 4 Telescope lifting platform];25[0.50 4 Telescope lifting platform];26[0.25 4 Telescope lifting platform];27[0.25 4 Telescope lifting platform];28[0.25 4 Telescope lifting platform];29[0.25 4 Telescope lifting platform];30[0.25 4 Telescope lifting platform];31[0.25 4 Telescope lifting platform];32[0.25 4 Telescope lifting platform];33[0.25 4 Telescope lifting platform];34[0.25 4 Telescope lifting platform];35[0.25 4 Telescope lifting platform];36[0.50 4 Telescope lifting platform];37[0.50 4 Telescope lifting platform];38[0.50 4 Telescope lifting platform];41[0.50 4 Telescope lifting platform];42[0.50 4 Telescope lifting platform];43[0.50 4 Telescope lifting platform];44[0.50 4 Telescope lifting platform];45[0.50 4 Telescope lifting platform];46[0.25 4 Telescope lifting platform];47[0.25 4 Telescope lifting platform];48[0.25 4 Telescope lifting platform];49[0.50 4 Telescope lifting platform];50[0.25 4 Telescope lifting platform];51[0.50 4 Telescope lifting platform];52[0.50 4 Telescope lifting platform];53[0.50 4 Telescope lifting platform];54[0.50 4 Telescope lifting platform];55[0.25 4 Telescope lifting platform];56[0.25 4 Telescope lifting platform];57[0.25 4 Telescope lifting platform];58[0.25 4 Telescope lifting platform];59[0.25 4 Telescope lifting platform];60[0.25 4 Telescope lifting platform];61[0.25 4 Telescope lifting platform];62[0.50 4 Telescope lifting platform];63[0.50 4 Telescope lifting platform];64[0.50 4 Telescope lifting platform];65[0.50 4 Telescope lifting platform];66[0.50 4 Telescope lifting platform];67[0.25 4 Telescope lifting platform];68[0.50 4 Telescope lifting platform];69[0.25 4 Telescope lifting platform];71[0.25 4 Telescope lifting platform];73[0.25 4 Telescope lifting platform];74[0.25 4 Telescope lifting platform];78[0.50 4 Telescope lifting platform];79[0.50 4 Telescope lifting platform];80[0.50 4 Telescope lifting platform];,0
+C2012-16 Metal Extraction,6,5 Scherenhubbuhne,Renewable,1 ,0,0,26[0.50 5 Scherenhubbuhne];27[0.50 5 Scherenhubbuhne];28[0.50 5 Scherenhubbuhne];29[0.50 5 Scherenhubbuhne];30[0.50 5 Scherenhubbuhne];31[0.50 5 Scherenhubbuhne];32[0.50 5 Scherenhubbuhne];34[0.50 5 Scherenhubbuhne];39[0.50 5 Scherenhubbuhne];40[0.50 5 Scherenhubbuhne];64[0.50 5 Scherenhubbuhne];68[0.50 5 Scherenhubbuhne];71[0.50 5 Scherenhubbuhne];78[0.50 5 Scherenhubbuhne];79[0.50 5 Scherenhubbuhne];80[0.50 5 Scherenhubbuhne];,0
+C2012-16 Metal Extraction,7,6 Mobil crane for special weight,Renewable,2 ,0,0,,0
+C2012-16 Metal Extraction,8,Shanks,Renewable,2 ,0,0,,0
+C2012-16 Metal Extraction,9,Subconstructor - Transformer + NSHV,Renewable,1 ,0,0,,0
+C2012-16 Metal Extraction,10,Subconsructor - air preasure,Renewable,1 ,0,0,,0
+C2012-17 Building a Dream,1,Concrete Mixer,Renewable,1 CM,0,15,4[0.67 Concrete Mixer];6;7;10[0.80 Concrete Mixer];18[0.67 Concrete Mixer];,3240
+C2012-17 Building a Dream,2,Cement Mason,Renewable,2 ,0,45,3;4[0.67 Cement Mason];5;6[2.00 Cement Mason];7[2.00 Cement Mason];8[1.33 Cement Mason];9[2.00 Cement Mason];10[1.60 Cement Mason];18[0.67 Cement Mason];,18000
+C2012-17 Building a Dream,3,Carpenter,Renewable,2 ,0,40,22[1.60 Carpenter];24[2.00 Carpenter];,3200
+C2012-17 Building a Dream,4,Labourer,Renewable,3 ,0,30,3[3.00 Labourer];4[2.00 Labourer];5[3.00 Labourer];6[3.00 Labourer];7[3.00 Labourer];10[0.80 Labourer];11[1.60 Labourer];12[0.67 Labourer];13;16[2.40 Labourer];17[0.57 Labourer];18[2.00 Labourer];20[2.00 Labourer];21[2.00 Labourer];24[2.00 Labourer];27[1.71 Labourer];,40080
+C2012-17 Building a Dream,5,Crane,Renewable,1 CR,0,125,5;6;7;13;,30000
+C2012-17 Building a Dream,6,Painter,Renewable,2 ,0,60,23[2.00 Painter];,9600
+C2012-17 Building a Dream,7,Digger,Renewable,1 DI,0,70,3;4[0.67 Digger];5;,4480
+C2012-17 Building a Dream,8,Roofer,Renewable,2 ,0,45,12[1.33 Roofer];13[2.00 Roofer];,14400
+C2012-17 Building a Dream,9,Plumber,Renewable,2 ,0,50,15[2.00 Plumber];17[0.57 Plumber];19[0.67 Plumber];24[2.00 Plumber];,5800
+C2012-17 Building a Dream,10,Electrician,Renewable,2 ,0,50,14[1.60 Electrician];24[2.00 Electrician];,4000
+C2014-03 Organizational Development,1,Personeel,Renewable,10 ,0,15,1[0.80 Personeel];107[0.80 Personeel];2[0.40 Personeel];3[0.60 Personeel];108[0.60 Personeel];4[0.20 Personeel];5[0.01 Personeel];109[0.01 Personeel];6[0.40 Personeel];7[0.80 Personeel];110[0.80 Personeel];8[0.40 Personeel];111[0.40 Personeel];9[0.60 Personeel];112[0.60 Personeel];10[0.20 Personeel];11[0.01 Personeel];12[0.40 Personeel];13[0.80 Personeel];14[0.40 Personeel];113[0.40 Personeel];15[0.60 Personeel];16[0.20 Personeel];17[0.01 Personeel];18[0.40 Personeel];19[0.80 Personeel];20[0.40 Personeel];114[0.40 Personeel];21[0.60 Personeel];115[0.60 Personeel];22[0.20 Personeel];23[0.01 Personeel];24[0.40 Personeel];25[0.80 Personeel];116[0.80 Personeel];26[0.40 Personeel];117[0.40 Personeel];27[0.60 Personeel];28[0.20 Personeel];29[0.01 Personeel];30[0.40 Personeel];31[0.80 Personeel];32[0.40 Personeel];33[0.60 Personeel];34[0.20 Personeel];35[0.01 Personeel];36[0.40 Personeel];37[0.80 Personeel];118[0.80 Personeel];38[0.40 Personeel];119[0.40 Personeel];39[0.60 Personeel];40[0.20 Personeel];41[0.01 Personeel];42[0.40 Personeel];43[0.80 Personeel];44[0.40 Personeel];45[0.60 Personeel];46[0.20 Personeel];47[0.01 Personeel];48[0.40 Personeel];49[0.80 Personeel];120[0.80 Personeel];50[0.40 Personeel];121[0.40 Personeel];51[0.60 Personeel];122[0.60 Personeel];52[0.20 Personeel];53[0.01 Personeel];54[0.40 Personeel];100[0.80 Personeel];101[0.40 Personeel];102[0.60 Personeel];103[0.20 Personeel];104[0.01 Personeel];105[0.40 Personeel];55[0.80 Personeel];56[0.40 Personeel];57[0.60 Personeel];58[0.20 Personeel];59[0.01 Personeel];60[0.40 Personeel];61[0.80 Personeel];62[0.40 Personeel];63[0.60 Personeel];64[0.20 Personeel];65[0.01 Personeel];66[0.40 Personeel];67[0.80 Personeel];68[0.40 Personeel];69[0.60 Personeel];70[0.20 Personeel];71[0.01 Personeel];72[0.40 Personeel];73[0.80 Personeel];123[0.80 Personeel];124[0.80 Personeel];74[0.40 Personeel];125[0.40 Personeel];75[0.60 Personeel];126[0.60 Personeel];127[0.60 Personeel];76[0.20 Personeel];77[0.01 Personeel];78[0.40 Personeel];79[0.80 Personeel];80[0.40 Personeel];81[0.60 Personeel];82[0.20 Personeel];83[0.01 Personeel];84[0.40 Personeel];128[0.80 Personeel];,43059.1484375
+C2015-10 Tax Return System (1),1,Employee A,Renewable,1 ,0,90,1;,1890
+C2015-10 Tax Return System (1),2,Employee B,Renewable,1 ,0,75,2;8;14;18;,3975
+C2015-10 Tax Return System (1),3,Employee C,Renewable,1 ,0,75,3;15;,2100
+C2015-10 Tax Return System (1),4,Employee D,Renewable,1 ,0,75,4;,1200
+C2015-10 Tax Return System (1),5,Employee E,Renewable,1 ,0,75,,0
+C2015-10 Tax Return System (1),6,Employee F,Renewable,1 ,0,75,5;16;,3450
+C2015-10 Tax Return System (1),7,Employee G,Renewable,1 ,0,75,6;11;13;,2925
+C2015-10 Tax Return System (1),8,Employee H,Renewable,1 ,0,75,,0
+C2015-10 Tax Return System (1),9,Employee I,Renewable,1 ,0,75,9;,1725
+C2015-10 Tax Return System (1),10,Employee J,Renewable,1 ,0,75,10;,1725
+C2015-11 Staff Authorization System,1,Employee A,Renewable,1,0,90,1;6;,6300
+C2015-11 Staff Authorization System,2,Employee B,Renewable,1 ,0,75,2;,75
+C2015-11 Staff Authorization System,3,Employee C,Renewable,1 ,0,75,3;,1650
+C2015-11 Staff Authorization System,4,Employee D,Renewable,1 ,0,75,4;8;9;,6375
+C2015-11 Staff Authorization System,5,Employee E,Renewable,1 ,0,75,,0
+C2015-12 Premium Payment System,1,Employee A,Renewable,1 ,0,90,1;,23670
+C2015-12 Premium Payment System,2,Employee B,Renewable,1 ,0,75,8;,75
+C2015-12 Premium Payment System,3,Employee C,Renewable,1 ,0,75,2;10;,9225
+C2015-12 Premium Payment System,4,Employee D,Renewable,1 ,0,75,,0
+C2015-12 Premium Payment System,5,Employee E,Renewable,1 ,0,75,20;21;22;27;30;49;,26175
+C2015-12 Premium Payment System,6,Employee F,Renewable,1 ,0,75,,0
+C2015-12 Premium Payment System,7,Employee G,Renewable,1 ,0,75,3;9;15;,11400
+C2015-12 Premium Payment System,8,Employee H,Renewable,1 ,0,75,4;,450
+C2015-12 Premium Payment System,9,Employee I,Renewable,1 ,0,75,5;19;26;29;,8100
+C2015-12 Premium Payment System,10,Employee J,Renewable,1 ,0,75,6;,3225
+C2015-12 Premium Payment System,11,Employee K,Renewable,1 ,0,75,7;11;14;16;17;,16575
+C2015-12 Premium Payment System,12,Employee L,Renewable,1 ,0,75,23;24;33;38;,11850
+C2015-12 Premium Payment System,13,Employee M,Renewable,1 ,0,75,25;28;37;42;,8550
+C2015-12 Premium Payment System,14,Employee N,Renewable,1 ,0,75,35;,8625
+C2015-12 Premium Payment System,15,Employee O,Renewable,1 ,0,75,36;,2925
+C2015-12 Premium Payment System,16,Employee P,Renewable,1 ,0,75,,0
+C2015-12 Premium Payment System,17,Employee Q,Renewable,1 ,0,75,40;,1725
+C2015-13 Broker Account Conversion System,1,Employee A,Renewable,1 ,0,90,1;,3060
+C2015-13 Broker Account Conversion System,2,Employee B,Renewable,1 ,0,75,2;4;33;,375
+C2015-13 Broker Account Conversion System,3,Employee C,Renewable,1 ,0,75,6;,75
+C2015-13 Broker Account Conversion System,4,Employee D,Renewable,1 ,0,75,8;12;34;,2175
+C2015-13 Broker Account Conversion System,5,Employee E,Renewable,1 ,0,75,9;13;18;,3225
+C2015-13 Broker Account Conversion System,6,Employee F,Renewable,1 ,0,75,10;19;,1425
+C2015-13 Broker Account Conversion System,7,Employee G,Renewable,1 ,0,75,14;15;16;,2400
+C2015-14 Supplementary Pensions Database,1,Employee A,Renewable,1 ,0,75,5;,3075
+C2015-14 Supplementary Pensions Database,2,Employee B,Renewable,1 ,0,75,,0
+C2015-14 Supplementary Pensions Database,3,Employee C,Renewable,1 ,0,75,,0
+C2015-14 Supplementary Pensions Database,4,Employee D,Renewable,1 ,0,75,12;15;24;,5700
+C2015-14 Supplementary Pensions Database,5,Employee E,Renewable,1 ,0,75,,0
+C2015-14 Supplementary Pensions Database,6,Employee F,Renewable,1,0,90,1;9;11;18;,12960
+C2015-14 Supplementary Pensions Database,7,Employee G,Renewable,1 ,0,75,2;4;6;7;,3750
+C2015-14 Supplementary Pensions Database,8,Employee H,Renewable,1 ,0,75,,0
+C2015-14 Supplementary Pensions Database,9,Employee I,Renewable,1 ,0,75,3;,75
+C2015-14 Supplementary Pensions Database,10,Employee J,Renewable,1 ,0,75,14;,1425
+C2015-14 Supplementary Pensions Database,11,Employee K,Renewable,1 ,0,75,,0
+C2015-14 Supplementary Pensions Database,12,Employee L,Renewable,1 ,0,75,17;,675
+C2015-14 Supplementary Pensions Database,13,Employee M,Renewable,1 ,0,75,19;20;,6600
+C2015-15 FACTA System,1,Employee A,Renewable,1 ,0,90,1;,900
+C2015-15 FACTA System,2,Employee B,Renewable,1 ,0,75,12;19;,1425
+C2015-15 FACTA System,3,Employee C,Renewable,1 ,0,75,,0
+C2015-15 FACTA System,4,Employee D,Renewable,1 ,0,75,2;,75
+C2015-15 FACTA System,5,Employee E,Renewable,1 ,0,75,4;,300
+C2015-15 FACTA System,6,Employee F,Renewable,1 ,0,75,6;,300
+C2015-15 FACTA System,7,Employee G,Renewable,1 ,0,75,7;,1050
+C2015-15 FACTA System,8,Employee H,Renewable,1 ,0,75,8;,900
+C2015-15 FACTA System,9,Employee I,Renewable,1 ,0,75,,0
+C2015-15 FACTA System,10,Employee J,Renewable,1 ,0,75,,0
+C2015-15 FACTA System,11,Employee K,Renewable,1 ,0,75,11;13;15;20;,6150
+C2015-15 FACTA System,12,Employee L,Renewable,1 ,0,75,17;,600
+C2015-16 Generic Document Output System,1,Employee A,Renewable,1 ,0,90,1;2;3;8;,7920
+C2015-16 Generic Document Output System,2,Employee B,Renewable,1 ,0,75,38;4;,4350
+C2015-16 Generic Document Output System,3,Employee C,Renewable,1 ,0,75,5;15;36;,8775
+C2015-16 Generic Document Output System,4,Employee D,Renewable,1 ,0,75,6;,375
+C2015-16 Generic Document Output System,5,Employee E,Renewable,1 ,0,75,7;17;37;,21150
+C2015-16 Generic Document Output System,6,Employee F,Renewable,1 ,0,75,12;,5625
+C2015-16 Generic Document Output System,7,Employee G,Renewable,1 ,0,75,13;,300
+C2015-16 Generic Document Output System,8,Employee H,Renewable,1 ,0,75,10;,3075
+C2015-16 Generic Document Output System,9,Employee I,Renewable,1 ,0,75,11;,150
+C2015-16 Generic Document Output System,10,Employee J,Renewable,1 ,0,75,16;,5625
+C2015-16 Generic Document Output System,11,Employee K,Renewable,1 ,0,75,18;19;,3675
+C2015-16 Generic Document Output System,12,Employee L,Renewable,1 ,0,75,21;22;,3600
+C2015-16 Generic Document Output System,13,Employee M,Renewable,1 ,0,75,,0
+C2015-17 Insurance Bundling System,1,Employee A,Renewable,1 ,0,90,1;,25200
+C2015-17 Insurance Bundling System,2,Employee B,Renewable,1 ,0,90,2;9;,1530
+C2015-17 Insurance Bundling System,3,Employee C,Renewable,1 ,0,75,6;85;,1350
+C2015-17 Insurance Bundling System,4,Employee D,Renewable,1 ,0,75,3;4;5;87;92;,42750
+C2015-17 Insurance Bundling System,5,Employee E,Renewable,1 ,0,75,7;33;36;38;40;43;45;46;47;50;51;52;53;54;55;56;58;62;80;88;,54675
+C2015-17 Insurance Bundling System,6,Employee F,Renewable,1 ,0,75,8;,3300
+C2015-17 Insurance Bundling System,7,Employee G,Renewable,1 ,0,75,10;86;,3975
+C2015-17 Insurance Bundling System,8,Employee H,Renewable,1 ,0,75,11;64;,1725
+C2015-17 Insurance Bundling System,9,Employee I,Renewable,1 ,0,75,12;,525
+C2015-17 Insurance Bundling System,10,Employee J,Renewable,1 ,0,75,14;15;19;20;22;23;24;25;84;,4050
+C2015-17 Insurance Bundling System,11,Employee K,Renewable,1 ,0,75,16;,1575
+C2015-17 Insurance Bundling System,12,Employee L,Renewable,1 ,0,75,17;18;27;96;71;82;91;,12600
+C2015-17 Insurance Bundling System,13,Employee M,Renewable,1 ,0,75,21;26;,2850
+C2015-17 Insurance Bundling System,14,Employee N,Renewable,1 ,0,75,32;42;44;49;79;,18000
+C2015-17 Insurance Bundling System,15,Employee O,Renewable,1 ,0,75,34;35;63;,2400
+C2015-17 Insurance Bundling System,16,Employee P,Renewable,1 ,0,75,37;39;41;48;57;59;98;,31875
+C2015-17 Insurance Bundling System,17,Employee Q,Renewable,1 ,0,75,97;78;,7050
+C2015-17 Insurance Bundling System,18,Employee R,Renewable,1 ,0,75,67;69;73;89;,25425
+C2015-17 Insurance Bundling System,19,Employee S,Renewable,1 ,0,75,68;72;,12075
+C2015-17 Insurance Bundling System,20,Employee T,Renewable,1 ,0,75,70;74;90;,21300
+C2015-17 Insurance Bundling System,21,Employee U,Renewable,1 ,0,75,75;,1650
+C2015-17 Insurance Bundling System,22,Employee V,Renewable,1 ,0,75,61;76;,3525
+C2015-17 Insurance Bundling System,23,Employee W,Renewable,1 ,0,75,77;,1725
+C2015-17 Insurance Bundling System,24,Employee X,Renewable,1 ,0,75,81;,300
+C2015-18 Tax Return System (2),1,Employee A,Renewable,1,0,90,1;2;,4950
+C2015-18 Tax Return System (2),2,Employee B,Renewable,1 ,0,75,4;8;12;17;21;,15225
+C2015-18 Tax Return System (2),3,Employee C,Renewable,1 ,0,75,6;14;,6375
+C2015-18 Tax Return System (2),4,Employee D,Renewable,1 ,0,75,7;15;,2550
+C2015-18 Tax Return System (2),5,Employee E,Renewable,1 ,0,75,10;,5400
+C2015-18 Tax Return System (2),6,Employee F,Renewable,1 ,0,75,11;16;20;,4950
+C2015-19 Receipt Numbering System,1,Employee A,Renewable,1 ,0,75,2;6;21;,2400
+C2015-19 Receipt Numbering System,2,Employee B,Renewable,1 ,0,75,7;,75
+C2015-19 Receipt Numbering System,3,Employee C,Renewable,1 ,0,75,12;,75
+C2015-19 Receipt Numbering System,4,Employee D,Renewable,1 ,0,75,4;9;31;23;,5700
+C2015-19 Receipt Numbering System,5,Employee E,Renewable,1 ,0,75,10;16;,1425
+C2015-19 Receipt Numbering System,6,Employee F,Renewable,1 ,0,75,11;17;,9075
+C2015-19 Receipt Numbering System,7,Employee G,Renewable,1 ,0,75,14;32;22;,13425
+C2015-19 Receipt Numbering System,8,Employee H,Renewable,1 ,0,75,15;,4575
+C2015-19 Receipt Numbering System,9,Employee I,Renewable,1 ,0,90,1;,4950
+C2015-19 Receipt Numbering System,10,Employee J,Renewable,1 ,0,75,,0
+C2015-19 Receipt Numbering System,11,Employee K,Renewable,1 ,0,75,3;,600
+C2015-19 Receipt Numbering System,12,Employee L,Renewable,1 ,0,75,5;,1500
+C2015-20 Policy Numbering System,1,Employee A,Renewable,1 ,0,90,1;,720
+C2015-20 Policy Numbering System,2,Employee B,Renewable,1 ,0,75,2;,1050
+C2015-20 Policy Numbering System,3,Employee C,Renewable,1 ,0,75,3;,3075
+C2015-20 Policy Numbering System,4,Employee D,Renewable,1 ,0,75,6;,3750
+C2015-20 Policy Numbering System,5,Employee E,Renewable,1 ,0,75,7;,2925
+C2015-20 Policy Numbering System,6,Employee F,Renewable,1 ,0,75,8;,1125
+C2015-21 Investment Product (1),1,Employee A,Renewable,1 ,0,90,1;,720
+C2015-21 Investment Product (1),2,Employee B,Renewable,1,0,75,2;13;,450
+C2015-21 Investment Product (1),3,Employee C,Renewable,1 ,0,75,3;5;,375
+C2015-21 Investment Product (1),4,Employee D,Renewable,1 ,0,75,4;8;12;,975
+C2015-21 Investment Product (1),5,Employee E,Renewable,1 ,0,75,7;,300
+C2015-21 Investment Product (1),6,Employee F,Renewable,1 ,0,75,10;,600
+C2015-21 Investment Product (1),7,Employee G,Renewable,1 ,0,75,,0
+C2015-21 Investment Product (1),8,Employee H,Renewable,1 ,0,75,16;19;,600
+C2015-22 Risk Profile Questionnaire,1,Employee A,Renewable,1 ,0,90,1;,4680
+C2015-22 Risk Profile Questionnaire,2,Employee B,Renewable,1 ,0,75,2;,1200
+C2015-22 Risk Profile Questionnaire,3,Employee C,Renewable,1 ,0,75,3;5;,600
+C2015-22 Risk Profile Questionnaire,4,Employee D,Renewable,1 ,0,75,4;7;11;,6450
+C2015-22 Risk Profile Questionnaire,5,Employee E,Renewable,1 ,0,75,9;,600
+C2015-22 Risk Profile Questionnaire,6,Employee F,Renewable,1 ,0,75,10;12;,1425
+C2015-22 Risk Profile Questionnaire,7,Employee G,Renewable,1 ,0,75,14;16;18;22;30;,8025
+C2015-22 Risk Profile Questionnaire,8,Employee H,Renewable,1 ,0,75,15;21;29;,2250
+C2015-22 Risk Profile Questionnaire,9,Employee I,Renewable,1 ,0,75,17;19;23;31;,4650
+C2015-23 Investment Product (2),1,Employee A,Renewable,1 ,0,90,1;,4320
+C2015-23 Investment Product (2),2,Employee B,Renewable,1 ,0,75,2;19;21;,5850
+C2015-23 Investment Product (2),3,Employee C,Renewable,1 ,0,75,3;10;25;22;,4950
+C2015-23 Investment Product (2),4,Employee D,Renewable,1 ,0,75,32;14;,3450
+C2015-23 Investment Product (2),5,Employee E,Renewable,1 ,0,75,4;8;33;,1050
+C2015-23 Investment Product (2),6,Employee F,Renewable,1 ,0,75,5;9;36;,4875
+C2015-23 Investment Product (2),7,Employee G,Renewable,1 ,0,75,6;11;20;47;,4200
+C2015-23 Investment Product (2),8,Employee H,Renewable,1 ,0,75,26;12;,1500
+C2015-23 Investment Product (2),9,Employee I,Renewable,1 ,0,75,27;13;17;,4500
+C2015-23 Investment Product (2),10,Employee J,Renewable,1 ,0,75,15;,600
+C2015-23 Investment Product (2),11,Employee K,Renewable,1 ,0,75,34;,1500
+C2015-23 Investment Product (2),12,Employee L,Renewable,1 ,0,75,,0
+C2015-23 Investment Product (2),13,Employee M,Renewable,1 ,0,75,29;,1575
+C2015-23 Investment Product (2),14,Employee N,Renewable,1 ,0,75,30;31;,5100
+C2015-23 Investment Product (2),15,Employee O,Renewable,1 ,0,75,35;37;,2925
+C2015-23 Investment Product (2),16,Employee P,Renewable,1 ,0,75,38;,525
+C2015-24 CRM System,1,Employee A,Renewable,1 ,0,75,4;6;25;,9150
+C2015-24 CRM System,2,Employee B,Renewable,1 ,0,75,2;,900
+C2015-24 CRM System,3,Employee C,Renewable,1 ,0,75,3;,600
+C2015-24 CRM System,4,Employee D,Renewable,1 ,0,75,,0
+C2015-24 CRM System,5,Employee E,Renewable,1 ,0,75,7;10;15;,1800
+C2015-24 CRM System,6,Employee F,Renewable,1,0,75,12;13;14;16;26;,7950
+C2015-24 CRM System,7,Employee G,Renewable,1 ,0,75,5;,2325
+C2015-24 CRM System,8,Employee H,Renewable,1 ,0,75,8;,300
+C2015-24 CRM System,9,Employee I,Renewable,1 ,0,90,1;,17730
+C2015-24 CRM System,10,Employee J,Renewable,1 ,0,75,27;,675
+C2015-24 CRM System,11,Employee K,Renewable,1,0,75,18;37;20;,2325
+C2015-24 CRM System,12,Employee L,Renewable,1 ,0,75,38;,375
+C2015-25 Beer Tasting,1,Account Manager,Renewable,1 ,0,25,,0
+C2015-25 Beer Tasting,2,Project Manager,Renewable,1 ,0,30,1;2;3;4;13;14;,420
+C2015-25 Beer Tasting,3,Animator,Renewable,1 ,0,15,5;19;6;20;9;10;17;18;22;23;24;25;,540
+C2015-25 Beer Tasting,4,HR,Renewable,1 ,0,25,1;2;,50
+C2015-26 Debt Collection System,1,Employee A,Renewable,1 ,0,69.82,1;2;7;19;232;233;236;237;239;240;,18711.76
+C2015-26 Debt Collection System,2,Employee B,Renewable,1 ,0,120.45,2;3;4;5;6;14;18;166;167;168;169;170;171;227;228;230;231;233;235;237;239;242;244;245;246;247;248;,49866.3
+C2015-26 Debt Collection System,3,Employee C,Renewable,1 ,0,120.45,4;227;228;230;243;,1806.75
+C2015-26 Debt Collection System,4,Employee D,Renewable,1 ,0,120.45,5;93;95;185;186;229;,21440.1
+C2015-26 Debt Collection System,5,Employee E,Renewable,1 ,0,120.45,13;,24090
+C2015-26 Debt Collection System,6,Employee F,Renewable,1 ,0,75.28,12;16;39;41;42;44;68[0.50 Employee F];70;71;73;74;76;77;137[0.50 Employee F];139[0.50 Employee F];140[0.50 Employee F];142[0.50 Employee F];143[0.50 Employee F];145[0.50 Employee F];146[0.50 Employee F];148[0.50 Employee F];157[0.50 Employee F];163;165;193;194;195;198;201[0.50 Employee F];207;212;213;214;215;241;,50287.04
+C2015-26 Debt Collection System,7,Employee G,Renewable,1 ,0,75.28,10;16;23[0.60 Employee G];25;26;28;31;33;35[0.40 Employee G];37;89;91;92;94;96;98;106;108;112;114;118;120;124;126;127;129;130;132;149;150;151;152;153;154;161;191;192;196;197;203[0.50 Employee G];204[0.50 Employee G];206;210;211;241;,50497.824
+C2015-26 Debt Collection System,8,Employee H,Renewable,1 ,0,75.28,11;17;27;30;78;80;99;101;109;111;115;117;121;123;133;135;158;160;162;164;187;188;189;199;202[0.50 Employee H];208;241;,51039.84
+C2015-26 Debt Collection System,9,Employee I,Renewable,1 ,0,75.28,12;47[0.07 Employee I];60;62;63;65;67;102;155;205;209;,30863.2944
+C2015-26 Debt Collection System,10,Employee J,Renewable,1 ,0,114.98,240;,919.84
+C2015-26 Debt Collection System,11,ABAP,Renewable,1 ,0,93.75,24;34[0.80 ABAP];40;43;69;72;75;79;80;90;97;100;107;110;113;116;119;122;125;128;131;134;138;141;144;147;,38250
+C2015-26 Debt Collection System,12,Employee K,Renewable,1 ,0,120.45,81;188;190;200;,26980.8
+C2015-26 Debt Collection System,13,Java,Renewable,1 ,0,93.75,38;45;61;64;102;103;104;105;136;156;,18562.5
+C2015-26 Debt Collection System,14,EAI,Renewable,1 ,0,75.28,46;48;49;50;51;52;53;54;55;56;57;58;59;159;212;213;214;215;,17766.08
+C2015-26 Debt Collection System,15,Employee L,Renewable,1 ,0,75.28,68[0.50 Employee L];70;,4215.68
+C2015-26 Debt Collection System,16,Employee M,Renewable,1 ,0,79.54,29;36;216;240;,21953.04
+C2015-26 Debt Collection System,17,Employee N,Renewable,1 ,0,79.54,66;217;219;220;221;240;,5090.56
+C2015-26 Debt Collection System,18,Employee O,Renewable,1 ,0,79.54,221;,636.32
+C2015-26 Debt Collection System,19,Employee P,Renewable,1 ,0,79.54,218;,25134.64
+C2015-27 Railway Station Antwerp,1,Employee A,Renewable,1 ,0,0,1;,0
+C2015-27 Railway Station Antwerp,2,Employee B,Renewable,1,0,0,1;2;13;19;27;,0
+C2015-27 Railway Station Antwerp,3,Employee C,Renewable,1 ,0,0,1;,0
+C2015-27 Railway Station Antwerp,4,Employee D,Renewable,1,0,0,4;5;15;21;20;,0
+C2015-27 Railway Station Antwerp,5,Employee E,Renewable,1 ,0,0,7;11;,0
+C2015-27 Railway Station Antwerp,6,Employee F,Renewable,1 ,0,0,7;11;,0
+C2015-27 Railway Station Antwerp,7,Employee G,Renewable,1 ,0,0,8;,0
+C2015-27 Railway Station Antwerp,8,Employee H,Renewable,1,0,0,23;24;26;28;,0
+C2015-27 Railway Station Antwerp,9,Employee I,Renewable,1 ,0,0,24;26;28;,0
+C2015-27 Railway Station Antwerp,10,Employee J,Renewable,1 ,0,0,25;,0
+C2015-27 Railway Station Antwerp,11,Employee K,Renewable,1 ,0,0,25;,0
+C2015-28 Website Tennis Vlaanderen,1,senior consultant,Renewable,1,0,100,3;4;5;,42800
+C2015-28 Website Tennis Vlaanderen,2,senior developer,Renewable,1,0,93.75,7;14;17;22;24;25;,55125
+C2015-28 Website Tennis Vlaanderen,3,developer,Renewable,1,0,87.5,1;8;9;10;11;12;18;19;21;26;,58800
+C2015-28 Website Tennis Vlaanderen,4,project manager,Renewable,1 ,0,112.5,2;,31050
+C2015-28 Website Tennis Vlaanderen,5,extra developer,Renewable,1 ,0,87.5,8;,31500
+C2016-38 Passive house construction,1,Excavation/fundation crew,Renewable,4 100%,0,45,1[4.00 Excavation/fundation crew];2[4.00 Excavation/fundation crew];3[4.00 Excavation/fundation crew];6[4.00 Excavation/fundation crew];,14220
+C2016-38 Passive house construction,2,Masonry,Renewable,4 100%,0,40.6,4[4.00 Masonry];5[4.00 Masonry];7[4.00 Masonry];8[4.00 Masonry];26[4.00 Masonry];,51318.3984375
+C2016-38 Passive house construction,3,Roof worker,Renewable,3 100%,0,40.2,10[3.00 Roof worker];,11577.6005859375
+C2016-38 Passive house construction,4,Electrician,Renewable,1 100%,0,43.2,15;25;,2073.60009765625
+C2016-38 Passive house construction,5,Plumber,Renewable,1 100%,0,43,11;13;14;24;,3440
+C2016-38 Passive house construction,6,Joiner (jointing/doors/windows),Renewable,2 100%,0,41.5,12[2.00 Joiner (jointing/doors/windows)];16[2.00 Joiner (jointing/doors/windows)];22[2.00 Joiner (jointing/doors/windows)];23[2.00 Joiner (jointing/doors/windows)];27[2.00 Joiner (jointing/doors/windows)];,8300
+C2016-38 Passive house construction,7,Floor/Sills worker,Renewable,2 100%,0,42,9[2.00 Floor/Sills worker];17[2.00 Floor/Sills worker];19[2.00 Floor/Sills worker];20[2.00 Floor/Sills worker];21[2.00 Floor/Sills worker];,9240
+C2016-38 Passive house construction,8,Plastering,Renewable,2 100%,0,39.5,18[2.00 Plastering];,8216
+C2016-38 Passive house construction,9,Bathroom/kitchen installer,Renewable,2 100%,0,40,28[2.00 Bathroom/kitchen installer];29[2.00 Bathroom/kitchen installer];,1920
+C2016-40 Artes project (1),1,work hours/day,Renewable,32 h,0,0,1[13.50 work hours/day];2[18.50 work hours/day];3[30.00 work hours/day];4[27.00 work hours/day];5[6.00 work hours/day];6[7.50 work hours/day];7[7.00 work hours/day];8[4.50 work hours/day];9[5.50 work hours/day];10[4.50 work hours/day];11[5.00 work hours/day];12[4.00 work hours/day];13[4.50 work hours/day];14[5.00 work hours/day];15[8.00 work hours/day];16[8.00 work hours/day];17[7.50 work hours/day];18[5.00 work hours/day];19[6.00 work hours/day];20[5.00 work hours/day];21[5.50 work hours/day];22[5.00 work hours/day];23[5.00 work hours/day];24[4.50 work hours/day];25[5.00 work hours/day];26[5.50 work hours/day];27[4.50 work hours/day];28[4.00 work hours/day];29[4.50 work hours/day];30[5.00 work hours/day];31[4.50 work hours/day];32[8.50 work hours/day];33[4.50 work hours/day];34[9.00 work hours/day];35[5.50 work hours/day];36[4.50 work hours/day];37[5.00 work hours/day];38[5.50 work hours/day];39[5.50 work hours/day];40[4.50 work hours/day];41[4.00 work hours/day];42[4.00 work hours/day];43[4.50 work hours/day];44[5.00 work hours/day];45[7.00 work hours/day];46[10.00 work hours/day];47[7.00 work hours/day];48[6.50 work hours/day];49[6.50 work hours/day];50[18.00 work hours/day];51[6.50 work hours/day];52[6.40 work hours/day];53[6.40 work hours/day];54[6.40 work hours/day];55[6.00 work hours/day];56[6.00 work hours/day];57[4.50 work hours/day];58[4.50 work hours/day];59[4.00 work hours/day];60[4.50 work hours/day];61[5.00 work hours/day];62[10.00 work hours/day];63[10.50 work hours/day];64[7.00 work hours/day];65[8.00 work hours/day];66[6.40 work hours/day];67[6.40 work hours/day];68[12.00 work hours/day];69[9.00 work hours/day];70[16.00 work hours/day];71[6.00 work hours/day];72[10.50 work hours/day];73[10.50 work hours/day];74[10.50 work hours/day];77[8.50 work hours/day];78[10.00 work hours/day];79[32.00 work hours/day];80[6.00 work hours/day];81[6.50 work hours/day];82[6.00 work hours/day];83[24.50 work hours/day];100[32.00 work hours/day];,0
+C2016-41 Artes project (2),1,work hours/day,Renewable,32 h,0,0,1[13.50 work hours/day];2[18.50 work hours/day];3[30.00 work hours/day];4[27.00 work hours/day];5[6.00 work hours/day];6[7.50 work hours/day];7[7.00 work hours/day];8[4.50 work hours/day];9[5.50 work hours/day];10[4.50 work hours/day];11[5.00 work hours/day];12[4.00 work hours/day];13[4.50 work hours/day];14[5.00 work hours/day];15[8.00 work hours/day];16[8.00 work hours/day];17[7.50 work hours/day];18[5.00 work hours/day];19[6.00 work hours/day];20[5.00 work hours/day];21[5.50 work hours/day];22[5.00 work hours/day];23[5.00 work hours/day];24[4.50 work hours/day];25[5.00 work hours/day];26[5.50 work hours/day];27[4.50 work hours/day];28[4.00 work hours/day];29[4.50 work hours/day];30[5.00 work hours/day];31[4.50 work hours/day];32[8.50 work hours/day];33[4.50 work hours/day];34[9.00 work hours/day];35[5.50 work hours/day];36[4.50 work hours/day];37[5.00 work hours/day];38[5.50 work hours/day];39[5.50 work hours/day];40[4.50 work hours/day];41[4.00 work hours/day];42[4.00 work hours/day];43[4.50 work hours/day];44[5.00 work hours/day];45[7.00 work hours/day];46[10.00 work hours/day];47[7.00 work hours/day];48[6.50 work hours/day];49[6.50 work hours/day];50[18.00 work hours/day];51[6.50 work hours/day];52[6.40 work hours/day];53[6.40 work hours/day];54[6.40 work hours/day];55[6.00 work hours/day];56[6.00 work hours/day];57[4.50 work hours/day];58[4.50 work hours/day];59[4.00 work hours/day];60[4.50 work hours/day];61[5.00 work hours/day];62[10.00 work hours/day];63[10.50 work hours/day];64[7.00 work hours/day];65[8.00 work hours/day];66[6.40 work hours/day];67[6.40 work hours/day];68[12.00 work hours/day];69[9.00 work hours/day];70[16.00 work hours/day];71[6.00 work hours/day];72[10.50 work hours/day];73[10.50 work hours/day];74[10.50 work hours/day];77[8.50 work hours/day];78[10.00 work hours/day];79[32.00 work hours/day];80[6.00 work hours/day];81[6.50 work hours/day];82[6.00 work hours/day];83[24.50 work hours/day];100[32.00 work hours/day];,0
+C2016-42 Shared bike app development,1,Engineer,Renewable,2 ,0,45,2[2.00 Engineer];3;4;5;6;17[0.50 Engineer];32[0.88 Engineer];34;,45756,157316,,,,,,,,,,29.085407714409218
+C2016-42 Shared bike app development,2,Electr,Renewable,5 ,0,32,,0,,,,,,,,,,,0
+C2016-42 Shared bike app development,3,Arb,Renewable,4,0,24,11;26[4.00 Arb];32[2.00 Arb];33[4.00 Arb];34[2.00 Arb];39[4.00 Arb];,83904,,,,,,,,,,,53.334689414935546
+C2016-42 Shared bike app development,4,Admin,Renewable,2 ,0,26,7;15[0.50 Admin];17[0.50 Admin];20[0.50 Admin];,9048,,,,,,,,,,,5.751481095374914
+C2016-42 Shared bike app development,5,Aankoop,Renewable,2 ,0,34,13;16[0.50 Aankoop];20[0.50 Aankoop];,15368,,,,,,,,,,,9.768872841923262
+C2016-42 Shared bike app development,6,Concrete Worker,Renewable,4 ,0,36,,0,,,,,,,,,,,0
+C2016-42 Shared bike app development,7,Construction Labor,Renewable,20 ,0,36,,0,,,,,,,,,,,0
+C2016-42 Shared bike app development,8,Engineer2,Renewable,5 ,0,45,20[0.50 Engineer];,3240,,,,,,,,,,,2.059548933357065
+C2016-42 Shared bike app development,,,,,,,,,,,,,,,,,,,0
+C2017-04 Recy-call,1,Laura & Domien,Renewable,1 ,0,0,49;27;29[0.50 Laura & Domien];4[0.50 Laura & Domien];5;6;7;8;9;10;11;12;13;14;15[0.50 Laura & Domien];16[0.50 Laura & Domien];17[0.50 Laura & Domien];18;19[0.50 Laura & Domien];20[0.50 Laura & Domien];21[0.50 Laura & Domien];22[0.50 Laura & Domien];23;24[0.50 Laura & Domien];25;30[0.50 Laura & Domien];31;32;33;34;35;36;37;38[0.50 Laura & Domien];39[0.50 Laura & Domien];40;41;42[0.50 Laura & Domien];43;44;45[0.50 Laura & Domien];46[0.50 Laura & Domien];47;48;,0
+C2017-05 JobFair Gent,1,Maria Cunha Patricija Oreski,Renewable,2 project managers,0,10,1;2;3;5;6;7;27;28;,4880
+C2017-05 JobFair Gent,2,Burak Simsek,Renewable,1 purchasing,0,7.5,24;25;26;29;,1680
+C2017-05 JobFair Gent,3,Madalena Malcata,Renewable,1 marketing,0,7.5,4;15;16;17;18;22;23;,6000
+C2017-05 JobFair Gent,4,Francisco Agostinho,Renewable,1 finance,0,10,8;12;14;,14720
+C2017-05 JobFair Gent,5,Kevin Vendelman,Renewable,1 it,0,15,21;,1800
+C2017-05 JobFair Gent,6,Pieter Claeys,Renewable,1 it,0,15,19;20;,5640
+C2017-06 Landing gear development,1,Consultant,Renewable,1,5000,5000,1;3;4;6;7;9;10;11;16;22;,7650000
+C2017-06 Landing gear development,2,Engineers,Renewable,1,7500,1500,3;4;5;6;7;13;14;15;23;,1627500
+C2017-06 Landing gear development,3,Workers,Renewable,1 ,10000,1000,13;14[0.40 Workers];15[0.40 Workers];16[0.20 Workers];18[0.20 Workers];19[0.60 Workers];20[0.40 Workers];22[0.40 Workers];23[0.60 Workers];24;25;,1270000
+C2017-06 Landing gear development,4,The Graduates,Renewable,1 ,5000,2500,18;20;25;,1015000
+C2018-02 eScooter,1,Founder,Renewable,2 Founders,0,15,1;3;4[2.00 Founder];5;6;7;8[2.00 Founder];9;10;13[2.00 Founder];14;15[2.00 Founder];16[2.00 Founder];17;18[2.00 Founder];19[2.00 Founder];,46200
+C2018-02 eScooter,2,Consultant,Renewable,2 Consultants,0,100,2;8[2.00 Consultant];16;,40000
+C2018-02 eScooter,3,Software Engineer,Renewable,4 Software Engineers,0,50,11[4.00 Software Engineer];13;,108000
+C2018-02 eScooter,4,Legal Counselor,Renewable,1 Legal Counselors,0,80,12;,9600
+C2018-02 eScooter,5,Technician,Renewable,2 Technicians,0,30,13[2.00 Technician];17[2.00 Technician];,19200
+C2018-03 Castelein,1,Labour,Renewable,10 persons,0,15.54,9[4.00 Labour];10[5.00 Labour];11[10.00 Labour];12[6.00 Labour];13[8.00 Labour];14[10.00 Labour];15[4.00 Labour];16[6.00 Labour];17[6.00 Labour];18[4.00 Labour];,93442.015625
+C2018-03 Castelein,2,Scissor lift,Renewable,1 lift,0,0,13;15;17;,0
+C2018-03 Castelein,3,Telehandler,Renewable,1 telehandler,0,0,14;16;,0
+C2018-03 Castelein,4,Pole machine,Renewable,1 polemachine,0,0,9;,0
+C2018-03 Castelein,5,X-crane,Renewable,1 X-crane,0,0,10;,0
+C2018-03 Castelein,6,Assembly crane,Renewable,1 assembly crane,0,0,11;,0
+C2018-03 Castelein,7,Concrete pump and mixer,Renewable,1 pump and mixer,0,0,14;,0
+C2018-03 Castelein,8,Other labour,Renewable,8 Persons,0,0,19[8.00 Other labour];,0
+C2018-06 Camera network,1,Resource1,Renewable,5 ,800,0,17[3.00 Resource1];18[5.00 Resource1];3[5.00 Resource1];16;,11200
+C2018-06 Camera network,2,Resource 2,Renewable,4 ,320,0,4[2.00 Resource 2];5[2.00 Resource 2];6[2.00 Resource 2];7[2.00 Resource 2];8[3.00 Resource 2];9[2.00 Resource 2];10[2.00 Resource 2];11;12[2.00 Resource 2];13[2.00 Resource 2];14[2.00 Resource 2];15;16;,7680
+C2018-07 WKB developmentl,1,S&M,Renewable,1 300%,0,442,,0
+C2018-07 WKB developmentl,2,Cosu,Renewable,1 300%,0,442,,0
+C2018-07 WKB developmentl,3,Finance,Renewable,1 200%,0,442,,0
+C2018-07 WKB developmentl,4,BD,Renewable,1 100%,0,442,,0
+C2018-07 WKB developmentl,5,Marketing,Renewable,1 200%,0,0,,0
+C2018-07 WKB developmentl,6,IT,Renewable,1 300%,0,800,,0
+C2018-08 Bikesharing platform,1,Marketing Expert,Renewable,2 #people,0,11.93,1[2.00 Marketing Expert];2;3;36[2.00 Marketing Expert];35;13[2.00 Marketing Expert];19[2.00 Marketing Expert];32[2.00 Marketing Expert];,59745.44140625
+C2018-08 Bikesharing platform,2,Business engineer,Renewable,3 #people,0,14.2,2;3;4[3.00 Business engineer];5[3.00 Business engineer];6;7;9[2.00 Business engineer];11;12;16;17;18;32[3.00 Business engineer];,87358.3984375
+C2018-08 Bikesharing platform,3,Software engineer,Renewable,1 #people,0,15.34,7;8;14;18;32;,13867.361328125
+C2018-09 CarSharing platform,1,Project Leader,Renewable,1 ,0,30,3;11;13;14;15;16;17;19;25;,35280
+C2018-09 CarSharing platform,2,Engineer,Renewable,3 ,0,50,4;5;6;7;8;9;10;37;,18400
+C2018-09 CarSharing platform,3,Worker,Renewable,2 ,0,24,36;,960
+C2018-09 CarSharing platform,4,Marketeer,Renewable,1 ,0,28,39;,3360
+C2018-09 CarSharing platform,5,Administrator,Renewable,1 ,0,30,41;42;43;44;45;46;,1440
+C2018-10 Fontein,1,people,Renewable,6 people,0,0,1;5;6;8[2.00 people];9[2.00 people];10[2.00 people];11;12[2.00 people];13[3.00 people];14;15[5.00 people];16[3.00 people];17[2.00 people];18[3.00 people];19[2.00 people];20[4.00 people];21[4.00 people];22[4.00 people];23[2.00 people];24[6.00 people];25[2.00 people];26[2.00 people];27[2.00 people];28[3.00 people];29;30[0.00 people];31[2.00 people];32;33;34[2.00 people];35[3.00 people];36;37;38;39;40;41;42;,0
+C2018-12 Cornflakes new taste,1,Engineer,Renewable,4 ,200,200,5[2.00 Engineer];7[2.00 Engineer];8[2.00 Engineer];12[2.00 Engineer];14[2.00 Engineer];15[2.00 Engineer];23[2.00 Engineer];29;30;,665200
+C2018-12 Cornflakes new taste,2,Operator,Renewable,3 ,150,150,22;24[3.00 Operator];25;,51150
+C2018-13 Christmas market (2Γö¼Γûæ,1,Team,Renewable,5 People,0,20,2[5.00 Team];4[0.00 Team];5[2.00 Team];6;7;8;10[3.00 Team];11;12;15;21[5.00 Team];22[2.00 Team];24;26[2.00 Team];27[5.00 Team];28;30[5.00 Team];,51000
+C2018-13 Christmas market (2Γö¼Γûæ,2,Volunteers,Renewable,10 People,0,0,14[5.00 Volunteers];15[10.00 Volunteers];17[4.00 Volunteers];18[5.00 Volunteers];20[6.00 Volunteers];22[6.00 Volunteers];23[5.00 Volunteers];26[4.00 Volunteers];27[10.00 Volunteers];28[10.00 Volunteers];29[5.00 Volunteers];30[10.00 Volunteers];31[4.00 Volunteers];32[5.00 Volunteers];,0
+C2019-11 Tournament infrastructure,1,Volunteers,Renewable,15 person,0,4,2[3.00 Volunteers];3[6.00 Volunteers];4[10.00 Volunteers];5[10.00 Volunteers];6[8.00 Volunteers];7[4.00 Volunteers];8[4.00 Volunteers];9[4.00 Volunteers];10[2.00 Volunteers];11[2.00 Volunteers];13[2.00 Volunteers];14[12.00 Volunteers];15[4.00 Volunteers];16[4.00 Volunteers];17[5.00 Volunteers];18[4.00 Volunteers];19[12.00 Volunteers];20[2.00 Volunteers];21[6.00 Volunteers];22[2.00 Volunteers];23[8.00 Volunteers];24[2.00 Volunteers];25[2.00 Volunteers];26[4.00 Volunteers];27[2.00 Volunteers];28[2.00 Volunteers];29[2.00 Volunteers];30[2.00 Volunteers];,8544
+C2019-12 Residential apartment building,1,Workers on site,Renewable,6 #persons,0,0,54[2.00 Workers on site];2[5.00 Workers on site];3[3.00 Workers on site];4[4.00 Workers on site];5[4.00 Workers on site];6[4.00 Workers on site];7[4.00 Workers on site];8;9[3.00 Workers on site];10[3.00 Workers on site];11;12;13[2.00 Workers on site];14[3.00 Workers on site];15;16[6.00 Workers on site];53[4.00 Workers on site];17[2.00 Workers on site];18[2.00 Workers on site];19[3.00 Workers on site];20[3.00 Workers on site];21[2.00 Workers on site];22[3.00 Workers on site];23[2.00 Workers on site];24[3.00 Workers on site];25[3.00 Workers on site];26;27[3.00 Workers on site];28[2.00 Workers on site];29[3.00 Workers on site];30[2.00 Workers on site];31;32[3.00 Workers on site];33[4.00 Workers on site];34[2.00 Workers on site];35;36[2.00 Workers on site];37;38[3.00 Workers on site];39[2.00 Workers on site];40[2.00 Workers on site];41[2.00 Workers on site];42[3.00 Workers on site];43[3.00 Workers on site];44[4.00 Workers on site];45[3.00 Workers on site];46[2.00 Workers on site];48[4.00 Workers on site];47[3.00 Workers on site];49[5.00 Workers on site];50[2.00 Workers on site];51[3.00 Workers on site];,0
+C2019-13 Weekend trip organisation,1,Organizer,Renewable,10 #organizers,0,0,1[8.00 Organizer];2[3.00 Organizer];3[6.00 Organizer];4[5.00 Organizer];5[3.00 Organizer];6[5.00 Organizer];7[4.00 Organizer];8[2.00 Organizer];9[6.00 Organizer];10[8.00 Organizer];11[4.00 Organizer];12[2.00 Organizer];13[3.00 Organizer];14[4.00 Organizer];15[3.00 Organizer];16[5.00 Organizer];18[4.00 Organizer];17[8.00 Organizer];19[8.00 Organizer];,0
+C2019-13 Weekend trip organisation,2,Beers,Consumable,-1 #cans,0,1.2,1[0.00 Beers];2[3.00 Beers];3[60.00 Beers];4[60.00 Beers];5[3.00 Beers];6[0.00 Beers];7[12.00 Beers];8[2.00 Beers];9[120.00 Beers];10[300.00 Beers];11[0.00 Beers];12[0.00 Beers];13[0.00 Beers];14[60.00 Beers];15[0.00 Beers];16[60.00 Beers];18[0.00 Beers];17[0.00 Beers];19[8.00 Beers];,2865.60009765625
+C2019-13 Weekend trip organisation,3,Music Speakers,Renewable,4 #speakers,0,10.5,1[2.00 Music Speakers];2[2.00 Music Speakers];3[4.00 Music Speakers];4[2.00 Music Speakers];5[0.00 Music Speakers];6[0.00 Music Speakers];7[2.00 Music Speakers];8[2.00 Music Speakers];9;10[4.00 Music Speakers];11[0.00 Music Speakers];12[0.00 Music Speakers];13;14[4.00 Music Speakers];15[2.00 Music Speakers];16[2.00 Music Speakers];18[0.00 Music Speakers];17[2.00 Music Speakers];19;,861
+C2019-14 Weekend trip preparation,1,Organizer,Renewable,10 #organizer,0,0,1[4.00 Organizer];2[3.00 Organizer];3[2.00 Organizer];4[2.00 Organizer];5;6[4.00 Organizer];7[3.00 Organizer];8[2.00 Organizer];9[2.00 Organizer];10;11[6.00 Organizer];12[4.00 Organizer];13[2.00 Organizer];14[6.00 Organizer];15[5.00 Organizer];16[2.00 Organizer];17[2.00 Organizer];18[4.00 Organizer];19;20[2.00 Organizer];21[2.00 Organizer];22[4.00 Organizer];,0
+C2019-15 Electrical step sharing platform,1,Marketing resource,Renewable,2 ,0,0,1[2.00 Marketing resource];2[2.00 Marketing resource];3[2.00 Marketing resource];4;5[2.00 Marketing resource];6[2.00 Marketing resource];7[2.00 Marketing resource];9[2.00 Marketing resource];10;13[2.00 Marketing resource];14[2.00 Marketing resource];22[2.00 Marketing resource];23;24[2.00 Marketing resource];25;26[2.00 Marketing resource];27[2.00 Marketing resource];28;30[2.00 Marketing resource];,0
+C2019-15 Electrical step sharing platform,2,Technical resource,Renewable,4 ,0,0,4;5[2.00 Technical resource];10[2.00 Technical resource];11[3.00 Technical resource];12[2.00 Technical resource];13;14[2.00 Technical resource];15[2.00 Technical resource];16[2.00 Technical resource];20[2.00 Technical resource];21[2.00 Technical resource];22;25;26;28[2.00 Technical resource];29[3.00 Technical resource];30[4.00 Technical resource];,0
+C2019-16 Lock Ganzepoot,1,Employees,Renewable,3 men,0,40,1[3.00 Employees];2[2.00 Employees];3[3.00 Employees];4[2.00 Employees];5[3.00 Employees];6[2.00 Employees];7[3.00 Employees];8[2.00 Employees];9[3.00 Employees];10[2.00 Employees];11;12;13[2.00 Employees];14;15[3.00 Employees];16[3.00 Employees];17;18[2.00 Employees];19;20[3.00 Employees];21[2.00 Employees];22[2.00 Employees];23[2.00 Employees];24[3.00 Employees];25[2.00 Employees];26[2.00 Employees];27[3.00 Employees];28[3.00 Employees];29[3.00 Employees];,25920
+C2019-18 Greenhouse,1,Personnel,Renewable,6 persons,0,39.43,1[3.00 Personnel];2[3.00 Personnel];3[3.00 Personnel];6[3.00 Personnel];7[2.00 Personnel];8[3.00 Personnel];9[3.00 Personnel];10[3.00 Personnel];11[2.00 Personnel];12[3.00 Personnel];13[2.00 Personnel];14[2.00 Personnel];15[3.00 Personnel];18[2.00 Personnel];19[4.00 Personnel];20[2.00 Personnel];21[2.00 Personnel];22[3.00 Personnel];,215760.9375
+C2019-18 Greenhouse,2,Pile machine,Renewable,2 Pile M,0,613.37,1;2;,127580.953125
+C2019-18 Greenhouse,3,Excavator,Renewable,1 Ex,0,210.4,3;14;,84160
+C2019-18 Greenhouse,4,Cranes,Renewable,3 Cranes,0,412.8,6[2.00 Cranes];7;10[2.00 Cranes];11;12[2.00 Cranes];13;,379776
+C2019-18 Greenhouse,5,Scissor Lift,Renewable,3 Lifts,0,96.12,6;7;8;9;10;11;12;13;15;18;19;20;22;,122264.6484375
+C2019-18 Greenhouse,6,Ext. personnel,Renewable,25 Persons,0,71.12,4;5[3.00 Ext. personnel];16[25.00 Ext. personnel];,252049.296875
+C2019-19 Transitional house,1,Arbeider 1 vaste ploeg,Renewable,1 ,0,35,3;5;6;7;8;11;12;13;14;17;18;20;21;22;23;25;,29960
+C2019-19 Transitional house,2,Calculator,Renewable,1 ,0,60,2;,2400
+C2019-19 Transitional house,3,Arbeider 2 vaste ploeg,Renewable,1 ,0,35,3;5;6;7;8;11;12;13;14;17;18;20;21;22;23;25;,29960
+C2019-19 Transitional house,4,Arbeider 3 vaste ploeg,Renewable,1 ,0,35,4;5;6;7;8;10;11;12;13;15;16;17;19;20;22;23;25;,34160
+C2019-19 Transitional house,5,Arbeider 1 los,Renewable,1 ,0,35,4;5;6;8;9;10;12;13;15;19;24;25;,23520
+C2019-19 Transitional house,6,Arbeider 2 los,Renewable,1 ,0,35,6;8;9;11;12;16;20;24;25;,18480
+C2019-21 Tanglewood,1,Workers,Renewable,58 W,0,125,8[10.00 Workers];17[15.00 Workers];18[25.00 Workers];19[35.00 Workers];20[5.00 Workers];21[5.00 Workers];22[7.00 Workers];23[13.00 Workers];25[15.00 Workers];24[15.00 Workers];26[15.00 Workers];27[42.00 Workers];29[10.00 Workers];30[10.00 Workers];31[12.00 Workers];28[22.00 Workers];,12551625
+C2019-21 Tanglewood,2,Engineers,Renewable,8 E,0,31.25,1[2.00 Engineers];3[2.00 Engineers];4[4.00 Engineers];5[3.00 Engineers];6[2.00 Engineers];8[2.00 Engineers];7;2[3.00 Engineers];18[2.00 Engineers];19[4.00 Engineers];22;23[2.00 Engineers];24;26[5.00 Engineers];27[5.00 Engineers];29[2.00 Engineers];30[2.00 Engineers];31[3.00 Engineers];28;,435093.75
+C2019-21 Tanglewood,3,Purchasepeople,Renewable,6 P,0,150,9;10;11;12;13;14;15;16;,826200
+C2023-01 House renovation,1,worker,Renewable,8,0,0,,
+C2023-02 Security,1,Project Manager,Renewable,1 ,0,100,2;3;4;5;6;7;9;10;11;12;13;14;15;16;18;21;35;40;52;61;62;64;65;66;,172900
+C2023-02 Security,2,technicien,Renewable,4 ,0,100,19[2.00 technicien];20[4.00 technicien];22[2.00 technicien];23;24;26;27[2.00 technicien];28;30[2.00 technicien];31[2.00 technicien];32[2.00 technicien];33;41[4.00 technicien];46;49[2.00 technicien];53[2.00 technicien];54[2.00 technicien];55[2.00 technicien];59;,333600
+C2023-02 Security,3,engineer,Renewable,2 ,0,100,37;38[2.00 engineer];42[2.00 engineer];43;44[2.00 engineer];47;50;56[2.00 engineer];57;58;,100800
+C2023-03 metaBOF,1,Key User,Renewable,,,,,
+C2023-03 metaBOF,2,PM Customer,Renewable,,,,,
+C2023-03 metaBOF,3,PM Myriade,Renewable,,,,,
+C2023-03 metaBOF,4,PM Partner,Renewable,,,,,
+C2023-03 metaBOF,5,Admin & Contract  (Partner),Renewable,,,,,
+C2023-03 metaBOF,6,Admin & Contract (Customer),Renewable,,,,,
+C2023-03 metaBOF,7,Admin & Contract (Myriade),Renewable,,,,,
+C2023-03 metaBOF,8,Alarm List Mgr,Renewable,,,,,
+C2023-03 metaBOF,9,Architect,Renewable,,,,,
+C2023-03 metaBOF,10,BA Myriade,Renewable,,,,,
+C2023-03 metaBOF,11,BA Partner,Renewable,,,,,
+C2023-03 metaBOF,12,Camera Engineer,Renewable,,,,,
+C2023-03 metaBOF,13,Camera Mgr,Renewable,,,,,
+C2023-03 metaBOF,14,Credential Admin,Renewable,,,,,
+C2023-03 metaBOF,15,Data Privacy Officer,Renewable,,,,,
+C2023-03 metaBOF,16,Developer ,Renewable,,,,,
+C2023-03 metaBOF,17,Domain Admin,Renewable,,,,,
+C2023-03 metaBOF,18,Exchange Admin,Renewable,,,,,
+C2023-03 metaBOF,19,Firewall Engineer,Renewable,,,,,
+C2023-03 metaBOF,20,GM Customer,Renewable,,,,,
+C2023-03 metaBOF,21,GM Myriade,Renewable,,,,,
+C2023-03 metaBOF,22,GM Partner,Renewable,,,,,
+C2023-03 metaBOF,23,Infrastructure Mgr,Renewable,,,,,
+C2023-03 metaBOF,24,L1 Support,Renewable,,,,,
+C2023-03 metaBOF,25,L2 Support,Renewable,,,,,
+C2023-03 metaBOF,26,L3 Support,Renewable,,,,,
+C2023-03 metaBOF,27,Legal Officer,Renewable,,,,,
+C2023-03 metaBOF,28,Network Admin,Renewable,,,,,
+C2023-03 metaBOF,29,Network Engineer,Renewable,,,,,
+C2023-03 metaBOF,30,Program Manager,Renewable,,,,,
+C2023-03 metaBOF,31,Quality Control,Renewable,,,,,
+C2023-03 metaBOF,32,Security Mgr,Renewable,,,,,
+C2023-03 metaBOF,33,SQL Admin,Renewable,,,,,
+C2023-03 metaBOF,34,Storage Engineer,Renewable,,,,,
+C2023-03 metaBOF,35,Support Manager,Renewable,,,,,
+C2023-03 metaBOF,36,Test Manager,Renewable,,,,,
+C2023-03 metaBOF,37,Tester User,Renewable,,,,,
+C2023-03 metaBOF,38,Trainer (Customer),Renewable,,,,,
+C2023-03 metaBOF,39,Trainer (Myriade),Renewable,,,,,
+C2023-03 metaBOF,40,Trainer (Partner),Renewable,,,,,
+C2023-03 metaBOF,41,Training Manager,Renewable,,,,,
+C2023-03 metaBOF,42,Translator (Partner),Renewable,,,,,
+C2023-03 metaBOF,43,User,Renewable,,,,,
+C2023-05 IT Data migration,1,Chief Engineering Officer before ,renewable,1,0,500,,
+C2023-05 IT Data migration,2,Software developers,renewable,2,0,500,,
+C2023-05 IT Data migration,3,Chief Engineering Officer after,renewable,1,0,500,,
+C2024-01 Signalisation work Peru,1,electrician,Renewable,5 people,0,28,,
+C2024-01 Signalisation work Peru,2,team subcontractor,Renewable,8 people,0,26,,
+C2024-01 Signalisation work Peru,3,mason,Renewable,2 people,0,38,,
+C2024-01 Signalisation work Peru,4,carpenter,Renewable,3 people,0,26.8,,
+C2024-01 Signalisation work Peru,5,painter,Renewable,6 people,0,29,,
+C2024-01 Signalisation work Peru,6,plasterer,Renewable,2 people,0,39,,
+C2024-02 Gas Pipeline,1,worker,Renewable,7,8,,,
+C2024-02 Gas Pipeline,2,professional worker,Renewable,5,12,,,
+C2024-02 Gas Pipeline,3,engineer,Renewable,0.3,20,,,
+C2024-02 Gas Pipeline,4,,,,,,,
+C2024-02 Gas Pipeline,5,,,,,,,
+C2024-02 Gas Pipeline,6,,,,,,,
+C2024-02 Gas Pipeline,7,,,,,,,
+C2024-02 Gas Pipeline,8,,,,,,,
+C2024-02 Gas Pipeline,9,,,,,,,
+C2024-02 Gas Pipeline,10,,,,,,,
+C2024-02 Gas Pipeline,11,,,,,,,
+C2024-02 Gas Pipeline,12,,,,,,,
+C2024-02 Gas Pipeline,13,,,,,,,
+C2024-02 Gas Pipeline,14,,,,,,,
+C2024-02 Gas Pipeline,15,,,,,,,
+C2024-02 Gas Pipeline,16,,,,,,,
+C2024-02 Gas Pipeline,17,,,,,,,
+C2024-02 Gas Pipeline,18,,,,,,,
+C2024-02 Gas Pipeline,19,,,,,,,
+C2024-05 Product Marketing,1,Logistics Lead,Renewable,1 ,0,35,52;,1120
+C2024-05 Product Marketing,2,Marketing Manager,Renewable,1 ,0,60,2;3;4;5;6;9;10;11;12;13;19;21;22;30;31;32;44;45;70;74;79;80;83;84;86;93;108;109;110;113;114;115;118;119;120;121;,52800
+C2024-05 Product Marketing,3,Sponsor,Renewable,1 ,0,58,10;,928
+C2024-05 Product Marketing,4,Sales,Renewable,1 ,0,45,114;115;,720
+C2024-05 Product Marketing,5,Creative,Renewable,1 ,0,45,84;85;90;,4680
+C2024-05 Product Marketing,6,Content Consultant,Renewable,1 ,0,60,,0
+C2024-05 Product Marketing,7,Marketing,Renewable,1 ,0,45,,0
+C2024-05 Product Marketing,8,Marketing Research,Renewable,1 ,0,45,11;20;62;69;70;117;,6840
+C2024-05 Product Marketing,9,Corporate Sponsor,Renewable,1 ,0,60,86;,2400
+C2024-05 Product Marketing,10,Subject Matter Expert,Renewable,1 ,0,60,,0
+C2024-05 Product Marketing,11,Inside Sales,Renewable,1 ,0,45,109;,1800
+C2024-05 Product Marketing,12,Marketing Staff,Renewable,1 ,0,45,16;17;24;33;36;46;47;50;51;52;54;56;57;60;61;63;64;67;68;102;116;,23760
+C2024-05 Product Marketing,13,Product Marketing,Renewable,1 ,0,45,,0
+C2024-05 Product Marketing,14,Regional General Manager,Renewable,1 ,0,80,45;,1920
+C2024-05 Product Marketing,15,Country Manager,Renewable,1 ,0,80,,0
+C2024-05 Product Marketing,16,Strategic Alliance Lead,Renewable,1 ,0,50,71;,400
+C2024-05 Product Marketing,17,Marketing Rep,Renewable,1 ,0,45,7;8;23;25;26;27;29;37;38;39;40;41;42;43;53;75;76;78;83;87;88;89;101;107;116;,18720
+C2024-05 Product Marketing,18,Marketing Research,Renewable,1 ,0,45,,0
+C2024-05 Product Marketing,19,PR Company,Renewable,1 ,0,50,94;95;96;97;98;,16800
+C2024-05 Product Marketing,20,Vendor,Renewable,1 ,0,45,103;104;,3600
+C2025-01 Water Intake and Canal Rehabilitation,1,team subcontractor,Renewable,12 people,0,32,,
+C2025-01 Water Intake and Canal Rehabilitation,2,mason,Renewable,6 people,0,36,,
+C2025-01 Water Intake and Canal Rehabilitation,3,carpenter,Renewable,4 people,0,27,,
+C2025-01 Water Intake and Canal Rehabilitation,4,painter,Renewable,3 people,0,26,,
+C2025-01 Water Intake and Canal Rehabilitation,5,steel worker,Renewable,6 people,0,25,,
+C2025-02 Urban Road,1,team subcontractor,Renewable,12 people,0,32,,
+C2025-02 Urban Road,2,mason,Renewable,16 people,0,36,,
+C2025-02 Urban Road,3,carpenter,Renewable,8 people,0,27,,
+C2025-02 Urban Road,4,painter,Renewable,3 people,0,26,,
+C2025-02 Urban Road,5,steel worker,Renewable,6 people,0,25,,
+C2025-02 Urban Road,6,plumber,Renewable,7 people,0,32.6,,
+C2025-03 School Classroom Construction,1,team subcontractor,Renewable,12 people,0,32,,
+C2025-03 School Classroom Construction,2,mason,Renewable,16 people,0,36,,
+C2025-03 School Classroom Construction,3,carpenter,Renewable,8 people,0,27,,
+C2025-03 School Classroom Construction,4,painter,Renewable,3 people,0,26,,
+C2025-03 School Classroom Construction,5,steel worker,Renewable,6 people,0,25,,
+C2025-03 School Classroom Construction,6,plumber,Renewable,7 people,0,32.6,,
+C2025-03 School Classroom Construction,7,electrician ,Renewable,6 people,0,29.6,,
+C2025-04 Sidewalk Reconstruction,1,team subcontractor,Renewable,12 people,0,32,,
+C2025-04 Sidewalk Reconstruction,2,mason,Renewable,16 people,0,36,,
+C2025-04 Sidewalk Reconstruction,3,carpenter,Renewable,8 people,0,27,,
+C2025-04 Sidewalk Reconstruction,4,painter,Renewable,3 people,0,26,,
+C2025-04 Sidewalk Reconstruction,5,steel worker,Renewable,6 people,0,25,,
+C2025-04 Sidewalk Reconstruction,6,plumber,Renewable,7 people,0,32.6,,
+C2025-04 Sidewalk Reconstruction,7,electrician ,Renewable,6 people,0,29.6,,
+C2025-05 Education Service,1,team subcontractor,Renewable,12,0,32,,
+C2025-05 Education Service,2,mason,Renewable,16,0,36,,
+C2025-05 Education Service,3,carpenter,Renewable,8,0,27,,
+C2025-05 Education Service,4,painter,Renewable,3,0,26,,
+C2025-05 Education Service,5,steel worker,Renewable,6,0,25,,
+C2025-05 Education Service,6,plumber,Renewable,7,0,32.6,,
+C2025-05 Education Service,7,electrician ,Renewable,6,0,29.6,,
+C2025-06 Primary School,1,team subcontractor,Renewable,12 people,0,32,,
+C2025-06 Primary School,2,mason,Renewable,16 people,0,36,,
+C2025-06 Primary School,3,carpenter,Renewable,8 people,0,27,,
+C2025-06 Primary School,4,painter,Renewable,3 people,0,26,,
+C2025-06 Primary School,5,steel worker,Renewable,6 people,0,25,,
+C2025-06 Primary School,6,plumber,Renewable,7 people,0,32.6,,
+C2025-06 Primary School,7,electrician ,Renewable,6 people,0,29.6,,
+C2025-07 School Sports Facility Development,1,team subcontractor,Renewable,12 people,0,32,,
+C2025-07 School Sports Facility Development,2,mason,Renewable,16 people,0,36,,
+C2025-07 School Sports Facility Development,3,carpenter,Renewable,8 people,0,27,,
+C2025-07 School Sports Facility Development,4,painter,Renewable,3 people,0,26,,
+C2025-07 School Sports Facility Development,5,steel worker,Renewable,6 people,0,25,,
+C2025-07 School Sports Facility Development,6,plumber,Renewable,7 people,0,32.6,,
+C2025-07 School Sports Facility Development,7,electrician ,Renewable,4 people,0,29.6,,
+C2025-08 Convertible Roofing,1,team subcontractor,Renewable,12 people,0,32,,
+C2025-08 Convertible Roofing,2,mason,Renewable,16 people,0,36,,
+C2025-08 Convertible Roofing,3,carpenter,Renewable,8 people,0,27,,
+C2025-08 Convertible Roofing,4,painter,Renewable,3 people,0,26,,
+C2025-08 Convertible Roofing,5,steel worker,Renewable,6 people,0,25,,
+C2025-08 Convertible Roofing,6,plumber,Renewable,7 people,0,32.6,,
+C2025-09 Primary Classroom,1,team subcontractor,Renewable,12 people,0,32,,
+C2025-09 Primary Classroom,2,mason,Renewable,16 people,0,36,,
+C2025-09 Primary Classroom,3,carpenter,Renewable,8 people,0,27,,
+C2025-09 Primary Classroom,4,painter,Renewable,3 people,0,26,,
+C2025-09 Primary Classroom,5,steel worker,Renewable,6 people,0,25,,
+C2025-09 Primary Classroom,6,plumber,Renewable,7 people,0,32.6,,
+C2025-09 Primary Classroom,7,electrician ,Renewable,6 people,0,29.6,,
+C2025-09 Primary Classroom,8,welder,Renewable,5 people,0,32,,
+C2025-10 temporary facilities,1,electrician,Renewable,5 people,0,28,,
+C2025-10 temporary facilities,2,team subcontractor,Renewable,7 people,0,26,,
+C2025-10 temporary facilities,3,mason,Renewable,2 people,0,38,,
+C2025-10 temporary facilities,4,carpenter,Renewable,3 people,0,26.8,,
+C2025-10 temporary facilities,5,painter,Renewable,6 people,0,29,,
+C2025-10 temporary facilities,6,plumber,Renewable,2 people,0,39,,
+C2025-10 temporary facilities,7,steel worker,Renewable,3 people,0,36,,
+C2025-11 Power Network,1,electrician,Renewable,5 people,0,28,,
+C2025-11 Power Network,2,team subcontractor,Renewable,7 people,0,26,,
+C2025-11 Power Network,3,mason,Renewable,2 people,0,38,,
+C2025-11 Power Network,4,carpenter,Renewable,3 people,0,26.8,,
+C2025-11 Power Network,5,painter,Renewable,6 people,0,29,,
+C2025-11 Power Network,6,plasterer,Renewable,2 people,0,39,,
+C2025-12 Public Plaza,1,team subcontractor,Renewable,12 people,0,32,,
+C2025-12 Public Plaza,2,mason,Renewable,16 people,0,36,,
+C2025-12 Public Plaza,3,carpenter,Renewable,8 people,0,27,,
+C2025-12 Public Plaza,4,painter,Renewable,3 people,0,26,,
+C2025-12 Public Plaza,5,steel worker,Renewable,6 people,0,25,,
+C2025-12 Public Plaza,6,plumber,Renewable,7 people,0,32.6,,
+C2025-12 Public Plaza,7,electrician ,Renewable,6 people,0,29.6,,
+C2025-12 Public Plaza,8,plasterer,Renewable,7 people,0,35,,
+C2025-12 Public Plaza,9,welder,Renewable,8 people,0,32.5,,
+C2025-13 University Library Construction,1,team subcontractor,Renewable,12 people,0,32,,
+C2025-13 University Library Construction,2,mason,Renewable,16 people,0,36,,
+C2025-13 University Library Construction,3,carpenter,Renewable,8 people,0,27,,
+C2025-13 University Library Construction,4,painter,Renewable,3 people,0,26,,
+C2025-13 University Library Construction,5,steel worker,Renewable,6 people,0,25,,
+C2025-13 University Library Construction,6,plumber,Renewable,7 people,0,32,,
+C2025-13 University Library Construction,7,welder,Renewable,8 people,0,35,,
+C2025-13 University Library Construction,8,plasterer,Renewable,9 people,0,26,,
+C2025-13 University Library Construction,9,foreman,Renewable,1 people,0,52.6,,
+C2025-14 Drainage System,1,team subcontractor,Renewable,12 people,0,32,,
+C2025-14 Drainage System,2,mason,Renewable,16 people,0,36,,
+C2025-14 Drainage System,3,carpenter,Renewable,8 people,0,27,,
+C2025-14 Drainage System,4,painter,Renewable,3 people,0,26,,
+C2025-14 Drainage System,5,steel worker,Renewable,6 people,0,25,,
+C2025-14 Drainage System,6,plumber,Renewable,7 people,0,32.6,,
+C2025-15 Irrigation Canal Repair ,1,team subcontractor,Renewable,12 people,0,32,,
+C2025-15 Irrigation Canal Repair ,2,mason,Renewable,16 people,0,36,,
+C2025-15 Irrigation Canal Repair ,3,carpenter,Renewable,8 people,0,27,,
+C2025-15 Irrigation Canal Repair ,4,painter,Renewable,3 people,0,26,,
+C2025-15 Irrigation Canal Repair ,5,steel worker,Renewable,6 people,0,25,,
+C2025-15 Irrigation Canal Repair ,6,plumber,Renewable,7 people,0,32.6,,
+C2025-15 Irrigation Canal Repair ,7,electrician ,Renewable,6 people,0,29.6,,
+C2025-15 Irrigation Canal Repair ,8,welder,Renewable,7 people,0,32,,
+C2025-16 ACTIVIDADES GENERALES,1,electrician,Renewable,5 people,0,28,,
+C2025-16 ACTIVIDADES GENERALES,2,team subcontractor,Renewable,7 people,0,26,,
+C2025-16 ACTIVIDADES GENERALES,3,mason,Renewable,2 people,0,38,,
+C2025-16 ACTIVIDADES GENERALES,4,carpenter,Renewable,3 people,0,26.8,,
+C2025-16 ACTIVIDADES GENERALES,5,painter,Renewable,6 people,0,29,,
+C2025-16 ACTIVIDADES GENERALES,6,plasterer,Renewable,2 people,0,39,,
+C2025-17 Temporary Works,1,team subcontractor,Renewable,12 people,0,32,,
+C2025-17 Temporary Works,2,mason,Renewable,16 people,0,36,,
+C2025-17 Temporary Works,3,carpenter,Renewable,8 people,0,27,,
+C2025-17 Temporary Works,4,painter,Renewable,3 people,0,26,,
+C2025-17 Temporary Works,5,steel worker,Renewable,6 people,0,25,,
+C2025-17 Temporary Works,6,plumber,Renewable,7 people,0,32.6,,
+C2025-17 Temporary Works,7,electrician ,Renewable,6 people,0,29.6,,
+C2025-17 Temporary Works,8,welder,Renewable,5 people,0,32,,
+C2025-18 MEJORAMIENTO DE LOS,1,team subcontractor,Renewable,24 people,0,32,,
+C2025-18 MEJORAMIENTO DE LOS,2,mason,Renewable,24 people,0,36,,
+C2025-18 MEJORAMIENTO DE LOS,3,carpenter,Renewable,36 people,0,27,,
+C2025-18 MEJORAMIENTO DE LOS,4,painter,Renewable,12 people,0,26,,
+C2025-18 MEJORAMIENTO DE LOS,5,steel worker,Renewable,18 people,0,25,,
+C2025-18 MEJORAMIENTO DE LOS,6,plumber,Renewable,24 people,0,32.6,,
+C2025-18 MEJORAMIENTO DE LOS,7,electrician ,Renewable,36 people,0,29.6,,
+C2025-18 MEJORAMIENTO DE LOS,8,plasterer,Renewable,17 people,0,35,,
+C2025-18 MEJORAMIENTO DE LOS,9,welder,Renewable,28 people,0,32.5,,
+C2025-19 Road Drainage Construction with COVID-19 Safety Measures,1,team subcontractor,Renewable,12 people,0,32,,
+C2025-19 Road Drainage Construction with COVID-19 Safety Measures,2,mason,Renewable,16 people,0,36,,
+C2025-19 Road Drainage Construction with COVID-19 Safety Measures,3,carpenter,Renewable,8 people,0,27,,
+C2025-19 Road Drainage Construction with COVID-19 Safety Measures,4,painter,Renewable,3 people,0,26,,
+C2025-19 Road Drainage Construction with COVID-19 Safety Measures,5,steel worker,Renewable,6 people,0,25,,
+C2025-19 Road Drainage Construction with COVID-19 Safety Measures,6,plumber,Renewable,7 people,0,32.6,,
+C2025-19 Road Drainage Construction with COVID-19 Safety Measures,7,electrician ,Renewable,6 people,0,29.6,,
+C2025-20 Drainage Culverts Construction,1,electrician,Renewable,5 people,0,28,,
+C2025-20 Drainage Culverts Construction,2,team subcontractor,Renewable,7 people,0,26,,
+C2025-20 Drainage Culverts Construction,3,mason,Renewable,2 people,0,38,,
+C2025-20 Drainage Culverts Construction,4,carpenter,Renewable,3 people,0,26.8,,
+C2025-20 Drainage Culverts Construction,5,painter,Renewable,6 people,0,29,,
+C2025-20 Drainage Culverts Construction,6,plasterer,Renewable,2 people,0,39,,
+C2025-21 Sanitary Facilities ,1,team subcontractor,Renewable,12 people,0,32,,
+C2025-21 Sanitary Facilities ,2,mason,Renewable,16 people,0,36,,
+C2025-21 Sanitary Facilities ,3,carpenter,Renewable,8 people,0,27,,
+C2025-21 Sanitary Facilities ,4,painter,Renewable,3 people,0,26,,
+C2025-21 Sanitary Facilities ,5,steel worker,Renewable,6 people,0,25,,
+C2025-21 Sanitary Facilities ,6,plumber,Renewable,7 people,0,32.6,,
+C2025-21 Sanitary Facilities ,7,electrician ,Renewable,6 people,0,29.6,,
+C2025-22 Sanitary Sewer Network Infrastructure,1,electrician,Renewable,5 people,0,28,,
+C2025-22 Sanitary Sewer Network Infrastructure,2,team subcontractor,Renewable,7 people,0,26,,
+C2025-22 Sanitary Sewer Network Infrastructure,3,mason,Renewable,2 people,0,38,,
+C2025-22 Sanitary Sewer Network Infrastructure,4,carpenter,Renewable,3 people,0,26.8,,
+C2025-22 Sanitary Sewer Network Infrastructure,5,painter,Renewable,6 people,0,29,,
+C2025-22 Sanitary Sewer Network Infrastructure,6,plumber,Renewable,2 people,0,39,,
+C2025-22 Sanitary Sewer Network Infrastructure,7,steel worker,Renewable,3 people,0,36,,
+C2025-23  Active Recreation Construction,1,team subcontractor,Renewable,12 people,0,32,,
+C2025-23  Active Recreation Construction,2,mason,Renewable,16 people,0,36,,
+C2025-23  Active Recreation Construction,3,carpenter,Renewable,8 people,0,27,,
+C2025-23  Active Recreation Construction,4,painter,Renewable,3 people,0,26,,
+C2025-23  Active Recreation Construction,5,steel worker,Renewable,6 people,0,25,,
+C2025-23  Active Recreation Construction,6,plumber,Renewable,7 people,0,32.6,,
+C2025-23  Active Recreation Construction,7,electrician ,Renewable,6 people,0,29.6,,
+C2025-23  Active Recreation Construction,8,plasterer,Renewable,7 people,0,35,,
+C2025-23  Active Recreation Construction,9,welder,Renewable,8 people,0,32.5,,
+C2025-24  CONSTRUSSION DE CERCO,1,team subcontractor,Renewable,12 people,0,32,,
+C2025-24  CONSTRUSSION DE CERCO,2,mason,Renewable,16 people,0,36,,
+C2025-24  CONSTRUSSION DE CERCO,3,carpenter,Renewable,8 people,0,27,,
+C2025-24  CONSTRUSSION DE CERCO,4,painter,Renewable,3 people,0,26,,
+C2025-24  CONSTRUSSION DE CERCO,5,steel worker,Renewable,6 people,0,25,,
+C2025-24  CONSTRUSSION DE CERCO,6,plumber,Renewable,7 people,0,32.6,,
+C2025-25 CONSTRUSSION DE PLAZOLETA,1,electrician,Renewable,5 people,0,28,,
+C2025-25 CONSTRUSSION DE PLAZOLETA,2,team subcontractor,Renewable,7 people,0,26,,
+C2025-25 CONSTRUSSION DE PLAZOLETA,3,mason,Renewable,2 people,0,38,,
+C2025-25 CONSTRUSSION DE PLAZOLETA,4,carpenter,Renewable,3 people,0,26.8,,
+C2025-25 CONSTRUSSION DE PLAZOLETA,5,painter,Renewable,6 people,0,29,,
+C2025-25 CONSTRUSSION DE PLAZOLETA,6,plasterer,Renewable,2 people,0,39,,
+C2025-26 MEJORAMIENTO DEL PARQUE,1,team subcontractor,Renewable,12 people,0,32,,
+C2025-26 MEJORAMIENTO DEL PARQUE,2,mason,Renewable,16 people,0,36,,
+C2025-26 MEJORAMIENTO DEL PARQUE,3,carpenter,Renewable,8 people,0,27,,
+C2025-26 MEJORAMIENTO DEL PARQUE,4,painter,Renewable,3 people,0,26,,
+C2025-26 MEJORAMIENTO DEL PARQUE,5,steel worker,Renewable,6 people,0,25,,
+C2025-26 MEJORAMIENTO DEL PARQUE,6,plumber,Renewable,7 people,0,32,,
+C2025-26 MEJORAMIENTO DEL PARQUE,7,welder,Renewable,8 people,0,35,,
+C2025-26 MEJORAMIENTO DEL PARQUE,8,plasterer,Renewable,9 people,0,26,,
+C2025-26 MEJORAMIENTO DEL PARQUE,9,foreman,Renewable,1 people,0,52.6,,
+C2025-27  CREACION DEL PAVIMENTADO,1,team subcontractor,Renewable,12 people,0,32,,
+C2025-27  CREACION DEL PAVIMENTADO,2,mason,Renewable,16 people,0,36,,
+C2025-27  CREACION DEL PAVIMENTADO,3,carpenter,Renewable,8 people,0,27,,
+C2025-27  CREACION DEL PAVIMENTADO,4,painter,Renewable,3 people,0,26,,
+C2025-27  CREACION DEL PAVIMENTADO,5,steel worker,Renewable,6 people,0,25,,
+C2025-27  CREACION DEL PAVIMENTADO,6,plumber,Renewable,7 people,0,32.6,,
+C2025-27  CREACION DEL PAVIMENTADO,7,electrician ,Renewable,6 people,0,29.6,,
+C2025-27  CREACION DEL PAVIMENTADO,8,plasterer,Renewable,7 people,0,35,,
+C2025-27  CREACION DEL PAVIMENTADO,9,welder,Renewable,8 people,0,32.5,,
+C2025-28 CRONOGRAMA DE OBRA,1,team subcontractor,Renewable,12 people,0,32,,
+C2025-28 CRONOGRAMA DE OBRA,2,mason,Renewable,16 people,0,36,,
+C2025-28 CRONOGRAMA DE OBRA,3,carpenter,Renewable,8 people,0,27,,
+C2025-28 CRONOGRAMA DE OBRA,4,plumber,Renewable,7 people,0,32.6,,
+C2025-28 CRONOGRAMA DE OBRA,5,electrician ,Renewable,6 people,0,29.6,,
+C2025-28 CRONOGRAMA DE OBRA,6,plasterer,Renewable,7 people,0,35,,
+C2025-28 CRONOGRAMA DE OBRA,7,welder,Renewable,8 people,0,32.5,,
+C2025-28 CRONOGRAMA DE OBRA,8,painter,Renewable,5 people,0,29.6,,

@@ -1,0 +1,450 @@
+﻿Pager usage is off.
+============================================================
+PHASE 6 VALIDATION: RESOURCES
+============================================================
+
+=== 1. ROW COUNTS ===
+ layer | rows 
+-------+------
+ raw   |  808
+ clean |  808
+(2 rows)
+
+ raw_rows | clean_rows | difference 
+----------+------------+------------
+      808 |        808 |          0
+(1 row)
+
+--- Row-hash checksum (raw vs clean) ---
+           raw_checksum           |          clean_checksum          | checksum_match 
+----------------------------------+----------------------------------+----------------
+ c0983aa5c76c0d8c85715021f21ae00a | c0983aa5c76c0d8c85715021f21ae00a | t
+(1 row)
+
+
+=== 2. PROJECT COVERAGE ===
+ distinct_projects | master_projects | rows_with_master | rows_without_master 
+-------------------+-----------------+------------------+---------------------
+               106 |             231 |              808 |                   0
+(1 row)
+
+--- Malformed project codes ---
+ malformed_extracted_codes | bad_raw_format 
+---------------------------+----------------
+                         0 |              0
+(1 row)
+
+--- Master projects with no resource rows ---
+ project_code |               project_name                
+--------------+-------------------------------------------
+ C2011-13     | Wind Farm
+ C2011-14     | Hotel Reylof
+ C2012-03     | Day Care
+ C2012-07     | Solar Park
+ C2012-12     | Railway Station Ghent
+ C2013-01     | Wiedauwkaai Fenders
+ C2013-02     | Sewage Plant Hove
+ C2013-03     | Brussels Finance Tower
+ C2013-04     | Kitchen Tower Anderlecht
+ C2013-05     | PET Packaging
+ C2013-06     | Government Office Building
+ C2013-07     | Family Residence
+ C2013-08     | Timber House
+ C2013-09     | Urban Development Project
+ C2013-10     | Town Square
+ C2013-11     | Recreation Complex
+ C2013-12     | Young Cattle Barn
+ C2013-13     | Office Finishing Works (1)
+ C2013-14     | Office Finishing Works (2)
+ C2013-15     | Office Finishing Works (3)
+ C2013-16     | Office Finishing Works (4)
+ C2013-17     | Office Finishing Works (5)
+ C2014-01     | Mixed-use Building
+ C2014-02     | Playing Cards
+ C2014-04     | Compressor Station Zelzate
+ C2014-05     | Apartment Building (1)
+ C2014-06     | Apartment Building (2)
+ C2014-07     | Apartment Building (3)
+ C2014-08     | Apartment Building (4)
+ C2015-01     | Young Cattle Barn (2)
+ C2015-02     | Railway Station (1)
+ C2015-03     | Industrial Complex (1)
+ C2015-04     | Apartment Building (5)
+ C2015-05     | Apartment Building (6)
+ C2015-06     | Family Residence (2)
+ C2015-07     | Industrial Complex (2)
+ C2015-08     | Garden Center
+ C2015-09     | Railway Station (2)
+ C2015-29     | Fire Station
+ C2015-30     | Social Apartments Ypres (1)
+ C2015-31     | Social Apartments Ypres (2)
+ C2015-32     | Social Apartments Ypres (3)
+ C2015-33     | IJzertoren Memorial Square
+ C2015-34     | Roadworks Poperinge
+ C2015-35     | Retirement Apartments
+ C2016-01     | Railway Bridge (1)
+ C2016-02     | Railway Bridge (2)
+ C2016-03     | Railway Bridge (3)
+ C2016-04     | Railway Bridge (4)
+ C2016-05     | Railway Bridge (5)
+ C2016-06     | Defense Building
+ C2016-07     | Shopping Village Walkways
+ C2016-08     | SCM System
+ C2016-09     | Data Loss Prevention System
+ C2016-10     | Biofuel Refinery
+ C2016-11     | Residential House (1)
+ C2016-12     | Residential House (2)
+ C2016-13     | Residential House (3)
+ C2016-14     | Residential House (4)
+ C2016-15     | Residential House Structural Work
+ C2016-16     | Residential House Finishing Works (1)
+ C2016-17     | Residential House Finishing Works (2)
+ C2016-18     | Residential House Finishing Works (3)
+ C2016-19     | Residential House Finishing Works (4)
+ C2016-20     | Residential House Finishing Works (5)
+ C2016-21     | Residential House Finishing Works (6)
+ C2016-22     | Residential House Finishing Works (7)
+ C2016-23     | Residential House Finishing Works (8)
+ C2016-24     | Residential House Finishing Works (9)
+ C2016-25     | Residential House Finishing Works (10)
+ C2016-26     | Residential House Finishing Works (11)
+ C2016-27     | Apartment Building Foundations
+ C2016-28     | Apartment Building Structural Work (1)
+ C2016-29     | Apartment Building Structural Work (2)
+ C2016-30     | Apartment Building Structural Work (3)
+ C2016-31     | Apartment Building Finishing Works (1)
+ C2016-32     | Apartment Building Finishing Works (2)
+ C2016-33     | Apartment Building Finishing Works (3)
+ C2016-34     | Apartment Building Finishing Works (4)
+ C2016-35     | Sweetpack
+ C2016-36     | Residential reconstruction
+ C2016-37     | Event planning
+ C2016-39     | Investment building
+ C2016-43     | Mail delivery app
+ C2017-01     | Apartment Construction
+ C2017-02     | Charging block network
+ C2017-03     | Hydrogen Island
+ C2018-01     | App development
+ C2018-04     | Christmas market (1)
+ C2018-05     | Music festival
+ C2018-11     | Warehouse renovation
+ C2019-01     | Lepelstraat
+ C2019-02     | Social Housing
+ C2019-03     | Emergency Department
+ C2019-04     | Nuclear Healthcare
+ C2019-05     | Fuel Tank Filter
+ C2019-06     | Production Line Change
+ C2019-07     | Gluing Machinge
+ C2019-08     | Labeling Machine
+ C2019-09     | Recreation building
+ C2019-10     | Family Residence (3)
+ C2019-17     | Wine production
+ C2019-20     | Paradice
+ C2019-22     | BAM deelproject 1
+ C2019-23     | BAM deelproject 2
+ C2019-24     | BAM deelproject 3a
+ C2019-25     | BAM deelproject 3b
+ C2019-26     | BAM deelproject 4
+ C2019-27     | BAM deelproject 6
+ C2019-28     | BAM deelproject 7
+ C2020-01     | Racing car upgrading
+ C2022-01     | Student kick-off Kramersplein
+ C2022-02     | Student kick-off Sint-Pietersplein
+ C2023-04     | Six-story apartment building
+ C2023-06     | Steel industry
+ C2023-07     | Building Nevele
+ C2023-08     | Family Home
+ C2023-09     | Wine Storage Expansion
+ C2023-10     | UK Roap map
+ C2023-11     | Rail-net communication point 1
+ C2023-12     | Railroad construction
+ C2023-13     | Rail-net communication point 2
+ C2023-14     | Building a sustainable future
+ C2024-03     | Learning management system implementation
+ C2024-04     | New product development
+(125 rows)
+
+
+=== 3. RESOURCE ID UNIQUENESS ===
+ rows | numeric_ids | distinct_numeric_ids | missing_ids | duplicate_id_rows 
+------+-------------+----------------------+-------------+-------------------
+  808 |         807 |                   43 |           1 |                 0
+(1 row)
+
+--- Duplicate (project_code, resource_id) pairs ---
+ project_code | resource_id | rows 
+--------------+-------------+------
+(0 rows)
+
+--- Rows with no resource ID ---
+ project_code | id | name | resource_type | is_blank_summary_row 
+--------------+----+------+---------------+----------------------
+ C2016-42     |    |      |               | t
+(1 row)
+
+
+=== 4. RESOURCE TYPE DISTRIBUTION ===
+  raw_type  | rows 
+------------+------
+ Renewable  |  785
+ (blank)    |   17
+ Consumable |    3
+ renewable  |    3
+(4 rows)
+
+ standard_type | rows 
+---------------+------
+ Renewable     |  788
+ (missing)     |   17
+ Consumable    |    3
+(3 rows)
+
+ recognised | missing | unrecognised 
+------------+---------+--------------
+        791 |      17 |            0
+(1 row)
+
+
+=== 5. AVAILABILITY PARSING ===
+ availability_class  | availability_parse_status | rows 
+---------------------+---------------------------+------
+ machine_capacity    | parsed                    |   24
+ missing             | missing                   |   60
+ numeric_capacity    | parsed                    |  387
+ people_capacity     | parsed                    |  215
+ percentage_capacity | parsed                    |   15
+ unclassified_text   | unclassified              |  107
+(6 rows)
+
+ parsed | unclassified | missing | parsed_pct 
+--------+--------------+---------+------------
+    641 |          107 |      60 |      79.33
+(1 row)
+
+--- Parsed capacity ranges by class ---
+ availability_class  | rows | min_capacity | max_capacity | with_percent | min_percent | max_percent 
+---------------------+------+--------------+--------------+--------------+-------------+-------------
+ machine_capacity    |   24 |            1 |            6 |            0 |             |            
+ numeric_capacity    |  387 |          0.3 |          100 |            0 |             |            
+ people_capacity     |  215 |            1 |           36 |            0 |             |            
+ percentage_capacity |   15 |            1 |            4 |           15 |         100 |         300
+(4 rows)
+
+--- Unclassified availability values (preserved raw) ---
+     availability_raw     | rows 
+--------------------------+------
+ 4 #4                     |    6
+ 1 #persons               |    5
+ -1 Γé¼                     |    2
+ 1 it                     |    2
+ 3 #3                     |    2
+ 32 h                     |    2
+ -1 #cans                 |    1
+ 1 #Ann-Sophie            |    1
+ 1 #Eline                 |    1
+ 1 #people                |    1
+ 1 #Sanne                 |    1
+ 1 Analyst programmer     |    1
+ 1 cabinetmakers          |    1
+ 1 chauffagist            |    1
+ 1 CM                     |    1
+ 1 CR                     |    1
+ 1 ct                     |    1
+ 1 Database administrator |    1
+ 1 dct                    |    1
+ 1 DI                     |    1
+ 1 dvt                    |    1
+ 1 electrician            |    1
+ 1 Ex                     |    1
+ 1 finance                |    1
+ 1 h                      |    1
+ 1 IT Manager             |    1
+ 1 Legal Counselors       |    1
+ 1 marketing              |    1
+ 1 Marketing manager      |    1
+ 1 pm                     |    1
+ 1 pt                     |    1
+ 1 purchasing             |    1
+ 1 Secretary              |    1
+ 1 T                      |    1
+ 1 tt                     |    1
+ 1 vbg                    |    1
+ 1 vbz                    |    1
+ 1 vi                     |    1
+ 1 vm                     |    1
+ 1 vn                     |    1
+ 1 vp                     |    1
+ 1 vpr                    |    1
+ 1 vr                     |    1
+ 1 vs                     |    1
+ 1 vss                    |    1
+ 1 vv                     |    1
+ 10 #10                   |    1
+ 10 #organizer            |    1
+ 10 #organizers           |    1
+ 10 E                     |    1
+ 100 MP                   |    1
+ 18 e                     |    1
+ 2 #2                     |    1
+ 2 #people                |    1
+ 2 Consultants            |    1
+ 2 dm                     |    1
+ 2 EED                    |    1
+ 2 Founders               |    1
+ 2 Pile M                 |    1
+ 2 project managers       |    1
+ 2 Sales representatives  |    1
+ 2 st                     |    1
+ 2 stucco-workers         |    1
+ 2 tb                     |    1
+ 2 Technicians            |    1
+ 2 twt                    |    1
+ 2 vbd                    |    1
+ 20 RW                    |    1
+ 24 #persons              |    1
+ 3 #people                |    1
+ 3 #persons               |    1
+ 3 c                      |    1
+ 3 Programmers            |    1
+ 3 Technicians            |    1
+ 4 #speakers              |    1
+ 4 C                      |    1
+ 4 CE                     |    1
+ 4 s                      |    1
+ 4 Software Engineers     |    1
+ 4 TD                     |    1
+ 5 #5                     |    1
+ 5 #persons               |    1
+ 58 W                     |    1
+ 6 #6                     |    1
+ 6 #persons               |    1
+ 6 P                      |    1
+ 60 l                     |    1
+ 65 #persons              |    1
+ 7 #persons               |    1
+ 7 h                      |    1
+ 8 #8                     |    1
+ 8 E                      |    1
+ 8 w                      |    1
+ 9 #persons               |    1
+(94 rows)
+
+
+=== 6. FINANCIAL CONVERSION ===
+   field    | raw_nonblank | typed | nulls | invalid | zeros | min_value | max_value 
+------------+--------------+-------+-------+---------+-------+-----------+-----------
+ Cost/Use   |          748 |   748 |    60 |       0 |   736 |         0 |     10000
+ Cost/Unit  |          745 |   745 |    63 |       0 |    72 |         0 |      5775
+ Total Cost |          533 |   533 |   275 |       0 |   104 |         0 | 224224000
+(3 rows)
+
+--- Total Cost reconciliation investigation ---
+ rows_with_all_three | positive_total_and_rate | zero_total_positive_rate | positive_total_zero_rate | positive_total_and_use 
+---------------------+-------------------------+--------------------------+--------------------------+------------------------
+                 533 |                     426 |                       36 |                        3 |                      9
+(1 row)
+
+
+=== 7. MISSING VALUES ===
+     field     | missing |  pct  
+---------------+---------+-------
+ resource_id   |       1 |  0.12
+ resource_name |      17 |  2.10
+ resource_type |      17 |  2.10
+ availability  |      60 |  7.43
+ cost_use      |      60 |  7.43
+ cost_unit     |      63 |  7.80
+ assigned_to   |     317 | 39.23
+ total_cost    |     275 | 34.03
+(8 rows)
+
+
+=== 8. RESOURCE ASSIGNMENTS ===
+ assignment_rows | resources_with_assignments | resource_rows_with_text | resource_rows_parsed 
+-----------------+----------------------------+-------------------------+----------------------
+            5326 |                        491 |                     491 |                  491
+(1 row)
+
+ assignment_parse_status | segments | min_quantity | max_quantity | null_quantity | zero_quantity 
+-------------------------+----------+--------------+--------------+---------------+---------------
+ bare_id                 |     2893 |              |              |          2893 |             0
+ id_quantity_name        |     2395 |         0.00 |       300.00 |             0 |            15
+ id_quantity_unit_name   |       38 |         0.00 |   2500000.00 |             0 |             1
+(3 rows)
+
+--- Activity linkage ---
+ segments | matched | unmatched | missing_activity_id 
+----------+---------+-----------+---------------------
+     5326 |    5326 |         0 |                   0
+(1 row)
+
+--- Unmatched assignments (should be empty) ---
+ project_code | resource_id | resource_name | assignment_raw | activity_id 
+--------------+-------------+---------------+----------------+-------------
+(0 rows)
+
+--- Assignment name mismatches ---
+ project_code | resource_id | resource_name |  assignment_raw   | resource_name_in_assignment 
+--------------+-------------+---------------+-------------------+-----------------------------
+ C2016-42     |           8 | Engineer2     | 20[0.50 Engineer] | Engineer
+(1 row)
+
+--- Malformed assignments (should be empty) ---
+ project_code | resource_id | assignment_raw 
+--------------+-------------+----------------
+(0 rows)
+
+--- Unit-marker F assignments ---
+ project_code | resource_id |      assignment_raw      | allocation_quantity | allocation_unit_marker | resource_name_in_assignment 
+--------------+-------------+--------------------------+---------------------+------------------------+-----------------------------
+ C2012-04     |          17 | 1[10000.00F Materials]   |            10000.00 | F                      | Materials
+ C2012-04     |          17 | 6[30000.00F Materials]   |            30000.00 | F                      | Materials
+ C2012-04     |          17 | 7[50000.00F Materials]   |            50000.00 | F                      | Materials
+ C2012-04     |          17 | 14[3000.00F Materials]   |             3000.00 | F                      | Materials
+ C2012-04     |          17 | 11[3000.00F Materials]   |             3000.00 | F                      | Materials
+ C2012-04     |          17 | 19[55000.00F Materials]  |            55000.00 | F                      | Materials
+ C2012-04     |          17 | 20[23000.00F Materials]  |            23000.00 | F                      | Materials
+ C2012-04     |          17 | 22[1500.00F Materials]   |             1500.00 | F                      | Materials
+ C2012-04     |          17 | 24[0.00F Materials]      |                0.00 | F                      | Materials
+ C2012-04     |          17 | 25[190000.00F Materials] |           190000.00 | F                      | Materials
+(10 rows)
+
+
+=== 9. OVERFLOW FIELDS ===
+ field_count | row_count |                                                          note                                                          
+-------------+-----------+------------------------------------------------------------------------------------------------------------------------
+           9 |       799 | Declared nine-column layout: project_code, ID, Name, Type, Availability, Cost/Use, Cost/Unit, Assigned To, Total Cost.
+          20 |         9 | C2016-42 overflow layout: nine declared columns plus eleven extra exported fields (column_10..column_20).
+(2 rows)
+
+           project_code_raw           | id |        name        | total_cost | column_10 |     column_20      |   cost_share_pct   | project_cost_grand_total | cost_share_matches_total | is_blank_summary_row 
+--------------------------------------+----+--------------------+------------+-----------+--------------------+--------------------+--------------------------+--------------------------+----------------------
+ C2016-42 Shared bike app development | 1  | Engineer           | 45756      | 157316    | 29.085407714409218 | 29.085407714409218 |                   157316 | t                        | f
+ C2016-42 Shared bike app development | 2  | Electr             | 0          |           | 0                  |                  0 |                   157316 | t                        | f
+ C2016-42 Shared bike app development | 3  | Arb                | 83904      |           | 53.334689414935546 | 53.334689414935546 |                   157316 | t                        | f
+ C2016-42 Shared bike app development | 4  | Admin              | 9048       |           | 5.751481095374914  |  5.751481095374914 |                   157316 | t                        | f
+ C2016-42 Shared bike app development | 5  | Aankoop            | 15368      |           | 9.768872841923262  |  9.768872841923262 |                   157316 | t                        | f
+ C2016-42 Shared bike app development | 6  | Concrete Worker    | 0          |           | 0                  |                  0 |                   157316 | t                        | f
+ C2016-42 Shared bike app development | 7  | Construction Labor | 0          |           | 0                  |                  0 |                   157316 | t                        | f
+ C2016-42 Shared bike app development | 8  | Engineer2          | 3240       |           | 2.059548933357065  |  2.059548933357065 |                   157316 | t                        | f
+ C2016-42 Shared bike app development |    |                    |            |           | 0                  |                  0 |                   157316 |                          | t
+(9 rows)
+
+ column_10_nonempty | column_11_nonempty | column_12_nonempty | column_13_nonempty | column_14_nonempty | column_15_nonempty | column_16_nonempty | column_17_nonempty | column_18_nonempty | column_19_nonempty | column_20_nonempty 
+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------+--------------------
+                  1 |                  0 |                  0 |                  0 |                  0 |                  0 |                  0 |                  0 |                  0 |                  0 |                  9
+(1 row)
+
+
+=== 10. FINAL PRESERVATION CHECK AND VERDICT ===
+    verdict     | raw_rows | clean_rows | checksum_match | project_misses | invalid_financials | malformed_assignments | unmatched_assignments 
+----------------+----------+------------+----------------+----------------+--------------------+-----------------------+-----------------------
+ PHASE 6 PASSED |      808 |        808 | t              |              0 |                  0 |                     0 |                     0
+(1 row)
+
+
+Note: 107 unclassified availability values, 60 missing availability values,
+17 missing types, 1 blank summary row, 1 assignment name mismatch and
+317 missing assigned-to strings are documented exceptions, not failures.
+They are retained and flagged, never deleted or invented.
+============================================================
